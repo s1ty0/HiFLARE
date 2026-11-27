@@ -1,0 +1,900 @@
+{
+  "status": "PASS",
+  "test_opened": false,
+  "source": "full-onset-target.mqlmp1TB",
+  "minimum_future_coverage": 48,
+  "all": {
+    "positive_observed_through_48": 7062,
+    "positive_observed_until_onset_only": 1978,
+    "negative_observed_through_48": 100754,
+    "unresolved_catalog_negative_quiet_start": 84479
+  },
+  "calibration_stars": {
+    "positive_observed_through_48": 3965,
+    "positive_observed_until_onset_only": 1143,
+    "negative_observed_through_48": 52977,
+    "unresolved_catalog_negative_quiet_start": 44455
+  },
+  "evaluation_stars": {
+    "positive_observed_through_48": 3097,
+    "positive_observed_until_onset_only": 835,
+    "negative_observed_through_48": 47777,
+    "unresolved_catalog_negative_quiet_start": 40024
+  },
+  "results": {
+    "3000": {
+      "eligible_on_both_classes_observed_through_48": {
+        "frozen_quiet_onset_fpr_1pct_precision_45pct": {
+          "activity_target": {
+            "calibration": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.0,
+              "ap": 0.18124326776247648
+            },
+            "evaluation": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0,
+              "ap": 0.15742299741305252
+            }
+          },
+          "onset_target": {
+            "calibration": {
+              "threshold_inclusive": 0.41062474250793457,
+              "tp": 1,
+              "fp": 1,
+              "precision": 0.5,
+              "recall": 0.00025220680958385876,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 1.8876116050361476e-05,
+              "ap": 0.18325630367832701
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.41062474250793457,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0,
+              "ap": 0.15674080439602014
+            }
+          }
+        },
+        "quiet_eligible_ap48": {
+          "activity_target": 0.1714092455212883,
+          "onset_target": 0.1724165617998951
+        },
+        "confirmed_onsets_at_quiet_cut": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "activity_target": 0,
+              "onset_target": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "activity_target": 0,
+              "onset_target": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "activity_target": 0,
+              "onset_target": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "retrospective_quiet_fpr_1pct": {
+          "activity_target": {
+            "threshold_inclusive": 0.21647310256958008,
+            "tp": 148,
+            "fp": 475,
+            "precision": 0.2375601926163724,
+            "recall": 0.04778818211172102,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.009942022311991126,
+            "ap": 0.15742299741305252
+          },
+          "onset_target": {
+            "threshold_inclusive": 0.28370529413223267,
+            "tp": 152,
+            "fp": 476,
+            "precision": 0.24203821656050956,
+            "recall": 0.049079754601226995,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.009962952885279527,
+            "ap": 0.15674080439602014
+          }
+        },
+        "retrospective_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "activity_target": 37,
+              "onset_target": 39
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                -0.010956996191059937,
+                0.020460702553135188
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "activity_target": 111,
+              "onset_target": 113
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                -0.005146560045192923,
+                0.007981244852418164
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "activity_target": 148,
+              "onset_target": 152
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                -0.004646116420384165,
+                0.006866825936022928
+              ]
+            }
+          }
+        },
+        "frozen_quiet_fpr_1pct": {
+          "activity_target": {
+            "calibration": {
+              "threshold_inclusive": 0.24343886971473694,
+              "tp": 194,
+              "fp": 516,
+              "precision": 0.27323943661971833,
+              "recall": 0.0489281210592686,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.009740075881986523,
+              "ap": 0.18124326776247648
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.24343886971473694,
+              "tp": 23,
+              "fp": 81,
+              "precision": 0.22115384615384615,
+              "recall": 0.007426541814659348,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.001695376436360592,
+              "ap": 0.15742299741305252
+            }
+          },
+          "onset_target": {
+            "calibration": {
+              "threshold_inclusive": 0.3134119510650635,
+              "tp": 206,
+              "fp": 525,
+              "precision": 0.2818057455540356,
+              "recall": 0.051954602774274904,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.009909960926439776,
+              "ap": 0.18325630367832701
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.3134119510650635,
+              "tp": 32,
+              "fp": 102,
+              "precision": 0.23880597014925373,
+              "recall": 0.010332579916047788,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0021349184754170416,
+              "ap": 0.15674080439602014
+            }
+          }
+        },
+        "confirmed_onsets_at_frozen_quiet_fpr": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "activity_target": 3,
+              "onset_target": 8
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                -0.0014286737617683176,
+                0.015367873616656631
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "activity_target": 20,
+              "onset_target": 24
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                -0.0005479828390787288,
+                0.004754181465281495
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "activity_target": 23,
+              "onset_target": 32
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                0.0,
+                0.007261117029802486
+              ]
+            }
+          }
+        },
+        "retrospective_exact_false_alarms": 477,
+        "retrospective_exact_quiet": {
+          "activity_target": {
+            "threshold_inclusive": 0.21623265743255615,
+            "tp": 148,
+            "fp": 477,
+            "precision": 0.2368,
+            "recall": 0.04778818211172102,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.15742299741305252
+          },
+          "onset_target": {
+            "threshold_inclusive": 0.2837052047252655,
+            "tp": 152,
+            "fp": 477,
+            "precision": 0.24165341812400637,
+            "recall": 0.049079754601226995,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.15674080439602014
+          }
+        },
+        "retrospective_exact_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "activity_target": 37,
+              "onset_target": 39
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                -0.010956996191059937,
+                0.020460702553135188
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "activity_target": 111,
+              "onset_target": 113
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                -0.005146560045192923,
+                0.007981244852418164
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "activity_target": 148,
+              "onset_target": 152
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                -0.004646116420384165,
+                0.006866825936022928
+              ]
+            }
+          }
+        }
+      },
+      "old_cut_recheck": {
+        "activity_target": {
+          "old_threshold": null,
+          "applied_to_symmetric_evaluation": {
+            "threshold_inclusive": null,
+            "tp": 0,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.0,
+            "ap": 0.15742299741305252
+          },
+          "old_cut_alerts_across_all_evaluation_windows": {
+            "positive_observed_through_48": {
+              "rows": 3097,
+              "alerts": 0,
+              "catalog_activity_alerts": 0
+            },
+            "positive_observed_until_onset_only": {
+              "rows": 835,
+              "alerts": 0,
+              "catalog_activity_alerts": 0
+            },
+            "negative_observed_through_48": {
+              "rows": 47777,
+              "alerts": 0,
+              "catalog_activity_alerts": 0
+            },
+            "unresolved_catalog_negative_quiet_start": {
+              "rows": 40024,
+              "alerts": 0,
+              "catalog_activity_alerts": 0
+            },
+            "remaining_quiet_start": {
+              "rows": 1044,
+              "alerts": 0,
+              "catalog_activity_alerts": 0
+            },
+            "active_start": {
+              "rows": 536,
+              "alerts": 0,
+              "catalog_activity_alerts": 0
+            },
+            "unknown_start": {
+              "rows": 5965,
+              "alerts": 0,
+              "catalog_activity_alerts": 0
+            }
+          }
+        },
+        "onset_target": {
+          "old_threshold": 0.41062474250793457,
+          "applied_to_symmetric_evaluation": {
+            "threshold_inclusive": 0.41062474250793457,
+            "tp": 0,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.0,
+            "ap": 0.15674080439602014
+          },
+          "old_cut_alerts_across_all_evaluation_windows": {
+            "positive_observed_through_48": {
+              "rows": 3097,
+              "alerts": 0,
+              "catalog_activity_alerts": 0
+            },
+            "positive_observed_until_onset_only": {
+              "rows": 835,
+              "alerts": 0,
+              "catalog_activity_alerts": 0
+            },
+            "negative_observed_through_48": {
+              "rows": 47777,
+              "alerts": 0,
+              "catalog_activity_alerts": 0
+            },
+            "unresolved_catalog_negative_quiet_start": {
+              "rows": 40024,
+              "alerts": 0,
+              "catalog_activity_alerts": 0
+            },
+            "remaining_quiet_start": {
+              "rows": 1044,
+              "alerts": 0,
+              "catalog_activity_alerts": 0
+            },
+            "active_start": {
+              "rows": 536,
+              "alerts": 532,
+              "catalog_activity_alerts": 409
+            },
+            "unknown_start": {
+              "rows": 5965,
+              "alerts": 0,
+              "catalog_activity_alerts": 0
+            }
+          }
+        }
+      }
+    },
+    "27349": {
+      "eligible_on_both_classes_observed_through_48": {
+        "frozen_quiet_onset_fpr_1pct_precision_45pct": {
+          "activity_target": {
+            "calibration": {
+              "threshold_inclusive": 0.3439759314060211,
+              "tp": 2,
+              "fp": 2,
+              "precision": 0.5,
+              "recall": 0.0005044136191677175,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 3.775223210072295e-05,
+              "ap": 0.1823583498635105
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.3439759314060211,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0,
+              "ap": 0.1583470229613833
+            }
+          },
+          "onset_target": {
+            "calibration": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.0,
+              "ap": 0.1813681118884122
+            },
+            "evaluation": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0,
+              "ap": 0.15609199168242052
+            }
+          }
+        },
+        "quiet_eligible_ap48": {
+          "activity_target": 0.1723604479327613,
+          "onset_target": 0.17108877142964332
+        },
+        "confirmed_onsets_at_quiet_cut": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "activity_target": 0,
+              "onset_target": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "activity_target": 0,
+              "onset_target": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "activity_target": 0,
+              "onset_target": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "retrospective_quiet_fpr_1pct": {
+          "activity_target": {
+            "threshold_inclusive": 0.235682874917984,
+            "tp": 151,
+            "fp": 475,
+            "precision": 0.24121405750798722,
+            "recall": 0.0487568614788505,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.009942022311991126,
+            "ap": 0.1583470229613833
+          },
+          "onset_target": {
+            "threshold_inclusive": 0.24387893080711365,
+            "tp": 145,
+            "fp": 476,
+            "precision": 0.23349436392914655,
+            "recall": 0.04681950274459154,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.009962952885279527,
+            "ap": 0.15609199168242052
+          }
+        },
+        "retrospective_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "activity_target": 40,
+              "onset_target": 37
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                -0.014475376780878367,
+                0.00684931506849315
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "activity_target": 111,
+              "onset_target": 108
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                -0.008285216593989791,
+                0.00495373567582006
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "activity_target": 151,
+              "onset_target": 145
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                -0.008878125709365076,
+                0.004423702656803258
+              ]
+            }
+          }
+        },
+        "frozen_quiet_fpr_1pct": {
+          "activity_target": {
+            "calibration": {
+              "threshold_inclusive": 0.26192575693130493,
+              "tp": 195,
+              "fp": 522,
+              "precision": 0.2719665271966527,
+              "recall": 0.04918032786885246,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.00985333257828869,
+              "ap": 0.1823583498635105
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.26192575693130493,
+              "tp": 26,
+              "fp": 82,
+              "precision": 0.24074074074074073,
+              "recall": 0.008395221181788828,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0017163070096489943,
+              "ap": 0.1583470229613833
+            }
+          },
+          "onset_target": {
+            "calibration": {
+              "threshold_inclusive": 0.27348706126213074,
+              "tp": 191,
+              "fp": 522,
+              "precision": 0.26788218793828894,
+              "recall": 0.048171500630517027,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.00985333257828869,
+              "ap": 0.1813681118884122
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.27348706126213074,
+              "tp": 24,
+              "fp": 100,
+              "precision": 0.1935483870967742,
+              "recall": 0.007749434937035841,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.002093057328840237,
+              "ap": 0.15609199168242052
+            }
+          }
+        },
+        "confirmed_onsets_at_frozen_quiet_fpr": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "activity_target": 4,
+              "onset_target": 6
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                -0.0025126418254795995,
+                0.008734307622519411
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "activity_target": 22,
+              "onset_target": 18
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                -0.00640202618353146,
+                0.0030308979850864636
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "activity_target": 26,
+              "onset_target": 24
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                -0.0045896729893390685,
+                0.003298257979723278
+              ]
+            }
+          }
+        },
+        "retrospective_exact_false_alarms": 477,
+        "retrospective_exact_quiet": {
+          "activity_target": {
+            "threshold_inclusive": 0.23563678562641144,
+            "tp": 151,
+            "fp": 477,
+            "precision": 0.24044585987261147,
+            "recall": 0.0487568614788505,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.1583470229613833
+          },
+          "onset_target": {
+            "threshold_inclusive": 0.24381379783153534,
+            "tp": 145,
+            "fp": 477,
+            "precision": 0.23311897106109325,
+            "recall": 0.04681950274459154,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.15609199168242052
+          }
+        },
+        "retrospective_exact_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "activity_target": 40,
+              "onset_target": 37
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                -0.014475376780878367,
+                0.00684931506849315
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "activity_target": 111,
+              "onset_target": 108
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                -0.008285216593989791,
+                0.00495373567582006
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "activity_target": 151,
+              "onset_target": 145
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "activity_target": [
+                -0.008878125709365076,
+                0.004423702656803258
+              ]
+            }
+          }
+        }
+      },
+      "old_cut_recheck": {
+        "activity_target": {
+          "old_threshold": 0.3439759314060211,
+          "applied_to_symmetric_evaluation": {
+            "threshold_inclusive": 0.3439759314060211,
+            "tp": 0,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.0,
+            "ap": 0.1583470229613833
+          },
+          "old_cut_alerts_across_all_evaluation_windows": {
+            "positive_observed_through_48": {
+              "rows": 3097,
+              "alerts": 0,
+              "catalog_activity_alerts": 0
+            },
+            "positive_observed_until_onset_only": {
+              "rows": 835,
+              "alerts": 0,
+              "catalog_activity_alerts": 0
+            },
+            "negative_observed_through_48": {
+              "rows": 47777,
+              "alerts": 0,
+              "catalog_activity_alerts": 0
+            },
+            "unresolved_catalog_negative_quiet_start": {
+              "rows": 40024,
+              "alerts": 0,
+              "catalog_activity_alerts": 0
+            },
+            "remaining_quiet_start": {
+              "rows": 1044,
+              "alerts": 0,
+              "catalog_activity_alerts": 0
+            },
+            "active_start": {
+              "rows": 536,
+              "alerts": 534,
+              "catalog_activity_alerts": 410
+            },
+            "unknown_start": {
+              "rows": 5965,
+              "alerts": 0,
+              "catalog_activity_alerts": 0
+            }
+          }
+        },
+        "onset_target": {
+          "old_threshold": 0.27348706126213074,
+          "applied_to_symmetric_evaluation": {
+            "threshold_inclusive": 0.27348706126213074,
+            "tp": 24,
+            "fp": 100,
+            "precision": 0.1935483870967742,
+            "recall": 0.007749434937035841,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.002093057328840237,
+            "ap": 0.15609199168242052
+          },
+          "old_cut_alerts_across_all_evaluation_windows": {
+            "positive_observed_through_48": {
+              "rows": 3097,
+              "alerts": 24,
+              "catalog_activity_alerts": 24
+            },
+            "positive_observed_until_onset_only": {
+              "rows": 835,
+              "alerts": 603,
+              "catalog_activity_alerts": 603
+            },
+            "negative_observed_through_48": {
+              "rows": 47777,
+              "alerts": 100,
+              "catalog_activity_alerts": 0
+            },
+            "unresolved_catalog_negative_quiet_start": {
+              "rows": 40024,
+              "alerts": 20861,
+              "catalog_activity_alerts": 0
+            },
+            "remaining_quiet_start": {
+              "rows": 1044,
+              "alerts": 459,
+              "catalog_activity_alerts": 459
+            },
+            "active_start": {
+              "rows": 536,
+              "alerts": 523,
+              "catalog_activity_alerts": 401
+            },
+            "unknown_start": {
+              "rows": 5965,
+              "alerts": 1395,
+              "catalog_activity_alerts": 46
+            }
+          }
+        }
+      }
+    }
+  }
+}

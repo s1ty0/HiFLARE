@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "test_opened": false,
+  "protocol_sha256": "5e669f54f56a847d1b6802ad7099e777bb3eeb5fc6179d02db63a56d91c30ef5",
+  "values_sha256": "4320740b1d60243af3bb5ccad17e55c80fe5c0617047c235ab1971a16d1a98dc",
+  "held_events": 41,
+  "held_stars": 35,
+  "excluded": {
+    "quiet_exclusion": 2,
+    "incomplete_photometry": 45
+  },
+  "scores": {
+    "-30": {
+      "case_beats_control": {
+        "linear_rise": 0.5487804878048781,
+        "heating_and_cooling": 0.5121951219512195,
+        "opposite_curvature": 0.5487804878048781,
+        "five_minute_mean": 0.4878048780487805
+      },
+      "ranking_ci95_by_star": {
+        "linear_rise": [
+          0.43902439024390244,
+          0.6707317073170732
+        ],
+        "heating_and_cooling": [
+          0.38459302325581396,
+          0.6410256410256411
+        ],
+        "opposite_curvature": [
+          0.45,
+          0.6625
+        ],
+        "five_minute_mean": [
+          0.358695652173913,
+          0.6375
+        ]
+      },
+      "heating_minus_linear_ci95": [
+        -0.1463414634146341,
+        0.06523169336384438
+      ]
+    },
+    "-10": {
+      "case_beats_control": {
+        "linear_rise": 0.524390243902439,
+        "heating_and_cooling": 0.5609756097560976,
+        "opposite_curvature": 0.5,
+        "five_minute_mean": 0.5487804878048781
+      },
+      "ranking_ci95_by_star": {
+        "linear_rise": [
+          0.39285714285714285,
+          0.6413431677018631
+        ],
+        "heating_and_cooling": [
+          0.44182585825027687,
+          0.6829268292682927
+        ],
+        "opposite_curvature": [
+          0.38088803088803086,
+          0.6184367167919799
+        ],
+        "five_minute_mean": [
+          0.4375,
+          0.6666666666666666
+        ]
+      },
+      "heating_minus_linear_ci95": [
+        -0.054054054054054,
+        0.13043478260869562
+      ]
+    },
+    "6": {
+      "case_beats_control": {
+        "linear_rise": 0.9512195121951219,
+        "heating_and_cooling": 0.9146341463414634,
+        "opposite_curvature": 0.9634146341463414,
+        "five_minute_mean": 0.926829268292683
+      },
+      "ranking_ci95_by_star": {
+        "linear_rise": [
+          0.8928571428571429,
+          0.9886363636363636
+        ],
+        "heating_and_cooling": [
+          0.8375,
+          0.975
+        ],
+        "opposite_curvature": [
+          0.9145807926829269,
+          1.0
+        ],
+        "five_minute_mean": [
+          0.8292682926829268,
+          1.0
+        ]
+      },
+      "heating_minus_linear_ci95": [
+        -0.09999999999999998,
+        0.0
+      ]
+    }
+  }
+}

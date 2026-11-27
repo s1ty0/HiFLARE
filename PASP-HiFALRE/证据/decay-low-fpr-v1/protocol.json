@@ -1,0 +1,59 @@
+{
+  "status": "LOCKED_BEFORE_RECOUNT",
+  "test_opened": false,
+  "false_positive_rates": [
+    0,
+    0.001,
+    0.002,
+    0.003,
+    0.004,
+    0.005,
+    0.006,
+    0.007,
+    0.008,
+    0.009,
+    0.01
+  ],
+  "bootstrap_seed": 20261123,
+  "bootstrap_draws": 1000,
+  "main_comparison": "Three matched training seeds per family, comparing individual decay to ordinary tail supervision. Divide trapezoidal area on FPR from 0 to 1 percent by .01 for mean recall.",
+  "secondary": "Fixed decay and strict bright peak stratum. No threshold selected or re-fit by this audit.",
+  "uncertainty": "Reuse paired samples of 171 evaluation stars in all models and seeds, recomputing each ROC each time. Report simultaneous band on grid separately from pointwise intervals.",
+  "original_onsets_at_477_fp": {
+    "future_tail": {
+      "42": [
+        151,
+        152,
+        153
+      ],
+      "43": [
+        149,
+        151,
+        151
+      ],
+      "44": [
+        154,
+        148,
+        155
+      ]
+    },
+    "past_tail": {
+      "42": [
+        150,
+        151,
+        155
+      ],
+      "43": [
+        151,
+        150,
+        152
+      ],
+      "44": [
+        153,
+        150,
+        151
+      ]
+    }
+  },
+  "reference": "Dodd and Pepe (2003), Biometrics 59(3), 614-623. doi:10.1111/1541-0420.00071."
+}

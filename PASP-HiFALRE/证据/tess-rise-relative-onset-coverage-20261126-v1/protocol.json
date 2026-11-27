@@ -1,0 +1,26 @@
+{
+  "status": "LOCKED_BEFORE_COMPARISON",
+  "test_opened": false,
+  "source_sha256": "50c4b80e9c102aded1debc366d3c4fb21feacc103c3c296ef045b375bb6c79b6",
+  "offsets_minutes_from_catalogue_start": [
+    -30,
+    -10,
+    6
+  ],
+  "template_durations_minutes": [
+    6,
+    12,
+    24
+  ],
+  "matched_cases_sha256": "fb006ceae66a9ca314ff888d0ba9331251193120c24a4c62231c381e040d72a3",
+  "product_manifest_sha256": "55e4f85500eda76a308fc2211ed074f2d65e283087521acbfc57677eed31c107",
+  "tau_minutes": 8.0,
+  "role_order": [
+    "event",
+    "earlier_quiet",
+    "later_quiet"
+  ],
+  "observation_mode": "Reproject each template using at least 80% observed minute groups in each half, with no interpolation.",
+  "control_choice": "Take the first original candidate distance with complete support at all three times. Use only the exposure mask and catalogue quiet checks. The comparison brightness uses the same background.",
+  "scope": "Reuse the previously matched 88 external events. Require coverage at all three stopping times and retain the same cases for all templates. The positive offset is an after-onset detection control."
+}

@@ -1,0 +1,33 @@
+{
+  "status": "VALIDATION_ALERT_SENSITIVITY_PROTOCOL",
+  "test_opened": false,
+  "script_sha256": "f35d7dc4ee1ce12710de9af715c9707683d1c50fcff570aeff17a5f2e6ac995d",
+  "archived_overlap_sha256": "679746898e1dad655989168a405e271e7f7aab2e3525f519b68d1a08684c8921",
+  "scores_sha256": {
+    "classification_only_s42": "8bfd90125715f13f001e1d55ed3ccdb24bca94b84449c81401a43c9fda83bc63",
+    "classification_only_s43": "2d98a2a589e975e91feeadc21539a2029c763ed45bea433ffb39703dfeca0523",
+    "classification_only_s44": "abc6041ff11b49b669037c5341f698089a209bb2556d54d8a46cc7f4759ed1c2",
+    "strength_auxiliary_s42": "61ebb61f2935fedf18ae1f4c0756de6d64dbf7e78b945f870a7708c0b7106b6f",
+    "strength_auxiliary_s43": "8b14ccb04865def88b54d7317459f7a9aefd1d45a0ea10ff7c668a0352a67d55",
+    "strength_auxiliary_s44": "b6c75f6c3880dabc8473d75292592a4541695ee7bebf3b1d07f88276926d7dfa",
+    "flat_strength_link_s42": "5332a6345e25b27397dd1712172b361a7e250bc636bfabf8d0280e75c20f1e0b",
+    "flat_strength_link_s43": "ef29941028cf8b6d99196743ca764619073c0bdd53d0225137c39812a9c7c166",
+    "flat_strength_link_s44": "e9cd601c83f919d757a1e0306b984d38d0094c33501e005e58db9cb2fa4662a4",
+    "physical_decay_link_s42": "9518aaaf7732736fed2bd5a92ed6c51d4fa736e0127736b8477412e3605d8c32",
+    "physical_decay_link_s43": "b623bbec7824aaee3e0fe3995336d916967de683963ffd519b37e101ee1d8d8f",
+    "physical_decay_link_s44": "b774a8336470b9b823a4b0ec32c2f948d87c38de4b1548352745f52e37c4842d"
+  },
+  "strong_labels_sha256": "569610bbc11b1b3961e61079c484ec514998dbd2c45cc26a18d6652fa669cbc4",
+  "targets": {
+    "48": "Covered quiet-origin new onsets and covered quiet negatives; repeat for strong onsets.",
+    "480": "Deduplicate confirmed quiet-origin onsets; count false alarms by the activity label."
+  },
+  "bootstrap": "Resample entire stars separately in the two existing validation halves. Keep model scores fixed, rerank at the largest common false-alarm count at or below 1% in each resampled half, then pool hits and events across the two halves. Recheck the first eight weighted draws in each pair and half by expanding them to actual repeated records.",
+  "draws": 1200,
+  "gains_to_plan_for": [
+    0.0025,
+    0.005,
+    0.01
+  ],
+  "design_model": "Center the empirical matched-difference draws. A hypothetical positive effect translates them by a fixed gain. Use the 97.5th percentile under zero as the positive rejection threshold. An 80% detection estimate is that percentile minus the 20th percentile. Sample-size scaling assumes independent new stars with similar events per star and variance decreasing as 1/n. This checks precision of the present comparison, without modelling new training or a different survey."
+}

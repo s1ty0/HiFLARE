@@ -1,0 +1,455 @@
+{
+  "status": "PASS",
+  "test_opened": false,
+  "protocol_sha256": "921d4159e5c87fa302cbd4d6e75359ec419d487e5f213510703f36f24b3b8f2b",
+  "source_sha256": "81f51d9155f500cefd9e7fad53a19837ec3163c404d593f6d47fb1f3bf4615d1",
+  "measured_tails_sha256": "a601d53ffb813a8c19ae6f117d104fe359695f32b05ddc234f2354eaa3c4001e",
+  "evaluated_events": 649,
+  "evaluated_stars": 110,
+  "seeds": {
+    "42": {
+      "source_predictions_sha256": "b9d2792e0e0671818d80d6eb6468a49a153b9431b11672fae397d6c8010abead",
+      "median_peak_time_error": 20.0,
+      "peak_within_two_cadences": 28,
+      "mean_absolute_error_over_observed_peak": {
+        "curve_auxiliary": {
+          "peak": 0.7371445703625308,
+          "tail": 0.5271857119451795
+        },
+        "equal_light_flat": {
+          "peak": 0.9308890177565575,
+          "tail": 0.20888650063100947
+        },
+        "exponential": {
+          "peak": 0.994159915437793,
+          "tail": 0.267566351895413
+        },
+        "trained_individual_decay": {
+          "peak": 0.7280133214989527,
+          "tail": 0.4170824878144448
+        },
+        "zero": {
+          "peak": 1.0,
+          "tail": 0.253975271915839
+        }
+      },
+      "paired_exponential_minus_control": {
+        "curve_auxiliary": {
+          "peak": [
+            0.17537517450263987,
+            0.3163366831225654
+          ],
+          "tail": [
+            -0.4206174262343666,
+            -0.13963997034239384
+          ]
+        },
+        "equal_light_flat": {
+          "peak": [
+            0.012103791692995166,
+            0.1738066864901317
+          ],
+          "tail": [
+            0.03860517781399916,
+            0.09179858330544058
+          ]
+        },
+        "trained_individual_decay": {
+          "peak": [
+            0.20403506182386516,
+            0.31606656182101633
+          ],
+          "tail": [
+            -0.28152843889018925,
+            -0.0522313323028402
+          ]
+        },
+        "zero": {
+          "peak": [
+            -0.05975150490246215,
+            0.10904492619679196
+          ],
+          "tail": [
+            -0.01666681563405958,
+            0.06385422460249962
+          ]
+        }
+      },
+      "amplitude_calibrated_on_other_stars": {
+        "calibration_events": 820,
+        "calibration_stars": 113,
+        "calibration_objective": "One nonnegative multiplier per arm, fitted on the calibration stars. Equal weights to normalized peak MAE and normalized late-tail MAE per event.",
+        "zero_brightness_reference": {
+          "peak_mae": 1.0,
+          "tail_mae": 0.25397527188553626
+        },
+        "measurements": {
+          "curve_auxiliary": {
+            "multiplier": 0.5555263905828064,
+            "peak_mae": 0.7370581545128813,
+            "tail_mae": 0.2698663352424379,
+            "rebound_rate": 0.43605546995377503
+          },
+          "equal_light_flat": {
+            "multiplier": 4.268971184165263,
+            "peak_mae": 0.8261091635984745,
+            "tail_mae": 0.2790211279004917,
+            "rebound_rate": 0.0061633281972265025
+          },
+          "exponential": {
+            "multiplier": 1.4595607021708787,
+            "peak_mae": 1.0178917015016116,
+            "tail_mae": 0.28490558979580893,
+            "rebound_rate": 0.0061633281972265025
+          },
+          "trained_individual_decay": {
+            "multiplier": 0.6679841253989918,
+            "peak_mae": 0.7409282781363681,
+            "tail_mae": 0.26841406515979865,
+            "rebound_rate": 0.3929121725731895
+          }
+        },
+        "difference_vs_curve_ci95_by_star": {
+          "equal_light_flat": {
+            "peak_mae": [
+              0.024355681393743944,
+              0.174541033672069
+            ],
+            "tail_mae": [
+              -0.06614209696888698,
+              0.12958023724971868
+            ],
+            "rebound_rate": [
+              -0.5139932362406588,
+              -0.3419170423277327
+            ]
+          },
+          "exponential": {
+            "peak_mae": [
+              0.21221600669735308,
+              0.38267089326878156
+            ],
+            "tail_mae": [
+              -0.04898552456176112,
+              0.06925487669622854
+            ],
+            "rebound_rate": [
+              -0.5139932362406588,
+              -0.3419170423277327
+            ]
+          },
+          "trained_individual_decay": {
+            "peak_mae": [
+              -9.22398550711082e-05,
+              0.00953985108797507
+            ],
+            "tail_mae": [
+              -0.008492196657381637,
+              0.010082251748531619
+            ],
+            "rebound_rate": [
+              -0.06389915669812021,
+              -0.023192149304903945
+            ]
+          }
+        }
+      }
+    },
+    "43": {
+      "source_predictions_sha256": "ce689232f33ba799ba771bb231a51b78e0012a5fcfedcc7904ce7ad6688bf27c",
+      "median_peak_time_error": 18.0,
+      "peak_within_two_cadences": 49,
+      "mean_absolute_error_over_observed_peak": {
+        "curve_auxiliary": {
+          "peak": 0.7539769594863496,
+          "tail": 0.47160225372875175
+        },
+        "equal_light_flat": {
+          "peak": 0.9880999145681726,
+          "tail": 0.2116031780894356
+        },
+        "exponential": {
+          "peak": 1.0027876580675439,
+          "tail": 0.2778649384792677
+        },
+        "trained_individual_decay": {
+          "peak": 0.7516958917954948,
+          "tail": 0.3719390212791456
+        },
+        "zero": {
+          "peak": 1.0,
+          "tail": 0.253975271915839
+        }
+      },
+      "paired_exponential_minus_control": {
+        "curve_auxiliary": {
+          "peak": [
+            0.18398494984091504,
+            0.30098428585584225
+          ],
+          "tail": [
+            -0.310374748335123,
+            -0.09695268730322645
+          ]
+        },
+        "equal_light_flat": {
+          "peak": [
+            0.00345788761772531,
+            0.028716824892967313
+          ],
+          "tail": [
+            0.033397686846146905,
+            0.13325407898341288
+          ]
+        },
+        "trained_individual_decay": {
+          "peak": [
+            0.19602519334821492,
+            0.2968925075503318
+          ],
+          "tail": [
+            -0.18482124935950167,
+            -0.02068271808240404
+          ]
+        },
+        "zero": {
+          "peak": [
+            -0.08612209753206226,
+            0.20875003372614953
+          ],
+          "tail": [
+            -0.01295140792282569,
+            0.09980698217936201
+          ]
+        }
+      },
+      "amplitude_calibrated_on_other_stars": {
+        "calibration_events": 820,
+        "calibration_stars": 113,
+        "calibration_objective": "One nonnegative multiplier per arm, fitted on the calibration stars. Equal weights to normalized peak MAE and normalized late-tail MAE per event.",
+        "zero_brightness_reference": {
+          "peak_mae": 1.0,
+          "tail_mae": 0.25397527188553626
+        },
+        "measurements": {
+          "curve_auxiliary": {
+            "multiplier": 0.5904865074792123,
+            "peak_mae": 0.7469171167581431,
+            "tail_mae": 0.2566890110329743,
+            "rebound_rate": 0.31587057010785824
+          },
+          "equal_light_flat": {
+            "multiplier": 2.347315578564227,
+            "peak_mae": 1.049023026264104,
+            "tail_mae": 0.21685274861503642,
+            "rebound_rate": 0.053929121725731895
+          },
+          "exponential": {
+            "multiplier": 1.1682548404041806,
+            "peak_mae": 1.0163316955534603,
+            "tail_mae": 0.28808799183216044,
+            "rebound_rate": 0.04314329738058552
+          },
+          "trained_individual_decay": {
+            "multiplier": 0.6981564956393183,
+            "peak_mae": 0.7569042472402624,
+            "tail_mae": 0.25149753255092117,
+            "rebound_rate": 0.27889060092449924
+          }
+        },
+        "difference_vs_curve_ci95_by_star": {
+          "equal_light_flat": {
+            "peak_mae": [
+              0.13496126274092113,
+              0.6754837396665798
+            ],
+            "tail_mae": [
+              -0.10655049219884824,
+              0.012254642149328506
+            ],
+            "rebound_rate": [
+              -0.34195535828739904,
+              -0.18198853367980924
+            ]
+          },
+          "exponential": {
+            "peak_mae": [
+              0.1934158856296645,
+              0.3953537747210733
+            ],
+            "tail_mae": [
+              -0.028467804282654663,
+              0.0849696403680934
+            ],
+            "rebound_rate": [
+              -0.3518224023677938,
+              -0.19338916506609427
+            ]
+          },
+          "trained_individual_decay": {
+            "peak_mae": [
+              -0.0017276487029500695,
+              0.032175937544705
+            ],
+            "tail_mae": [
+              -0.010923819660762763,
+              0.001817493800430869
+            ],
+            "rebound_rate": [
+              -0.058472959466212844,
+              -0.01293033926585095
+            ]
+          }
+        }
+      }
+    },
+    "44": {
+      "source_predictions_sha256": "7ef1c4e5c5778a831e3f8dfafa091a2058ff2894dd25243f845edb72afa150a7",
+      "median_peak_time_error": 23.0,
+      "peak_within_two_cadences": 41,
+      "mean_absolute_error_over_observed_peak": {
+        "curve_auxiliary": {
+          "peak": 0.7314825521538236,
+          "tail": 0.5204371878281865
+        },
+        "equal_light_flat": {
+          "peak": 0.7468719158861724,
+          "tail": 0.5077623334930734
+        },
+        "exponential": {
+          "peak": 0.7611756443186153,
+          "tail": 0.5059443725539949
+        },
+        "trained_individual_decay": {
+          "peak": 0.722780697653737,
+          "tail": 0.37585284982300926
+        },
+        "zero": {
+          "peak": 1.0,
+          "tail": 0.253975271915839
+        }
+      },
+      "paired_exponential_minus_control": {
+        "curve_auxiliary": {
+          "peak": [
+            0.010096673020700171,
+            0.052726552142897766
+          ],
+          "tail": [
+            -0.03755363879823775,
+            5.74014556690863e-05
+          ]
+        },
+        "equal_light_flat": {
+          "peak": [
+            0.00035372213809353536,
+            0.03421103479712205
+          ],
+          "tail": [
+            -0.01324122563084088,
+            0.007434878362471398
+          ]
+        },
+        "trained_individual_decay": {
+          "peak": [
+            -0.0025253628602078773,
+            0.09330826492282229
+          ],
+          "tail": [
+            0.09257077809987936,
+            0.16518188333665704
+          ]
+        },
+        "zero": {
+          "peak": [
+            -0.3407667806675314,
+            -0.058603208523857336
+          ],
+          "tail": [
+            0.131492916205275,
+            0.41823382947022897
+          ]
+        }
+      },
+      "amplitude_calibrated_on_other_stars": {
+        "calibration_events": 820,
+        "calibration_stars": 113,
+        "calibration_objective": "One nonnegative multiplier per arm, fitted on the calibration stars. Equal weights to normalized peak MAE and normalized late-tail MAE per event.",
+        "zero_brightness_reference": {
+          "peak_mae": 1.0,
+          "tail_mae": 0.25397527188553626
+        },
+        "measurements": {
+          "curve_auxiliary": {
+            "multiplier": 0.5555049692698307,
+            "peak_mae": 0.7333404158239516,
+            "tail_mae": 0.26370481504150556,
+            "rebound_rate": 0.38212634822804314
+          },
+          "equal_light_flat": {
+            "multiplier": 0.5660910172503455,
+            "peak_mae": 0.7452738892583427,
+            "tail_mae": 0.2686754934678653,
+            "rebound_rate": 0.36517719568567025
+          },
+          "exponential": {
+            "multiplier": 0.5654855585177949,
+            "peak_mae": 0.7526716764619754,
+            "tail_mae": 0.2680852479704544,
+            "rebound_rate": 0.36517719568567025
+          },
+          "trained_individual_decay": {
+            "multiplier": 0.736552175608669,
+            "peak_mae": 0.735056327342466,
+            "tail_mae": 0.2684282369622528,
+            "rebound_rate": 0.3189522342064715
+          }
+        },
+        "difference_vs_curve_ci95_by_star": {
+          "equal_light_flat": {
+            "peak_mae": [
+              0.003900447104433264,
+              0.021337333886365828
+            ],
+            "tail_mae": [
+              -0.008000123862814323,
+              0.015221670213849747
+            ],
+            "rebound_rate": [
+              -0.03225806451612903,
+              -0.005449221063854996
+            ]
+          },
+          "exponential": {
+            "peak_mae": [
+              0.008587816295885389,
+              0.034401303871278405
+            ],
+            "tail_mae": [
+              -0.006766900454807345,
+              0.012281805217428016
+            ],
+            "rebound_rate": [
+              -0.03225806451612903,
+              -0.005449221063854996
+            ]
+          },
+          "trained_individual_decay": {
+            "peak_mae": [
+              -0.00797519682839811,
+              0.017527209316749386
+            ],
+            "tail_mae": [
+              -0.003004350068244194,
+              0.017546408832133056
+            ],
+            "rebound_rate": [
+              -0.09825194323045049,
+              -0.03024733774316949
+            ]
+          }
+        }
+      }
+    }
+  }
+}

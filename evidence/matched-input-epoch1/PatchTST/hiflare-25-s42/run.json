@@ -1,0 +1,109 @@
+{
+  "identity": {
+    "arm": "hiflare",
+    "fraction": "25",
+    "seed": 42,
+    "data_contract_sha256": "8121ab9270412d077ad9cc317e8887b0ac17da108ec6e4fd1b84117a8a373097",
+    "initialization_sha256": "68facc3979181deb698fea3a4e88f84527c1c79b1fd304f505525335e16426d3",
+    "parameters": {
+      "total": 8658692,
+      "trainable": 8658692
+    },
+    "precision": "fp32",
+    "batch": 64,
+    "training_windows": 437574,
+    "steps_per_epoch": 6838,
+    "full_validation_windows": 210506,
+    "code_sha256": {
+      "train_scale.py": "df3d9463aa14d3b607e58212372770f5a7a1ccef8b0e9d11f7b5962e9c51932a",
+      "pilot.py": "d927e6e2bdd06684f234ee824a828fc01dbe937a6c18780d579c8cdcb81dcb5e",
+      "prepare.py": "ed9f41b8292f18dcd422c72ec81d8f96d397ad554f1feeafa9e0b41b6bcc8ab1"
+    },
+    "recipe": "PatchTST with the common four channels, numeric histories and dual activity targets",
+    "warmup_updates": 15,
+    "lr": 0.0001,
+    "label_smoothing": 0.0,
+    "heads": [
+      48,
+      480
+    ],
+    "early_stopping": {
+      "allow_after_epoch": 40,
+      "patience": 10,
+      "maximum_epoch": 80
+    },
+    "checkpoint_selection": "AP48 on shared full validation after each epoch",
+    "additional_protocol": {
+      "architecture": "PatchTST",
+      "depth": 2,
+      "adapter_sha256": "3c637e73ff138aa1479c31fbd0979798787726b4ed6001fef1358526bf675dbb",
+      "tslib_model_sha256": "5e99d5e9e1c420c56f12dfd4b8ccac86c3353df2bff366937f51aa97c6cc804c",
+      "reference_train_scale_sha256": "9a170b441cc4b1619099db5ba2252025c9af341950a0cca38d941ac1e0006dfd",
+      "reference_epoch1_scores_sha256": "3eed54c8772e431dfbc85dc69ade69bf3b2c40bfb41fa4676f6300384e9bc4e3",
+      "matched_inputs": "4 photometric channels plus the same 5 recent and 3 long-term features",
+      "history_fusion": "concatenation with projected flux features at both classification heads",
+      "budget": "first completed epoch at 25 per cent, seed 42",
+      "test_opened": false
+    }
+  },
+  "readiness": {
+    "same_split_loader": true,
+    "verified_flux_mask_and_48_labels": true,
+    "photometric_channels": 4,
+    "history_features": 5,
+    "rate_features": 3,
+    "heads": [
+      48,
+      480
+    ],
+    "checked_rows": 16
+  },
+  "epochs_done": 1,
+  "updates": 6838,
+  "presentations": 437574,
+  "cursor": 0,
+  "test_opened": false,
+  "validation": [
+    {
+      "step": 3000,
+      "epoch": 1,
+      "epoch_end": false,
+      "validation_seconds": 26.391,
+      "presentations": 192000,
+      "AP48": 0.12902632077067488,
+      "AP480": 0.624220676368179
+    },
+    {
+      "step": 6838,
+      "epoch": 1,
+      "epoch_end": true,
+      "validation_seconds": 26.14,
+      "presentations": 437574,
+      "AP48": 0.14534691003788267,
+      "AP480": 0.6525613093408058
+    }
+  ],
+  "best": {
+    "step": 6838,
+    "epoch": 1,
+    "epoch_end": true,
+    "validation_seconds": 26.14,
+    "presentations": 437574,
+    "AP48": 0.14534691003788267,
+    "AP480": 0.6525613093408058,
+    "checkpoint": "best_through_40.pt"
+  },
+  "best_through_40": {
+    "step": 6838,
+    "epoch": 1,
+    "epoch_end": true,
+    "validation_seconds": 26.14,
+    "presentations": 437574,
+    "AP48": 0.14534691003788267,
+    "AP480": 0.6525613093408058,
+    "checkpoint": "best_through_40.pt"
+  },
+  "elapsed_seconds": 183.19292990863323,
+  "status": "BUDGET_COMPLETE",
+  "last_loss": 0.48606082797050476
+}

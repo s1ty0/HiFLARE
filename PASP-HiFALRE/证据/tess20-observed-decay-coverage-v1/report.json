@@ -1,0 +1,1360 @@
+{
+  "status": "PASS",
+  "test_opened": false,
+  "protocol_sha256": "244a62ae2e422e1ce4f2724c20f85dcc484b36bb5b4aeefc14e32f69be0af293",
+  "code_sha256": "51ac83d51c4cb66215e94dea2c7bccc68fc0bfb7d30a78f1ca8850131ae1fa21",
+  "source_manifest_sha256": {
+    "tess20-predip-20261122/data-manifest.json": "116d76c829cbbe7a736c6d094fa50545cf033efac08118040bfb4a891b94af4a",
+    "tess20-local-pulse-warning-new-stars-v1/products.json": "2ad574354ac17c64b290bbc597e29312867a4ec9494a1bfb8b7811d3b92bc652",
+    "tess20-extended-heldout-20261123/products-reconciled.json": "55e4f85500eda76a308fc2211ed074f2d65e283087521acbfc57677eed31c107"
+  },
+  "source_counts": {
+    "220433363": {
+      "source_sha256": "3b938dab085416c227dfd4d29d3c9e642a19a3a97a9d9f13fbddebd5e78cf552",
+      "manifest": "tess20-predip-20261122/data-manifest.json",
+      "counts": {
+        "catalogued": 79,
+        "accepted_catalogue": 32,
+        "missing_peak_or_cut": 15,
+        "admitted": 14,
+        "other_catalogued_activity": 3
+      }
+    },
+    "441398770": {
+      "source_sha256": "7167f3c0fe899a5f088dd59d128611b4ecc20bb210d34a606bb47b1487160692",
+      "manifest": "tess20-predip-20261122/data-manifest.json",
+      "counts": {
+        "catalogued": 82,
+        "accepted_catalogue": 30,
+        "admitted": 20,
+        "missing_peak_or_cut": 7,
+        "other_catalogued_activity": 3
+      }
+    },
+    "272232401": {
+      "source_sha256": "cb61ac0ed737d0ab1ced60343eeca74e29731e09d43804653abe2ac9537f2d67",
+      "manifest": "tess20-predip-20261122/data-manifest.json",
+      "counts": {
+        "catalogued": 42,
+        "accepted_catalogue": 15,
+        "missing_peak_or_cut": 5,
+        "admitted": 10
+      }
+    },
+    "382258517": {
+      "source_sha256": "3ad999309db2f2041d8ae7ed1ed3f11da6f821c8c7de1307840a980158841b7b",
+      "manifest": "tess20-predip-20261122/data-manifest.json",
+      "counts": {
+        "catalogued": 27,
+        "accepted_catalogue": 15,
+        "admitted": 11,
+        "missing_peak_or_cut": 2,
+        "other_catalogued_activity": 1,
+        "observation_gap": 1
+      }
+    },
+    "140045538": {
+      "source_sha256": "607cce7c33b6e42f521e5834c8be94a9e5213768f160622df582d7d01d555552",
+      "manifest": "tess20-predip-20261122/data-manifest.json",
+      "counts": {
+        "catalogued": 48,
+        "accepted_catalogue": 14,
+        "missing_peak_or_cut": 1,
+        "admitted": 12,
+        "other_catalogued_activity": 1
+      }
+    },
+    "382552502": {
+      "source_sha256": "233648483728cca4d5014ad06e64855e1e04adc578e5f7f44d6c42d7bf140a62",
+      "manifest": "tess20-predip-20261122/data-manifest.json",
+      "counts": {
+        "catalogued": 34,
+        "accepted_catalogue": 14,
+        "admitted": 9,
+        "missing_peak_or_cut": 3,
+        "other_catalogued_activity": 1,
+        "weak_or_non_decreasing_prefix": 1
+      }
+    },
+    "160329609": {
+      "source_sha256": "ffbb07de6ad401811e906efd407cfd736ea607aea04859e65a41dea0879195da",
+      "manifest": "tess20-predip-20261122/data-manifest.json",
+      "counts": {
+        "catalogued": 37,
+        "accepted_catalogue": 13,
+        "missing_peak_or_cut": 3,
+        "admitted": 9,
+        "other_catalogued_activity": 1
+      }
+    },
+    "283866910": {
+      "source_sha256": "3dbca45fcf0ebe81d962b810e69f96aab2a01f047a22ff92bfdb42de62cba4c8",
+      "manifest": "tess20-predip-20261122/data-manifest.json",
+      "counts": {
+        "catalogued": 33,
+        "accepted_catalogue": 12,
+        "admitted": 9,
+        "missing_peak_or_cut": 2,
+        "weak_or_non_decreasing_prefix": 1
+      }
+    },
+    "77957301": {
+      "source_sha256": "82bd5852ab7b77a23bf14d6d57f189dc02fdd7143d12865d9dd9c76b57a0ef60",
+      "manifest": "tess20-predip-20261122/data-manifest.json",
+      "counts": {
+        "catalogued": 53,
+        "accepted_catalogue": 11,
+        "admitted": 9,
+        "missing_peak_or_cut": 1,
+        "observation_gap": 1
+      }
+    },
+    "220044948": {
+      "source_sha256": "d436f38aecad0908ed6ad2c0f7a80aa5babd4cd7c05a6ec8c157a046cf860b66",
+      "manifest": "tess20-predip-20261122/data-manifest.json",
+      "counts": {
+        "catalogued": 31,
+        "accepted_catalogue": 11,
+        "admitted": 8,
+        "missing_peak_or_cut": 3
+      }
+    },
+    "231017428": {
+      "source_sha256": "fc784d042ea84bdcdaed1c822d425986ecb8c728943bfb23a8b6aedba27c7758",
+      "manifest": "tess20-predip-20261122/data-manifest.json",
+      "counts": {
+        "catalogued": 33,
+        "accepted_catalogue": 11,
+        "admitted": 9,
+        "missing_peak_or_cut": 2
+      }
+    },
+    "160008866": {
+      "source_sha256": "cd097e17d9ab683d3e44d5a20ff81a41337814bdba4fc5e4208a786823e5f190",
+      "manifest": "tess20-predip-20261122/data-manifest.json",
+      "counts": {
+        "catalogued": 29,
+        "accepted_catalogue": 10,
+        "admitted": 5,
+        "missing_peak_or_cut": 4,
+        "observation_gap": 1
+      }
+    },
+    "294750180": {
+      "source_sha256": "13a71f733b67fefd81c1a5cd61f7f681a18b1edaf6695420a44deaf43d289363",
+      "manifest": "tess20-predip-20261122/data-manifest.json",
+      "counts": {
+        "catalogued": 22,
+        "accepted_catalogue": 10,
+        "admitted": 5,
+        "observation_gap": 3,
+        "missing_peak_or_cut": 1,
+        "weak_or_non_decreasing_prefix": 1
+      }
+    },
+    "122671519": {
+      "source_sha256": "41bf8e8a26c68ad1c475ab7cd866a88f62d8964737288ec68a7bebd0e224902e",
+      "manifest": "tess20-predip-20261122/data-manifest.json",
+      "counts": {
+        "catalogued": 32,
+        "accepted_catalogue": 8,
+        "admitted": 6,
+        "missing_peak_or_cut": 1,
+        "peak_outside_observed_range": 1
+      }
+    },
+    "201426753": {
+      "source_sha256": "f3efaa254358b4d3b99aaa0ed3b634735c2edbfc1f7bf44fa4fe6ce184a71754",
+      "manifest": "tess20-predip-20261122/data-manifest.json",
+      "counts": {
+        "catalogued": 20,
+        "accepted_catalogue": 8,
+        "missing_peak_or_cut": 4,
+        "admitted": 4
+      }
+    },
+    "220432563": {
+      "source_sha256": "418515eaf98afb80303f258452cce4a9d579def04aee61d92bfb23d30d035ace",
+      "manifest": "tess20-predip-20261122/data-manifest.json",
+      "counts": {
+        "catalogued": 16,
+        "accepted_catalogue": 8,
+        "admitted": 6,
+        "missing_peak_or_cut": 2
+      }
+    },
+    "141807839": {
+      "source_sha256": "6e35bc9d42411cc2aba819e31e49a40acdbf046edb1bd317be4d1ac6f4e60b3b",
+      "manifest": "tess20-local-pulse-warning-new-stars-v1/products.json",
+      "counts": {
+        "catalogued": 16,
+        "accepted_catalogue": 7,
+        "admitted": 4,
+        "missing_peak_or_cut": 3
+      }
+    },
+    "403237836": {
+      "source_sha256": "1ec4cd65496cbcce3a4f59e66e9339056719916309136d404141b306d247ea27",
+      "manifest": "tess20-local-pulse-warning-new-stars-v1/products.json",
+      "counts": {
+        "catalogued": 19,
+        "accepted_catalogue": 7,
+        "admitted": 6,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "197829751": {
+      "source_sha256": "94be732d157cdf5b448bd92852b55bd6f283ecc678c42236251a990386d90233",
+      "manifest": "tess20-local-pulse-warning-new-stars-v1/products.json",
+      "counts": {
+        "catalogued": 15,
+        "accepted_catalogue": 6,
+        "admitted": 6
+      }
+    },
+    "234506911": {
+      "source_sha256": "d97804085eea7013e6def3ea0a6cbcabb719d33cdcbc3dd0b54cf2f6f45a87ae",
+      "manifest": "tess20-local-pulse-warning-new-stars-v1/products.json",
+      "counts": {
+        "catalogued": 17,
+        "accepted_catalogue": 6,
+        "admitted": 4,
+        "missing_peak_or_cut": 2
+      }
+    },
+    "273512747": {
+      "source_sha256": "f4f25fc75019c9e4ec984623fe790054e99b080c62d7e04e4c72bd6703df3706",
+      "manifest": "tess20-local-pulse-warning-new-stars-v1/products.json",
+      "counts": {
+        "catalogued": 16,
+        "accepted_catalogue": 6,
+        "missing_peak_or_cut": 3,
+        "admitted": 2,
+        "other_catalogued_activity": 1
+      }
+    },
+    "142052876": {
+      "source_sha256": "352a5a6c92c21d4004e709c5e835b5c78d0f5d3545deddf439ac8515fb2fe3f0",
+      "manifest": "tess20-local-pulse-warning-new-stars-v1/products.json",
+      "counts": {
+        "catalogued": 9,
+        "accepted_catalogue": 5,
+        "admitted": 2,
+        "other_catalogued_activity": 1,
+        "peak_outside_observed_range": 2
+      }
+    },
+    "33864387": {
+      "source_sha256": "5c4d93186f09b796b87b0f96791226c356c56117c23c766d0b9de90a1eb5a3ed",
+      "manifest": "tess20-local-pulse-warning-new-stars-v1/products.json",
+      "counts": {
+        "catalogued": 4,
+        "accepted_catalogue": 3,
+        "admitted": 3
+      }
+    },
+    "381949410": {
+      "source_sha256": "a17f9670e92b2e9d13578c67b0b05e3c3ca2d0456c07157d670f567b91cb4ce9",
+      "manifest": "tess20-local-pulse-warning-new-stars-v1/products.json",
+      "counts": {
+        "catalogued": 11,
+        "accepted_catalogue": 2,
+        "admitted": 1,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "333680372": {
+      "source_sha256": "67eebd2ea04af5829e4d34693a4961c1c5937f0e8c9e70a4eabdeacb7872b5d7",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 31,
+        "accepted_catalogue": 11,
+        "missing_peak_or_cut": 8,
+        "admitted": 3
+      }
+    },
+    "246897668": {
+      "source_sha256": "de694c6ab37a5e145911efb18540aff4372f739dcec59d4e1a49b100d53962a5",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 38,
+        "accepted_catalogue": 10,
+        "admitted": 8,
+        "missing_peak_or_cut": 1,
+        "weak_or_non_decreasing_prefix": 1
+      }
+    },
+    "259845346": {
+      "source_sha256": "bceb735891bb4123086e591309ad391c1b6b31e34c55911ded409172363f4063",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 29,
+        "accepted_catalogue": 10,
+        "admitted": 8,
+        "missing_peak_or_cut": 2
+      }
+    },
+    "146819340": {
+      "source_sha256": "8fb027d90641f3740165be64cd92f118539e41938373e096c30940f928959d80",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 38,
+        "accepted_catalogue": 9,
+        "admitted": 7,
+        "missing_peak_or_cut": 2
+      }
+    },
+    "167457891": {
+      "source_sha256": "d6c8416b6b04431bb8a817ee573284f0c25aa2e214781e8049ba83319b859a39",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 15,
+        "accepted_catalogue": 9,
+        "missing_peak_or_cut": 5,
+        "admitted": 3,
+        "weak_or_non_decreasing_prefix": 1
+      }
+    },
+    "201795667": {
+      "source_sha256": "97870b5e4223b98730e2b841a123a628f5d77456eebb25847cebf85a31ea59d5",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 17,
+        "accepted_catalogue": 9,
+        "admitted": 7,
+        "missing_peak_or_cut": 1,
+        "other_catalogued_activity": 1
+      }
+    },
+    "314018646": {
+      "source_sha256": "084ad9a663c401bf7320b50965a9a9d0bb3fcc155f62db17fa035fc1ecc2e640",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 21,
+        "accepted_catalogue": 9,
+        "admitted": 6,
+        "missing_peak_or_cut": 3
+      }
+    },
+    "178947176": {
+      "source_sha256": "c27510f283d410a1a6382ab218bc66b99f1141498caaf62e82094cb79002f3d6",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 32,
+        "accepted_catalogue": 8,
+        "admitted": 7,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "268862481": {
+      "source_sha256": "bb8633e8e72d436306a6ab3209b677f0ee107e227cf023fc4757f05d4c28b8fa",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 13,
+        "accepted_catalogue": 8,
+        "missing_peak_or_cut": 3,
+        "admitted": 5
+      }
+    },
+    "29853348": {
+      "source_sha256": "03201cc0884b0b308c77bcd27d8513ed66a761d69889c4ddef8ba8f560d9f15e",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 18,
+        "accepted_catalogue": 7,
+        "admitted": 4,
+        "missing_peak_or_cut": 3
+      }
+    },
+    "143209291": {
+      "source_sha256": "e53ff66d07df9cb446c7581419268ae04d84d0897a812a2b76e1e4f50f480c2c",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 26,
+        "accepted_catalogue": 7,
+        "missing_peak_or_cut": 1,
+        "admitted": 6
+      }
+    },
+    "248354845": {
+      "source_sha256": "7a5c118724c989ff8becb9aebe953c4a7f07e7b907bb37564db3b6442bec8fee",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 29,
+        "accepted_catalogue": 7,
+        "missing_peak_or_cut": 3,
+        "admitted": 4
+      }
+    },
+    "289706625": {
+      "source_sha256": "6edd2d67c391d6c9c003f207bfce242ba6fcdba40e0d5b2c72a8043410d6aca4",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 16,
+        "accepted_catalogue": 7,
+        "missing_peak_or_cut": 3,
+        "admitted": 4
+      }
+    },
+    "326446019": {
+      "source_sha256": "a285050102c7fea59ef7595a906a714f2fb2f4e63c25f2b3ff5c8566a723f2a8",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 21,
+        "accepted_catalogue": 7,
+        "admitted": 3,
+        "missing_peak_or_cut": 3,
+        "weak_or_non_decreasing_prefix": 1
+      }
+    },
+    "394137224": {
+      "source_sha256": "11ac3428d46e76cfddb546001f76563b89e1099c2db3a0581ce0fb819f26a0fb",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 13,
+        "accepted_catalogue": 7,
+        "admitted": 7
+      }
+    },
+    "427346731": {
+      "source_sha256": "b3df9a4df26a7cffa775b27ae72722a0bc1c1795918ad40ccf63477f3bd52101",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 16,
+        "accepted_catalogue": 7,
+        "admitted": 3,
+        "missing_peak_or_cut": 4
+      }
+    },
+    "9210746": {
+      "source_sha256": "7df6fd48358599bf8b5de2562247351a63109a7977eb9aa161c75f1750e9ba2f",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 20,
+        "accepted_catalogue": 6,
+        "admitted": 4,
+        "missing_peak_or_cut": 2
+      }
+    },
+    "49593799": {
+      "source_sha256": "633b1bb0db776d80372bcbc5ce31ba1dfe84e79b6f2c5897e2d45346de643263",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 12,
+        "accepted_catalogue": 6,
+        "admitted": 5,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "224225152": {
+      "source_sha256": "f449df15a56102211fd1efb4e6d8134337687659d3ab51ede6d82c8e55104afc",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 21,
+        "accepted_catalogue": 6,
+        "missing_peak_or_cut": 3,
+        "admitted": 3
+      }
+    },
+    "281670243": {
+      "source_sha256": "5e66f5ecaeb96152fb036ab4a493405b3723bd6305ffd35bd257dfb30c27e928",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 14,
+        "accepted_catalogue": 6,
+        "admitted": 4,
+        "missing_peak_or_cut": 2
+      }
+    },
+    "5656273": {
+      "source_sha256": "86f8f1690530448933a8220f0411c03c7f47fb61c68e8038bb662936e86af97a",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 13,
+        "accepted_catalogue": 5,
+        "admitted": 5
+      }
+    },
+    "123480394": {
+      "source_sha256": "71694e6373f879a9546da3a693d73a2b8a28bcbbf65440ffbeebb775440e91c5",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 19,
+        "accepted_catalogue": 5,
+        "admitted": 3,
+        "observation_gap": 1,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "166808151": {
+      "source_sha256": "c239a480baeea3930faea2808447c4910c9e3a3c110b81acb7075da18289e0f8",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 15,
+        "accepted_catalogue": 5,
+        "admitted": 4,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "200364466": {
+      "source_sha256": "93b1522b02f7e113b10da2723d9736c05069f330de2c2da7f616a7230eb18e91",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 19,
+        "accepted_catalogue": 5,
+        "missing_peak_or_cut": 1,
+        "admitted": 4
+      }
+    },
+    "237885807": {
+      "source_sha256": "7212c7e67c4b0ab1c65849c9ec1d0e5c16adfebc58fcd009f25ce73ca455399b",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 10,
+        "accepted_catalogue": 5,
+        "admitted": 5
+      }
+    },
+    "299798795": {
+      "source_sha256": "64309c1fca09533a9eb2e10bccfc6a677539eca24e6937753b2431e8f330e0c1",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 12,
+        "accepted_catalogue": 5,
+        "admitted": 4,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "302962949": {
+      "source_sha256": "763907e7b80c04b5252fadd78eccad2c0e555161464d09509a44dbce13e7e73c",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 15,
+        "accepted_catalogue": 5,
+        "missing_peak_or_cut": 1,
+        "admitted": 4
+      }
+    },
+    "471016669": {
+      "source_sha256": "b931ad9baea6691f7e976111a099daccd8926735c0e75128274ce939c3a20f7e",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 19,
+        "accepted_catalogue": 5,
+        "missing_peak_or_cut": 3,
+        "admitted": 2
+      }
+    },
+    "38586438": {
+      "source_sha256": "f8c3b52c5d157228e081418b4ee56060de85617f21c0feab871030a91a170369",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 15,
+        "accepted_catalogue": 4,
+        "missing_peak_or_cut": 2,
+        "admitted": 2
+      }
+    },
+    "47424873": {
+      "source_sha256": "97079c3d1788b0d650fdf1d20d23351585e6a8d37edb7bfa1b6a5852a1103703",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 19,
+        "accepted_catalogue": 4,
+        "admitted": 2,
+        "missing_peak_or_cut": 2
+      }
+    },
+    "89205615": {
+      "source_sha256": "43fa14454f830d8e584d4b8e118946a568a43edd465eca80f721ad9a871ed18c",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 23,
+        "accepted_catalogue": 4,
+        "missing_peak_or_cut": 2,
+        "admitted": 2
+      }
+    },
+    "201753428": {
+      "source_sha256": "dae64a1f81a9af8db02fbc050cd2ebbb5bb6ca8cbe98eb5a6673deda8516934c",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 8,
+        "accepted_catalogue": 4,
+        "weak_or_non_decreasing_prefix": 1,
+        "admitted": 3
+      }
+    },
+    "229807000": {
+      "source_sha256": "de59a79917f8ec2328428dbbbaab7c1e292cd5caa60874f2d4ce0bdfeb976734",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 11,
+        "accepted_catalogue": 4,
+        "missing_peak_or_cut": 2,
+        "admitted": 2
+      }
+    },
+    "231020638": {
+      "source_sha256": "b9a6bf0bdfe2838aa6fbf3be7be39eb5d7c0d3e66fb8eb96db28750840375150",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 13,
+        "accepted_catalogue": 4,
+        "admitted": 4
+      }
+    },
+    "238176832": {
+      "source_sha256": "3512a46b8fbe3a186ce6c25b2c2f121c747332c80bfaa68ba5389d8afbe7b712",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 13,
+        "accepted_catalogue": 4,
+        "admitted": 2,
+        "missing_peak_or_cut": 2
+      }
+    },
+    "255563650": {
+      "source_sha256": "1c3115be01d50dd33cb22bf93e49c76449ee51feb972653c5dfda33b0ef283ba",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 9,
+        "accepted_catalogue": 4,
+        "missing_peak_or_cut": 2,
+        "admitted": 2
+      }
+    },
+    "266998480": {
+      "source_sha256": "ad67bb9b64850d26538fa302372a33a7b11a0c219380d8e010eaefe4d52f0b67",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 17,
+        "accepted_catalogue": 4,
+        "missing_peak_or_cut": 2,
+        "admitted": 2
+      }
+    },
+    "382043650": {
+      "source_sha256": "4f05916b2129a04ab8b64703ee626224d70941d33f9c40689540b5a187a30010",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 8,
+        "accepted_catalogue": 4,
+        "admitted": 4
+      }
+    },
+    "425933644": {
+      "source_sha256": "c2a65f4d32b75509eefd5bdf36d37dc637bd4e3a6d4520a68ca95c6ede19a123",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 13,
+        "accepted_catalogue": 4,
+        "admitted": 4
+      }
+    },
+    "10863087": {
+      "source_sha256": "ee5bf7de49876b8b9465f9fcd103c8d340d420dc3a6ebcb2968c476f2a5e01da",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 20,
+        "accepted_catalogue": 3,
+        "admitted": 1,
+        "missing_peak_or_cut": 2
+      }
+    },
+    "49672084": {
+      "source_sha256": "469c77e3b0e1f53a3f39dbf25d7b264ee2db1f2f38226d1c5df546326d393eae",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 16,
+        "accepted_catalogue": 3,
+        "admitted": 3
+      }
+    },
+    "64053930": {
+      "source_sha256": "40d4f9a297805fda712168c955698afd163517e8a77d77f89a6acc3c138b7f30",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 15,
+        "accepted_catalogue": 3,
+        "missing_peak_or_cut": 2,
+        "admitted": 1
+      }
+    },
+    "80427281": {
+      "source_sha256": "d4ac65d702d7474f70e0537b143171a93dad3d32e7a3da1831500c1bdda7ab4e",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 13,
+        "accepted_catalogue": 3,
+        "admitted": 2,
+        "weak_or_non_decreasing_prefix": 1
+      }
+    },
+    "159966544": {
+      "source_sha256": "b46bd44de5587905bdc2fe908a75367a11c69ad57effc27888eabfed6439647d",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 13,
+        "accepted_catalogue": 3,
+        "admitted": 2,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "198003939": {
+      "source_sha256": "31b6e9727b6a44f4335a32acc88ea84eb8ad5e0a608d9f388f825cd2a0f38d9c",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 5,
+        "accepted_catalogue": 3,
+        "admitted": 2,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "231267979": {
+      "source_sha256": "83ae7f0699ac141974b33f247309687d4215d1e3b39a8122f4b86387ffb1f536",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 11,
+        "accepted_catalogue": 3,
+        "admitted": 2,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "234290432": {
+      "source_sha256": "3cab8a2fff751c5a02f3274a547c0eeafde1a843d13ce0aba7129512cb79107a",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 7,
+        "accepted_catalogue": 3,
+        "admitted": 3
+      }
+    },
+    "250134805": {
+      "source_sha256": "0e38fcee0dada5935e4138ae76705f20eb55c91db769e6a3c7cd08d19edde1bd",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 20,
+        "accepted_catalogue": 3,
+        "admitted": 2,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "260889990": {
+      "source_sha256": "229aa1a18f1eeb695cd77f7c3969a3c36028ba61961ea5ecb9aa0cf5633c0f42",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 13,
+        "accepted_catalogue": 3,
+        "admitted": 3
+      }
+    },
+    "266680732": {
+      "source_sha256": "dbe989faede6a97363d73b1a37c15ad1e4e30758fe00f10fa1d5fbc33eea6ce6",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 16,
+        "accepted_catalogue": 3,
+        "missing_peak_or_cut": 2,
+        "admitted": 1
+      }
+    },
+    "355766445": {
+      "source_sha256": "10693c5107c6f87e8a7dfd98fcbae15e191fe876ef25063bdbccf40914e5223b",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 4,
+        "accepted_catalogue": 3,
+        "admitted": 3
+      }
+    },
+    "593228": {
+      "source_sha256": "804ee04ec82c7f5a07229d689476769a9e5cecd3cf021f8d0808be53aa880ffa",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 11,
+        "accepted_catalogue": 2,
+        "admitted": 1,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "2760232": {
+      "source_sha256": "e80dc21fff8bfb2f2934890c0dc381611910362e579cbb694947833eaa4ddc6d",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 9,
+        "accepted_catalogue": 2,
+        "missing_peak_or_cut": 1,
+        "admitted": 1
+      }
+    },
+    "5796048": {
+      "source_sha256": "cbc752349ff7cf59942c68593d221a572cd2e44410bff4269235e6e789249cc6",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 9,
+        "accepted_catalogue": 2,
+        "admitted": 2
+      }
+    },
+    "11974826": {
+      "source_sha256": "fc5afb037b78487396b17319b80c06becdd571bde9ae1a1f25802ee5c2eda58a",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 8,
+        "accepted_catalogue": 2,
+        "admitted": 2
+      }
+    },
+    "31740375": {
+      "source_sha256": "3c6c1139852713625bc977e0150433f1edbc3874801462e114690212d4f9227f",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 7,
+        "accepted_catalogue": 2,
+        "admitted": 2
+      }
+    },
+    "50745582": {
+      "source_sha256": "c69cc8b27003ce2498db586f00708e40483134fe2cb4cfe70a12fc92f7cc4bb5",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 18,
+        "accepted_catalogue": 2,
+        "missing_peak_or_cut": 2
+      }
+    },
+    "95328477": {
+      "source_sha256": "54d76153fb40c2e1c4be9e66f62718e7152c1fb8c0a1aefccfad6c70a4c908c8",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 11,
+        "accepted_catalogue": 2,
+        "admitted": 2
+      }
+    },
+    "98796342": {
+      "source_sha256": "d229b11cd857b84aad22a0d892699b4b296c94f6f5b2cc567ed023f6b0efd474",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 12,
+        "accepted_catalogue": 2,
+        "admitted": 1,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "117748478": {
+      "source_sha256": "6ad5b808fff4867124b827ab838da0ebb6ad8b4833a2efbf6f9f886b645e3f0c",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 12,
+        "accepted_catalogue": 2,
+        "missing_peak_or_cut": 1,
+        "admitted": 1
+      }
+    },
+    "201292296": {
+      "source_sha256": "890d97c6184d07e6d7bca76e6bd64ce8815f3eb4246182ad677437be0df4ec42",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 10,
+        "accepted_catalogue": 2,
+        "admitted": 1,
+        "peak_outside_observed_range": 1
+      }
+    },
+    "201878287": {
+      "source_sha256": "82d2e449cd6dac1594c10d5772d99901d7f85888798339edfc077b41db3832f1",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 9,
+        "accepted_catalogue": 2,
+        "admitted": 1,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "206478549": {
+      "source_sha256": "e39744f2f4b1d92ffa5ee1bcade4296a14590e2567c4598690c9799afb77eb28",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 13,
+        "accepted_catalogue": 2,
+        "admitted": 2
+      }
+    },
+    "206542524": {
+      "source_sha256": "572c85f868bf963547a1e48edec0c34944b321559dbcb7c0a6ab140d5d3ab536",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 6,
+        "accepted_catalogue": 2,
+        "admitted": 2
+      }
+    },
+    "219244444": {
+      "source_sha256": "8e2a41c9edaaea385a4b5ab670e4bcb97176c962eea1c3785259c0720fa10e2d",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 12,
+        "accepted_catalogue": 2,
+        "admitted": 2
+      }
+    },
+    "220622233": {
+      "source_sha256": "ffecfe59cb1810fd72f78e1fff505bf468add7533fb33d29c0c21a9d010c54f0",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 3,
+        "accepted_catalogue": 2,
+        "admitted": 2
+      }
+    },
+    "270038761": {
+      "source_sha256": "0bba6fd81338a5f835b157c517b240fd007b35acc0bd48f2be4513014bcbb208",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 19,
+        "accepted_catalogue": 2,
+        "admitted": 1,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "274017928": {
+      "source_sha256": "d8c6b864c62db35a4aec091ed054fdb56b44d1ce416c845d08a7942349912885",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 17,
+        "accepted_catalogue": 2,
+        "admitted": 2
+      }
+    },
+    "290496318": {
+      "source_sha256": "2e0d080ad6e04692990c691bfb3e26abd3ae67bb1588a2a721bf71226df3c8fa",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 10,
+        "accepted_catalogue": 2,
+        "admitted": 2
+      }
+    },
+    "294754396": {
+      "source_sha256": "dbe5956e95f8ce8e88a4d36d5be2d4fd450120138f52de4871d0751366204807",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 5,
+        "accepted_catalogue": 2,
+        "missing_peak_or_cut": 1,
+        "peak_outside_observed_range": 1
+      }
+    },
+    "388857263": {
+      "source_sha256": "de4ad9ac6617807e3ad43c36f86876981ea01d74033e9e9e48ee9076821e5541",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 2,
+        "accepted_catalogue": 2,
+        "admitted": 2
+      }
+    },
+    "24452802": {
+      "source_sha256": "8296c912bbac008915603e645467060f9f921477f39809f779fddd5368c20e47",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 5,
+        "accepted_catalogue": 1,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "32811633": {
+      "source_sha256": "793bd45c9e54bc1c2b3a52fd026b7cfc376f3299c044b8c4b057c52e6b74fb13",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 1,
+        "accepted_catalogue": 1,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "43605290": {
+      "source_sha256": "c718ac3d92790be3afd7cb4738764989759a34b47bbde91a2ffe4f95a0bbb3f7",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 2,
+        "accepted_catalogue": 1,
+        "admitted": 1
+      }
+    },
+    "44796808": {
+      "source_sha256": "93df73e2044d1bd7c0fdfdf52f89b44355b8fcf1d71257cdbbbe2295696a7ae3",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 5,
+        "accepted_catalogue": 1,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "55003990": {
+      "source_sha256": "f9048632a0cb6e6019c47a578caac4583cebb9bac34d4342b9f96718a906d70d",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 3,
+        "accepted_catalogue": 1,
+        "admitted": 1
+      }
+    },
+    "60764070": {
+      "source_sha256": "fa3d6dce872051f6924987fc22eef7de8bdd8d4d15f577f1e0b1e6aa31803db7",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 3,
+        "accepted_catalogue": 1,
+        "admitted": 1
+      }
+    },
+    "78055893": {
+      "source_sha256": "158202cec461024ceb65ea80ab71cba00f6dbf7c778e7b1c9c2b9a69e4813f09",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 5,
+        "accepted_catalogue": 1,
+        "admitted": 1
+      }
+    },
+    "89502706": {
+      "source_sha256": "ccf8b17579b50bbd3620498d792b9e58093d45518ce10bce06c7085843b04647",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 5,
+        "accepted_catalogue": 1,
+        "admitted": 1
+      }
+    },
+    "115242300": {
+      "source_sha256": "de2f9ca28e24a911e648f73fa8800fb28392216592e59955887e84bf5de74953",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 7,
+        "accepted_catalogue": 1,
+        "admitted": 1
+      }
+    },
+    "117874959": {
+      "source_sha256": "0cfa25e39f83f0714a66918982660f8e49a79868fd6b088e155f86f8290426ce",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 5,
+        "accepted_catalogue": 1,
+        "observation_gap": 1
+      }
+    },
+    "142305549": {
+      "source_sha256": "e5d6f78f6e4add2e489c1a6888777625b0f9513728f3c3c847fe04191f708da2",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 3,
+        "accepted_catalogue": 1,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "158624542": {
+      "source_sha256": "5559ffc112a022bf6b185f411fd18bc2e31527dc6abeffd58fccc6bd9c3ed8f7",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 15,
+        "accepted_catalogue": 1,
+        "admitted": 1
+      }
+    },
+    "165941377": {
+      "source_sha256": "7749370cb8dd91cb8a113108779108a8c26c876a00273255045be6625106c255",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 8,
+        "accepted_catalogue": 1,
+        "admitted": 1
+      }
+    },
+    "169148174": {
+      "source_sha256": "07453a697b6252b4dff4e13c433d1c767c357782c62c70dda8b32e8f00c0877a",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 10,
+        "accepted_catalogue": 1,
+        "admitted": 1
+      }
+    },
+    "192543856": {
+      "source_sha256": "aedaf7c66c6ec81a4b6bd5c4eef4e7a1c563867702ba74670bd4de366fc7eebf",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 7,
+        "accepted_catalogue": 1,
+        "admitted": 1
+      }
+    },
+    "197598732": {
+      "source_sha256": "721b8adce6d898c76871960a4cafccfba6ec4b699feab237ade5b9d5e27a595a",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 6,
+        "accepted_catalogue": 1,
+        "admitted": 1
+      }
+    },
+    "200368439": {
+      "source_sha256": "aab9c687a56b2ad82938a8e6dfc7291b6ef409ef090bafa3a0f15d82eee4492d",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 3,
+        "accepted_catalogue": 1,
+        "admitted": 1
+      }
+    },
+    "201248233": {
+      "source_sha256": "f47a9e6e56ffc1e3f7100014b69a08510ef945db4ba143328583e60d2519a25f",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 2,
+        "accepted_catalogue": 1,
+        "admitted": 1
+      }
+    },
+    "201289286": {
+      "source_sha256": "b8492d28b9315898c70be2bf59b57884522389894906c81651315b6a3263b657",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 7,
+        "accepted_catalogue": 1,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "207199350": {
+      "source_sha256": "10b794d5fb39b06aaf4dd33fe1905bad049d2d44e91e303b9587c32be87e7041",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 1,
+        "accepted_catalogue": 1,
+        "admitted": 1
+      }
+    },
+    "220539110": {
+      "source_sha256": "c2325af0403df2012835fc3e92813e1c7d3f9b8e1d4d9c207fc99662290db840",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 7,
+        "accepted_catalogue": 1,
+        "admitted": 1
+      }
+    },
+    "231799463": {
+      "source_sha256": "e4303db200e87943b4e5ea40679f41c0ce940229f5033683d0418b22db26571b",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 1,
+        "accepted_catalogue": 1,
+        "admitted": 1
+      }
+    },
+    "231835378": {
+      "source_sha256": "63a3768d50be9daaa8870e9e5ab8a4d3d76bb4420493b5ced40f349af9e4c441",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 7,
+        "accepted_catalogue": 1,
+        "admitted": 1
+      }
+    },
+    "234509975": {
+      "source_sha256": "b99eac543edf3031fc9a060b7515ecebbbb2ca2f0a9e838c99ef73d0e1598e9e",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 4,
+        "accepted_catalogue": 1,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "250136335": {
+      "source_sha256": "3b048cadc8457ae0849ca2bcc29e69056b3b59e8edddcdfe5a4542ed9be7424e",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 2,
+        "accepted_catalogue": 1,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "251845153": {
+      "source_sha256": "317d9340264983b9e803ee122fc1461e77d966204bf145daf64f3e9598f1850b",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 15,
+        "accepted_catalogue": 1,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "262575578": {
+      "source_sha256": "42ea48ea3a1b6d0c73a5a9a1fb7ba41df677c70b34b596ae22ba8ef663fffd9d",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 6,
+        "accepted_catalogue": 1,
+        "admitted": 1
+      }
+    },
+    "273416539": {
+      "source_sha256": "4d2af6605bc3554d5285a5f6c92816daed1a9ca8adb435d519b4be89d7f4875d",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 6,
+        "accepted_catalogue": 1,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "279536940": {
+      "source_sha256": "a3e965bbcbf5a7b4e8f17a1146a19c595d9d47bc9241f615f40d6055cc33208e",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 10,
+        "accepted_catalogue": 1,
+        "admitted": 1
+      }
+    },
+    "287187481": {
+      "source_sha256": "1c79dd5f39824d38f582cc677a777337ded7856d47a07767423f5535c10781a2",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 5,
+        "accepted_catalogue": 1,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "304032310": {
+      "source_sha256": "3ca9e7958b34f817ed067713e76169c8a53ad26f6cf63ea60a6190bf8bcde592",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 8,
+        "accepted_catalogue": 1,
+        "missing_peak_or_cut": 1
+      }
+    },
+    "332799564": {
+      "source_sha256": "83ab82d8abc84c7c9ee07ddb16c815f287d82826212bb149653ce6c957ce2a55",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 3,
+        "accepted_catalogue": 1,
+        "admitted": 1
+      }
+    },
+    "431589361": {
+      "source_sha256": "8959f4eea7980915cd2b6467131f55822ed51fcaf0127e4b999dcc1bc92a6550",
+      "manifest": "tess20-extended-heldout-20261123/products-reconciled.json",
+      "counts": {
+        "catalogued": 1,
+        "accepted_catalogue": 1,
+        "admitted": 1
+      }
+    }
+  },
+  "calibration_events": 146,
+  "holdout_events": 264,
+  "calibration_stars": 16,
+  "holdout_stars": 98,
+  "events_with_finite_native_tau": 263,
+  "evaluation_native_tau_minutes_p10_p50_p90": [
+    2.6313606933538756,
+    5.296295658598367,
+    16.38449955988826
+  ],
+  "evaluation_coarse_tau_minutes_p10_p50_p90": [
+    2.6401347563920714,
+    5.447673544147355,
+    17.896919609989308
+  ],
+  "fixed_tau_bins": 4.0,
+  "fixed_candidate_errors": [
+    0.6183110256875888,
+    0.5729209718529185,
+    0.5081952352589659,
+    0.4412915361881158,
+    0.3234419613148652,
+    0.23787913675335212,
+    0.16143442511753006,
+    0.1525027168458721,
+    0.1800579914495688,
+    0.23440204781999668,
+    0.2815892191545905,
+    0.3123741081550568
+  ],
+  "adaptive_calibration": {
+    "coarse_exponential": {
+      "weights": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "calibration_error": [
+        0.1525027168458721,
+        0.13724505739889234,
+        0.1445585195922108,
+        0.16708538847793244,
+        0.20082698568601376
+      ],
+      "selected_fraction": 0.25
+    },
+    "native_exponential": {
+      "weights": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "calibration_error": [
+        0.1525027168458721,
+        0.13787944926036266,
+        0.1423144335024771,
+        0.1616510469241639,
+        0.19324853473224368
+      ],
+      "selected_fraction": 0.25
+    }
+  },
+  "selected_linear_multiplier": 0.25,
+  "linear_candidate_errors": [
+    0.19848721391947957,
+    0.24859450279244313,
+    0.3293475563776603,
+    0.38950449687639854,
+    0.4644095481525594,
+    0.5058808515931408
+  ],
+  "holdout_error": {
+    "fixed_exponential": 0.15114795995713645,
+    "stay_level": 0.35046569555785284,
+    "coarse_exponential": 0.14545135877443288,
+    "coarse_exponential_unshrunk": 0.2076270343116146,
+    "native_exponential": 0.14361014389786805,
+    "native_exponential_unshrunk": 0.19718483472348045,
+    "linear": 0.19984056220344848
+  },
+  "paired_error_difference_ci95_by_star": {
+    "coarse_minus_fixed": [
+      -0.011971254359580902,
+      0.0004967350672108725
+    ],
+    "native_minus_fixed": [
+      -0.013436119536373758,
+      -0.001661427988561932
+    ],
+    "native_minus_coarse": [
+      -0.0031345085337771733,
+      -0.00015821773639429973
+    ],
+    "native_minus_linear": [
+      -0.07393212583985631,
+      -0.03729861737031911
+    ]
+  },
+  "scores_sha256": "953d54f781f79e9150ecb0f6583d43bc07bc2c6fdd0e8b49c421e595089beefa"
+}

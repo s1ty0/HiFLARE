@@ -1,0 +1,124 @@
+{
+  "identity": {
+    "arm": "hiflare",
+    "fraction": "100",
+    "seed": 42,
+    "data_contract_sha256": "8121ab9270412d077ad9cc317e8887b0ac17da108ec6e4fd1b84117a8a373097",
+    "initialization_sha256": "b5206e29522f0d9584bf4eda74cf6d7759d25bd3e054404974a2b1076c3f6be9",
+    "parameters": {
+      "total": 13397894,
+      "trainable": 13299333
+    },
+    "precision": "fp32",
+    "batch": 64,
+    "training_windows": 1750297,
+    "steps_per_epoch": 27349,
+    "full_validation_windows": 210506,
+    "code_sha256": {
+      "train_scale.py": "df3d9463aa14d3b607e58212372770f5a7a1ccef8b0e9d11f7b5962e9c51932a",
+      "pilot.py": "d927e6e2bdd06684f234ee824a828fc01dbe937a6c18780d579c8cdcb81dcb5e",
+      "prepare.py": "ed9f41b8292f18dcd422c72ec81d8f96d397ad554f1feeafa9e0b41b6bcc8ab1"
+    },
+    "recipe": "Patent HiFLARE architecture and dual loss",
+    "warmup_updates": 15,
+    "lr": 0.0001,
+    "label_smoothing": 0.0,
+    "heads": [
+      48,
+      480
+    ],
+    "early_stopping": {
+      "allow_after_epoch": 40,
+      "patience": 10,
+      "maximum_epoch": 80
+    },
+    "checkpoint_selection": "AP48 on shared full validation after each epoch",
+    "additional_protocol": {
+      "masked_input": "h",
+      "target_epochs": 3,
+      "history_source_info_ablation": true,
+      "wrapper_sha256": "4020aca0c8734128860426dcd53c08e4909b7b86bc8f82925641a0757c418e36",
+      "reference_initialization_sha256": "b5206e29522f0d9584bf4eda74cf6d7759d25bd3e054404974a2b1076c3f6be9",
+      "reference_train_scale_sha256": "9a170b441cc4b1619099db5ba2252025c9af341950a0cca38d941ac1e0006dfd"
+    }
+  },
+  "readiness": {
+    "photometric_channels": 4,
+    "history_features": 5,
+    "rate_features": 3,
+    "matching_release_manifest": true,
+    "heads": [
+      48,
+      480
+    ],
+    "masked_input": "h",
+    "masked_input_is_zero": true,
+    "other_history_light_curve_and_labels_identical": true
+  },
+  "epochs_done": 3,
+  "updates": 82047,
+  "presentations": 5250891,
+  "cursor": 0,
+  "test_opened": false,
+  "validation": [
+    {
+      "step": 3000,
+      "epoch": 1,
+      "epoch_end": false,
+      "validation_seconds": 38.326,
+      "presentations": 192000,
+      "AP48": 0.1556004242044256,
+      "AP480": 0.6905270269604004
+    },
+    {
+      "step": 27349,
+      "epoch": 1,
+      "epoch_end": true,
+      "validation_seconds": 38.057,
+      "presentations": 1750297,
+      "AP48": 0.16000278110534819,
+      "AP480": 0.6946283600599618
+    },
+    {
+      "step": 54698,
+      "epoch": 2,
+      "epoch_end": true,
+      "validation_seconds": 37.765,
+      "presentations": 3500594,
+      "AP48": 0.16207976084568965,
+      "AP480": 0.6947792972078068
+    },
+    {
+      "step": 82047,
+      "epoch": 3,
+      "epoch_end": true,
+      "validation_seconds": 38.015,
+      "presentations": 5250891,
+      "AP48": 0.1634305691781848,
+      "AP480": 0.6975829593378357
+    }
+  ],
+  "best": {
+    "step": 82047,
+    "epoch": 3,
+    "epoch_end": true,
+    "validation_seconds": 38.015,
+    "presentations": 5250891,
+    "AP48": 0.1634305691781848,
+    "AP480": 0.6975829593378357,
+    "checkpoint": "best_through_40.pt"
+  },
+  "best_through_40": {
+    "step": 82047,
+    "epoch": 3,
+    "epoch_end": true,
+    "validation_seconds": 38.015,
+    "presentations": 5250891,
+    "AP48": 0.1634305691781848,
+    "AP480": 0.6975829593378357,
+    "checkpoint": "best_through_40.pt"
+  },
+  "elapsed_seconds": 2621.627715770155,
+  "status": "BUDGET_COMPLETE",
+  "last_loss": 0.9443578720092773
+}

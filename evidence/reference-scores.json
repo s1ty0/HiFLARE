@@ -1,0 +1,163 @@
+{
+  "protocol": "Kepler development validation, full training, epoch 40, seed 42",
+  "test_opened": false,
+  "non_informative_reference": "Constant score. AP equals positive-window prevalence.",
+  "persistence_reference": "Catalogue shows an active cadence at the forecast origin.",
+  "history_rate_reference": "First component of a, the log historical event rate, with no fitting.",
+  "ap_uncertainty": "600 paired bootstrap draws of whole stars at fixed checkpoints.",
+  "cohorts": {
+    "all_activity": {
+      "windows": 210506,
+      "positive_windows": 12699,
+      "prevalence": 0.06032607146589646,
+      "ap": {
+        "persistence": 0.11541372570670869,
+        "history_rate": 0.15530471449209693,
+        "flare_matched": 0.12820484916940852,
+        "hiflare": 0.2569475024790381
+      },
+      "hiflare_minus_ci95_star_resamples": {
+        "persistence": [
+          0.1261724080667471,
+          0.1525608360264819
+        ],
+        "history_rate": [
+          0.096102400275437,
+          0.1074595442324386
+        ],
+        "flare_matched": [
+          0.11276077426032867,
+          0.1385539870981508
+        ]
+      }
+    },
+    "without_known_active_origin": {
+      "windows": 209316,
+      "positive_windows": 11750,
+      "prevalence": 0.05613522138775822,
+      "ap": {
+        "persistence": 0.05613522138775822,
+        "history_rate": 0.14398382009772376,
+        "flare_matched": 0.06307662287589698,
+        "hiflare": 0.158830409752774
+      },
+      "hiflare_minus_ci95_star_resamples": {
+        "persistence": [
+          0.0879400256029937,
+          0.1135453638064284
+        ],
+        "history_rate": [
+          0.012886998453798952,
+          0.01722074101582898
+        ],
+        "flare_matched": [
+          0.08048721405041806,
+          0.10619840953952621
+        ]
+      }
+    },
+    "observed_quiet_origin_activity": {
+      "windows": 196686,
+      "positive_windows": 11453,
+      "prevalence": 0.05822986892813927,
+      "ap": {
+        "persistence": 0.05822986892813927,
+        "history_rate": 0.14934813400864655,
+        "flare_matched": 0.06522764972113444,
+        "hiflare": 0.1595312472125038
+      },
+      "hiflare_minus_ci95_star_resamples": {
+        "persistence": [
+          0.0866627153309842,
+          0.11219623941672899
+        ],
+        "history_rate": [
+          0.008456390213799108,
+          0.012528502973951746
+        ],
+        "flare_matched": [
+          0.07904498433462552,
+          0.10475165124162956
+        ]
+      }
+    },
+    "confirmed_onset_with_complete_coverage": {
+      "windows": 107816,
+      "positive_windows": 7062,
+      "prevalence": 0.0655004823031832,
+      "ap": {
+        "persistence": 0.0655004823031832,
+        "history_rate": 0.16689321152981773,
+        "flare_matched": 0.07228798374432586,
+        "hiflare": 0.1721435997965872
+      },
+      "hiflare_minus_ci95_star_resamples": {
+        "persistence": [
+          0.09159060553846209,
+          0.11733203860004526
+        ],
+        "history_rate": [
+          0.0031764756181267054,
+          0.008274762494280585
+        ],
+        "flare_matched": [
+          0.0835874096993266,
+          0.11094577017492456
+        ]
+      }
+    }
+  },
+  "epoch3_training_ablations": {
+    "42": {
+      "complete": {
+        "activity_ap48": 0.25020607106521164,
+        "activity_ap480": 0.7113953507831566,
+        "covered_onset_ap48": 0.17124501674174303
+      },
+      "no_h": {
+        "activity_ap48": 0.1634305691781848,
+        "activity_ap480": 0.6975829593378357,
+        "covered_onset_ap48": 0.16864352794453957
+      },
+      "no_a": {
+        "activity_ap48": 0.23213177762892684,
+        "activity_ap480": 0.655559736867209,
+        "covered_onset_ap48": 0.1537285070768595
+      }
+    },
+    "43": {
+      "complete": {
+        "activity_ap48": 0.25199269369347466,
+        "activity_ap480": 0.7125407732743456,
+        "covered_onset_ap48": 0.17127074401081377
+      },
+      "no_h": {
+        "activity_ap48": 0.16393304677766252,
+        "activity_ap480": 0.6949445571890582,
+        "covered_onset_ap48": 0.1676947266497186
+      },
+      "no_a": {
+        "activity_ap48": 0.23389404854552695,
+        "activity_ap480": 0.6660470426018033,
+        "covered_onset_ap48": 0.15392369470495243
+      }
+    },
+    "44": {
+      "complete": {
+        "activity_ap48": 0.2525835116902642,
+        "activity_ap480": 0.7131114863559276,
+        "covered_onset_ap48": 0.17242009898233918
+      },
+      "no_h": {
+        "activity_ap48": 0.16241520450407565,
+        "activity_ap480": 0.6968183015508685,
+        "covered_onset_ap48": 0.16788195598389583
+      },
+      "no_a": {
+        "activity_ap48": 0.23360258351505306,
+        "activity_ap480": 0.6662229057227381,
+        "covered_onset_ap48": 0.15423233009914558
+      }
+    }
+  }
+}

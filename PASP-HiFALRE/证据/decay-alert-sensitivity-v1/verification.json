@@ -1,0 +1,7 @@
+{
+  "status": "SENSITIVITY_QUANTILES_VERIFIED",
+  "test_opened": false,
+  "report_sha256": "d35347861d24a0d295499a1a46720895c94f5a04598bb57d8c1be8a9b0910633",
+  "cohort_control_pairs": 6,
+  "weighted_threshold_replays_checked": 64
+}

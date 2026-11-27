@@ -1,0 +1,225 @@
+{
+  "status": "FOUR_FRACTIONS_COMMON_EPOCH_VERIFIED",
+  "test_opened": false,
+  "seed": 42,
+  "common_epoch": 40,
+  "validation_windows": 210506,
+  "data_contract_sha256": "8121ab9270412d077ad9cc317e8887b0ac17da108ec6e4fd1b84117a8a373097",
+  "source_sha256": "dae5c88262cdb9c8ecb240352b506d68eba84e78459bdf2da8340874dd6dcb19",
+  "recomputed_activity_ap": 16,
+  "checked_onset_operating_points": 16,
+  "four_fractions": {
+    "25": {
+      "training_windows": 437574,
+      "interpretation": "epochs align within every matched training subset",
+      "one_epoch_updates": 6838,
+      "paired_updates": 273520,
+      "presentations": 17502960,
+      "evidence": "nov25-morning-x53pPK/matched-validation-25.json",
+      "evidence_sha256": "990fb428b5157ba6ff364305bb1651a68ddc096661e8f9244790f2eee9a9b8ed",
+      "after_one_epoch_activity_ap48": {
+        "flare_matched": 0.21369579444550674,
+        "hiflare": 0.2265718364957542
+      },
+      "after_common_epoch_activity_ap48": {
+        "flare_matched": 0.10327013617306552,
+        "hiflare": 0.2533902998526673
+      },
+      "score_sha256": {
+        "flare_matched": "8c633d96549bd949829456ff47d21ba7d0c154aaa59b663064c1eead69db93a7",
+        "hiflare": "3c28a235acd46599ceb0afc8dc2653ff8316fc294bb9fbca2604cedae51f52aa"
+      },
+      "activity_ap_gap_ci95_by_star": [
+        0.13475133228280894,
+        0.16104805134515984
+      ],
+      "equal_false_alarm_onsets": {
+        "original": {
+          "quiet_windows": 47777,
+          "onsets": 3097,
+          "actual_equal_false_alarms": 477,
+          "event_hits": {
+            "flare_matched": 79,
+            "hiflare": 109
+          },
+          "recall_gain_ci95_rematching_false_alarms": [
+            0.0026927873435108984,
+            0.025679031227848075
+          ]
+        },
+        "star_halves_swapped": {
+          "quiet_windows": 52977,
+          "onsets": 3965,
+          "actual_equal_false_alarms": 529,
+          "event_hits": {
+            "flare_matched": 101,
+            "hiflare": 178
+          },
+          "recall_gain_ci95_rematching_false_alarms": [
+            0.007246008351756325,
+            0.03131039252008911
+          ]
+        }
+      }
+    },
+    "50": {
+      "training_windows": 875148,
+      "interpretation": "epochs align within every matched training subset",
+      "one_epoch_updates": 13675,
+      "paired_updates": 547000,
+      "presentations": 35005920,
+      "evidence": "nov26-main-epoch40-idlroido/50/matched-validation.json",
+      "evidence_sha256": "30bd1f7958f763bc82b2323cd2d2b52467e7a8e04e9a4fbf2939399b68cc6abd",
+      "after_one_epoch_activity_ap48": {
+        "flare_matched": 0.22186819596231633,
+        "hiflare": 0.2380852796051793
+      },
+      "after_common_epoch_activity_ap48": {
+        "flare_matched": 0.10947044603229052,
+        "hiflare": 0.25537458788755235
+      },
+      "score_sha256": {
+        "flare_matched": "52ab4390980fc13cb7f048c35f4fb007f09f5a22fa9340cc5d31c722bedd2bb3",
+        "hiflare": "10d941a010b481ddf11709ed7fc0898dc83bda5364cc0f75ffb99e7b4febb8d5"
+      },
+      "activity_ap_gap_ci95_by_star": [
+        0.13031292511352313,
+        0.15723933187244085
+      ],
+      "equal_false_alarm_onsets": {
+        "original": {
+          "quiet_windows": 47777,
+          "onsets": 3097,
+          "actual_equal_false_alarms": 477,
+          "event_hits": {
+            "flare_matched": 83,
+            "hiflare": 123
+          },
+          "recall_gain_ci95_rematching_false_alarms": [
+            0.002662586926286509,
+            0.026693012213440444
+          ]
+        },
+        "star_halves_swapped": {
+          "quiet_windows": 52977,
+          "onsets": 3965,
+          "actual_equal_false_alarms": 529,
+          "event_hits": {
+            "flare_matched": 98,
+            "hiflare": 182
+          },
+          "recall_gain_ci95_rematching_false_alarms": [
+            0.006095761349939735,
+            0.037120728283869496
+          ]
+        }
+      }
+    },
+    "75": {
+      "training_windows": 1312722,
+      "interpretation": "epochs align within every matched training subset",
+      "one_epoch_updates": 20512,
+      "paired_updates": 820480,
+      "presentations": 52508880,
+      "evidence": "nov26-main-epoch40-idlroido/75/matched-validation.json",
+      "evidence_sha256": "6bb26561c7a1ff21350d7b71cade48e597e376692015af030f50896e0200787b",
+      "after_one_epoch_activity_ap48": {
+        "flare_matched": 0.21178917051922758,
+        "hiflare": 0.2420335000414147
+      },
+      "after_common_epoch_activity_ap48": {
+        "flare_matched": 0.11179556595046032,
+        "hiflare": 0.25501817938923504
+      },
+      "score_sha256": {
+        "flare_matched": "50e195971c2adc1f534303dd29f062b59c6147ea997fa22a420f9c37bad77bf0",
+        "hiflare": "a9ed7c7d9695a78938cac778d55eae3259f8fbeac580448c2717318dbbd1333c"
+      },
+      "activity_ap_gap_ci95_by_star": [
+        0.1279000751142257,
+        0.15320515270797994
+      ],
+      "equal_false_alarm_onsets": {
+        "original": {
+          "quiet_windows": 47777,
+          "onsets": 3097,
+          "actual_equal_false_alarms": 477,
+          "event_hits": {
+            "flare_matched": 84,
+            "hiflare": 130
+          },
+          "recall_gain_ci95_rematching_false_alarms": [
+            0.003325485570755819,
+            0.029529688985346077
+          ]
+        },
+        "star_halves_swapped": {
+          "quiet_windows": 52977,
+          "onsets": 3965,
+          "actual_equal_false_alarms": 529,
+          "event_hits": {
+            "flare_matched": 92,
+            "hiflare": 193
+          },
+          "recall_gain_ci95_rematching_false_alarms": [
+            0.010932280086364238,
+            0.034416641358852446
+          ]
+        }
+      }
+    },
+    "100": {
+      "training_windows": 1750297,
+      "interpretation": "epochs align within every matched training subset",
+      "one_epoch_updates": 27349,
+      "paired_updates": 1093960,
+      "presentations": 70011880,
+      "evidence": "nov26-main-epoch40-idlroido/100/matched-validation.json",
+      "evidence_sha256": "19fa3e1ef93ef98da97c171ace3029df363e3a64dc684acab7c70ff081279d7a",
+      "after_one_epoch_activity_ap48": {
+        "flare_matched": 0.21604232418875452,
+        "hiflare": 0.2427706188813204
+      },
+      "after_common_epoch_activity_ap48": {
+        "flare_matched": 0.12820484916940852,
+        "hiflare": 0.2569475024790381
+      },
+      "score_sha256": {
+        "flare_matched": "4ebf0d61bc740a81dea30ec72f1c2f0a5d0e529d91a040c96750b075de6416b1",
+        "hiflare": "416afea57d7ecc6b307091ee9f2b3389750d1cd81cbce57ee3afd4b73806113d"
+      },
+      "activity_ap_gap_ci95_by_star": [
+        0.11276077426032867,
+        0.1385539870981508
+      ],
+      "equal_false_alarm_onsets": {
+        "original": {
+          "quiet_windows": 47777,
+          "onsets": 3097,
+          "actual_equal_false_alarms": 477,
+          "event_hits": {
+            "flare_matched": 66,
+            "hiflare": 138
+          },
+          "recall_gain_ci95_rematching_false_alarms": [
+            0.008742365454443008,
+            0.034144570072401535
+          ]
+        },
+        "star_halves_swapped": {
+          "quiet_windows": 52977,
+          "onsets": 3965,
+          "actual_equal_false_alarms": 529,
+          "event_hits": {
+            "flare_matched": 99,
+            "hiflare": 184
+          },
+          "recall_gain_ci95_rematching_false_alarms": [
+            0.007547698899031646,
+            0.03393906226612782
+          ]
+        }
+      }
+    }
+  }
+}

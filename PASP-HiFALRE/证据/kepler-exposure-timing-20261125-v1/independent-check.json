@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "test_opened": false,
+  "source_report_sha256": "9c6cc52a7ecda5257de74cf8377b045fef1822f76e60c45250f1581d5079ba58",
+  "archive_long_event_times": 524,
+  "short_rise_brackets_rechecked": 306,
+  "actual_validation_origins_rechecked": 44,
+  "median_3_to_5_scale_marker_gap_minutes": 0.9809508029138669
+}

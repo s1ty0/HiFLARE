@@ -1,0 +1,4710 @@
+{
+  "status": "PASS",
+  "test_opened": false,
+  "selection_sha256": "640f8779ae797d1cceb85950840d3db06f4a9343657bb127149b5bc001834707",
+  "protocol_sha256": "d0ec4bf7e969087ceaeeca621401d78daf5398ac719c974f83cde9113d354264",
+  "scores_sha256": "2ffbcda470e30140c65fb878b342aaf3262ff426e07686e6035419d995483b8b",
+  "adapted_scores_sha256": "bb4eb81ce3b8ac2c1347acb1b5975ededb1616b458fed16d03a367f80b7364a4",
+  "transforms_sha256": "2187dd3756f96d778a07a0d3800d0bf0a9581e08314bbe2bbbec9d075974579f",
+  "checks": {
+    "candidate_values_used": 1088,
+    "selected_activity_points_replayed": 32,
+    "held_ap_scores": 128,
+    "alert_counts": 192,
+    "adapter_replays": 32
+  },
+  "results": {
+    "original": {
+      "25": {
+        "raw": {
+          "epochs": {
+            "flare_matched": 6,
+            "hiflare": 32
+          },
+          "periods": {
+            "q7_to_q12": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.18918479673105826,
+                "hiflare": 0.22450681762887512
+              },
+              "activity_hiflare_gain_ci95": [
+                0.021575698930958544,
+                0.047415287765212706
+              ],
+              "confirmed_onsets": 1180,
+              "same_false_alarms": 190,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.22661642730236053,
+                  "tp": 35,
+                  "fp": 190,
+                  "precision": 0.15555555555555556,
+                  "recall": 0.029661016949152543,
+                  "positives": 1180,
+                  "negatives": 19095,
+                  "fpr": 0.009950248756218905,
+                  "ap": 0.11440926948686521
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.2271953672170639,
+                  "tp": 44,
+                  "fp": 190,
+                  "precision": 0.18803418803418803,
+                  "recall": 0.03728813559322034,
+                  "positives": 1180,
+                  "negatives": 19095,
+                  "fpr": 0.009950248756218905,
+                  "ap": 0.14196197821197104
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.25820663571357727,
+                      "tp": 37,
+                      "fp": 91,
+                      "precision": 0.2890625,
+                      "recall": 0.061258278145695365,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009868777789827567,
+                      "ap": 0.1472666140642648
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.25820663571357727,
+                      "tp": 11,
+                      "fp": 63,
+                      "precision": 0.14864864864864866,
+                      "recall": 0.009322033898305085,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.0032992930086410055,
+                      "ap": 0.11440926948686521
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.23336149752140045,
+                      "tp": 34,
+                      "fp": 92,
+                      "precision": 0.2698412698412698,
+                      "recall": 0.056291390728476824,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.00997722589740809,
+                      "ap": 0.17982810078244696
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.23336149752140045,
+                      "tp": 37,
+                      "fp": 153,
+                      "precision": 0.19473684210526315,
+                      "recall": 0.03135593220338983,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.008012568735271014,
+                      "ap": 0.14196197821197104
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.36659955978393555,
+                      "tp": 1,
+                      "fp": 1,
+                      "precision": 0.5,
+                      "recall": 0.0016556291390728477,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.00010844810758052273,
+                      "ap": 0.1472666140642648
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.36659955978393555,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.0,
+                      "ap": 0.11440926948686521
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2674610912799835,
+                      "tp": 7,
+                      "fp": 8,
+                      "precision": 0.4666666666666667,
+                      "recall": 0.011589403973509934,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0008675848606441818,
+                      "ap": 0.17982810078244696
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2674610912799835,
+                      "tp": 8,
+                      "fp": 21,
+                      "precision": 0.27586206896551724,
+                      "recall": 0.006779661016949152,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.0010997643362136685,
+                      "ap": 0.14196197821197104
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.012167063579105693,
+                0.021479971431801127
+              ]
+            },
+            "q13_to_q17": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.17997461294397707,
+                "hiflare": 0.22895201995057077
+              },
+              "activity_hiflare_gain_ci95": [
+                0.032307676077302734,
+                0.06338445282115654
+              ],
+              "confirmed_onsets": 817,
+              "same_false_alarms": 125,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.22152192890644073,
+                  "tp": 24,
+                  "fp": 125,
+                  "precision": 0.1610738255033557,
+                  "recall": 0.02937576499388005,
+                  "positives": 817,
+                  "negatives": 12552,
+                  "fpr": 0.009958572339069471,
+                  "ap": 0.12396813187214015
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.21844065189361572,
+                  "tp": 33,
+                  "fp": 125,
+                  "precision": 0.2088607594936709,
+                  "recall": 0.04039167686658507,
+                  "positives": 817,
+                  "negatives": 12552,
+                  "fpr": 0.009958572339069471,
+                  "ap": 0.15831584484140376
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.25820663571357727,
+                      "tp": 37,
+                      "fp": 91,
+                      "precision": 0.2890625,
+                      "recall": 0.061258278145695365,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009868777789827567,
+                      "ap": 0.1472666140642648
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.25820663571357727,
+                      "tp": 8,
+                      "fp": 33,
+                      "precision": 0.1951219512195122,
+                      "recall": 0.009791921664626682,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0026290630975143404,
+                      "ap": 0.12396813187214015
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.23336149752140045,
+                      "tp": 34,
+                      "fp": 92,
+                      "precision": 0.2698412698412698,
+                      "recall": 0.056291390728476824,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.00997722589740809,
+                      "ap": 0.17982810078244696
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.23336149752140045,
+                      "tp": 14,
+                      "fp": 63,
+                      "precision": 0.18181818181818182,
+                      "recall": 0.017135862913096694,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.005019120458891013,
+                      "ap": 0.15831584484140376
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.36659955978393555,
+                      "tp": 1,
+                      "fp": 1,
+                      "precision": 0.5,
+                      "recall": 0.0016556291390728477,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.00010844810758052273,
+                      "ap": 0.1472666140642648
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.36659955978393555,
+                      "tp": 0,
+                      "fp": 1,
+                      "precision": 0.0,
+                      "recall": 0.0,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 7.966857871255577e-05,
+                      "ap": 0.12396813187214015
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2674610912799835,
+                      "tp": 7,
+                      "fp": 8,
+                      "precision": 0.4666666666666667,
+                      "recall": 0.011589403973509934,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0008675848606441818,
+                      "ap": 0.17982810078244696
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2674610912799835,
+                      "tp": 1,
+                      "fp": 4,
+                      "precision": 0.2,
+                      "recall": 0.0012239902080783353,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.00031867431485022306,
+                      "ap": 0.15831584484140376
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.013059341882967285,
+                0.027071064494751565
+              ]
+            }
+          }
+        },
+        "same_history": {
+          "epochs": {
+            "flare_matched": 6,
+            "hiflare": 32
+          },
+          "periods": {
+            "q7_to_q12": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.2065439172926193,
+                "hiflare": 0.22311452288561173
+              },
+              "activity_hiflare_gain_ci95": [
+                0.010197070462284744,
+                0.021911585113629267
+              ],
+              "confirmed_onsets": 1180,
+              "same_false_alarms": 190,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.1939252382518233,
+                  "tp": 35,
+                  "fp": 190,
+                  "precision": 0.15555555555555556,
+                  "recall": 0.029661016949152543,
+                  "positives": 1180,
+                  "negatives": 19095,
+                  "fpr": 0.009950248756218905,
+                  "ap": 0.13558458041267174
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.20947970038516078,
+                  "tp": 41,
+                  "fp": 190,
+                  "precision": 0.1774891774891775,
+                  "recall": 0.03474576271186441,
+                  "positives": 1180,
+                  "negatives": 19095,
+                  "fpr": 0.009950248756218905,
+                  "ap": 0.13922667246073567
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2586422504700374,
+                      "tp": 31,
+                      "fp": 90,
+                      "precision": 0.256198347107438,
+                      "recall": 0.05132450331125828,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009760329682247045,
+                      "ap": 0.17032554711582537
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2586422504700374,
+                      "tp": 2,
+                      "fp": 8,
+                      "precision": 0.2,
+                      "recall": 0.001694915254237288,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.0004189578423671118,
+                      "ap": 0.13558458041267174
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.24882610182258832,
+                      "tp": 41,
+                      "fp": 89,
+                      "precision": 0.3153846153846154,
+                      "recall": 0.06788079470198675,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009651881574666522,
+                      "ap": 0.17587650933065777
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.24882610182258832,
+                      "tp": 7,
+                      "fp": 27,
+                      "precision": 0.20588235294117646,
+                      "recall": 0.005932203389830509,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.0014139827179890023,
+                      "ap": 0.13922667246073567
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0,
+                      "ap": 0.17032554711582537
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.0,
+                      "ap": 0.13558458041267174
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0,
+                      "ap": 0.17587650933065777
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.0,
+                      "ap": 0.13922667246073567
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.006562361541869738,
+                0.011372923493103704
+              ]
+            },
+            "q13_to_q17": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.2013502931753862,
+                "hiflare": 0.22517444281639556
+              },
+              "activity_hiflare_gain_ci95": [
+                0.010169507745682505,
+                0.036357833172536096
+              ],
+              "confirmed_onsets": 817,
+              "same_false_alarms": 125,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.12383360189735405,
+                  "tp": 35,
+                  "fp": 125,
+                  "precision": 0.21875,
+                  "recall": 0.042839657282741736,
+                  "positives": 817,
+                  "negatives": 12552,
+                  "fpr": 0.009958572339069471,
+                  "ap": 0.15310915887409643
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.16955203870580418,
+                  "tp": 29,
+                  "fp": 125,
+                  "precision": 0.18831168831168832,
+                  "recall": 0.03549571603427173,
+                  "positives": 817,
+                  "negatives": 12552,
+                  "fpr": 0.009958572339069471,
+                  "ap": 0.15686813112456663
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2586422504700374,
+                      "tp": 31,
+                      "fp": 90,
+                      "precision": 0.256198347107438,
+                      "recall": 0.05132450331125828,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009760329682247045,
+                      "ap": 0.17032554711582537
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2586422504700374,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0,
+                      "ap": 0.15310915887409643
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.24882610182258832,
+                      "tp": 41,
+                      "fp": 89,
+                      "precision": 0.3153846153846154,
+                      "recall": 0.06788079470198675,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009651881574666522,
+                      "ap": 0.17587650933065777
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.24882610182258832,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0,
+                      "ap": 0.15686813112456663
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0,
+                      "ap": 0.17032554711582537
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0,
+                      "ap": 0.15310915887409643
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0,
+                      "ap": 0.17587650933065777
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0,
+                      "ap": 0.15686813112456663
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.017915455383932848,
+                0.011567697826479385
+              ]
+            }
+          }
+        }
+      },
+      "50": {
+        "raw": {
+          "epochs": {
+            "flare_matched": 2,
+            "hiflare": 28
+          },
+          "periods": {
+            "q7_to_q12": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.19373230974524067,
+                "hiflare": 0.22600224222369916
+              },
+              "activity_hiflare_gain_ci95": [
+                0.02030889249711171,
+                0.04404045328728888
+              ],
+              "confirmed_onsets": 1180,
+              "same_false_alarms": 190,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.23312042653560638,
+                  "tp": 49,
+                  "fp": 190,
+                  "precision": 0.20502092050209206,
+                  "recall": 0.04152542372881356,
+                  "positives": 1180,
+                  "negatives": 19095,
+                  "fpr": 0.009950248756218905,
+                  "ap": 0.1186798152648473
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.21400541067123413,
+                  "tp": 47,
+                  "fp": 190,
+                  "precision": 0.19831223628691982,
+                  "recall": 0.03983050847457627,
+                  "positives": 1180,
+                  "negatives": 19095,
+                  "fpr": 0.009950248756218905,
+                  "ap": 0.1438751624241431
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.24670442938804626,
+                      "tp": 31,
+                      "fp": 84,
+                      "precision": 0.26956521739130435,
+                      "recall": 0.05132450331125828,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009109641036763908,
+                      "ap": 0.15102209985574513
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.24670442938804626,
+                      "tp": 31,
+                      "fp": 108,
+                      "precision": 0.22302158273381295,
+                      "recall": 0.026271186440677965,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.005655930871956009,
+                      "ap": 0.1186798152648473
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2249636948108673,
+                      "tp": 37,
+                      "fp": 92,
+                      "precision": 0.2868217054263566,
+                      "recall": 0.061258278145695365,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.00997722589740809,
+                      "ap": 0.17482123624180676
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2249636948108673,
+                      "tp": 26,
+                      "fp": 107,
+                      "precision": 0.19548872180451127,
+                      "recall": 0.022033898305084745,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.00560356114166012,
+                      "ap": 0.1438751624241431
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2994774281978607,
+                      "tp": 6,
+                      "fp": 7,
+                      "precision": 0.46153846153846156,
+                      "recall": 0.009933774834437087,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0007591367530636591,
+                      "ap": 0.15102209985574513
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2994774281978607,
+                      "tp": 0,
+                      "fp": 5,
+                      "precision": 0.0,
+                      "recall": 0.0,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.0002618486514794449,
+                      "ap": 0.1186798152648473
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0,
+                      "ap": 0.17482123624180676
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.0,
+                      "ap": 0.1438751624241431
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.01722221740506466,
+                0.010675221145187774
+              ]
+            },
+            "q13_to_q17": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.18800894353912573,
+                "hiflare": 0.2286341007479834
+              },
+              "activity_hiflare_gain_ci95": [
+                0.028584150859894422,
+                0.05364011105220585
+              ],
+              "confirmed_onsets": 817,
+              "same_false_alarms": 125,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.23331011831760406,
+                  "tp": 31,
+                  "fp": 125,
+                  "precision": 0.1987179487179487,
+                  "recall": 0.037943696450428395,
+                  "positives": 817,
+                  "negatives": 12552,
+                  "fpr": 0.009958572339069471,
+                  "ap": 0.12600908252016282
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.19910457730293274,
+                  "tp": 38,
+                  "fp": 125,
+                  "precision": 0.2331288343558282,
+                  "recall": 0.046511627906976744,
+                  "positives": 817,
+                  "negatives": 12552,
+                  "fpr": 0.009958572339069471,
+                  "ap": 0.1589303372747177
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.24670442938804626,
+                      "tp": 31,
+                      "fp": 84,
+                      "precision": 0.26956521739130435,
+                      "recall": 0.05132450331125828,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009109641036763908,
+                      "ap": 0.15102209985574513
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.24670442938804626,
+                      "tp": 15,
+                      "fp": 74,
+                      "precision": 0.16853932584269662,
+                      "recall": 0.01835985312117503,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0058954748247291265,
+                      "ap": 0.12600908252016282
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2249636948108673,
+                      "tp": 37,
+                      "fp": 92,
+                      "precision": 0.2868217054263566,
+                      "recall": 0.061258278145695365,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.00997722589740809,
+                      "ap": 0.17482123624180676
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2249636948108673,
+                      "tp": 5,
+                      "fp": 24,
+                      "precision": 0.1724137931034483,
+                      "recall": 0.006119951040391677,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0019120458891013384,
+                      "ap": 0.1589303372747177
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2994774281978607,
+                      "tp": 6,
+                      "fp": 7,
+                      "precision": 0.46153846153846156,
+                      "recall": 0.009933774834437087,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0007591367530636591,
+                      "ap": 0.15102209985574513
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2994774281978607,
+                      "tp": 1,
+                      "fp": 8,
+                      "precision": 0.1111111111111111,
+                      "recall": 0.0012239902080783353,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0006373486297004461,
+                      "ap": 0.12600908252016282
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0,
+                      "ap": 0.17482123624180676
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0,
+                      "ap": 0.1589303372747177
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.009202257732977935,
+                0.027094964116979956
+              ]
+            }
+          }
+        },
+        "same_history": {
+          "epochs": {
+            "flare_matched": 1,
+            "hiflare": 28
+          },
+          "periods": {
+            "q7_to_q12": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.209906260525567,
+                "hiflare": 0.22605021138160059
+              },
+              "activity_hiflare_gain_ci95": [
+                0.011092033116740245,
+                0.020982423487140998
+              ],
+              "confirmed_onsets": 1180,
+              "same_false_alarms": 190,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.1942997341299957,
+                  "tp": 39,
+                  "fp": 190,
+                  "precision": 0.1703056768558952,
+                  "recall": 0.03305084745762712,
+                  "positives": 1180,
+                  "negatives": 19095,
+                  "fpr": 0.009950248756218905,
+                  "ap": 0.13620786062589357
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.2248301279338673,
+                  "tp": 42,
+                  "fp": 190,
+                  "precision": 0.1810344827586207,
+                  "recall": 0.03559322033898305,
+                  "positives": 1180,
+                  "negatives": 19095,
+                  "fpr": 0.009950248756218905,
+                  "ap": 0.14303225436228176
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.250295930000661,
+                      "tp": 35,
+                      "fp": 92,
+                      "precision": 0.2755905511811024,
+                      "recall": 0.057947019867549666,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.00997722589740809,
+                      "ap": 0.16969598331065505
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.250295930000661,
+                      "tp": 5,
+                      "fp": 19,
+                      "precision": 0.20833333333333334,
+                      "recall": 0.00423728813559322,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.0009950248756218905,
+                      "ap": 0.13620786062589357
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.24836623113540932,
+                      "tp": 37,
+                      "fp": 90,
+                      "precision": 0.29133858267716534,
+                      "recall": 0.061258278145695365,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009760329682247045,
+                      "ap": 0.17441591865625528
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.24836623113540932,
+                      "tp": 15,
+                      "fp": 50,
+                      "precision": 0.23076923076923078,
+                      "recall": 0.012711864406779662,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.002618486514794449,
+                      "ap": 0.14303225436228176
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0,
+                      "ap": 0.16969598331065505
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.0,
+                      "ap": 0.13620786062589357
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0,
+                      "ap": 0.17441591865625528
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.0,
+                      "ap": 0.14303225436228176
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.007789207384641117,
+                0.018733469888287196
+              ]
+            },
+            "q13_to_q17": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.20888562180220438,
+                "hiflare": 0.22721825632380796
+              },
+              "activity_hiflare_gain_ci95": [
+                0.00924197838687172,
+                0.02848483538783027
+              ],
+              "confirmed_onsets": 817,
+              "same_false_alarms": 125,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.12374647469301889,
+                  "tp": 33,
+                  "fp": 125,
+                  "precision": 0.2088607594936709,
+                  "recall": 0.04039167686658507,
+                  "positives": 817,
+                  "negatives": 12552,
+                  "fpr": 0.009958572339069471,
+                  "ap": 0.1534443924465566
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.1967590347661112,
+                  "tp": 37,
+                  "fp": 125,
+                  "precision": 0.22839506172839505,
+                  "recall": 0.04528763769889841,
+                  "positives": 817,
+                  "negatives": 12552,
+                  "fpr": 0.009958572339069471,
+                  "ap": 0.15728037521001276
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.250295930000661,
+                      "tp": 35,
+                      "fp": 92,
+                      "precision": 0.2755905511811024,
+                      "recall": 0.057947019867549666,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.00997722589740809,
+                      "ap": 0.16969598331065505
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.250295930000661,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0,
+                      "ap": 0.1534443924465566
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.24836623113540932,
+                      "tp": 37,
+                      "fp": 90,
+                      "precision": 0.29133858267716534,
+                      "recall": 0.061258278145695365,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009760329682247045,
+                      "ap": 0.17441591865625528
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.24836623113540932,
+                      "tp": 0,
+                      "fp": 1,
+                      "precision": 0.0,
+                      "recall": 0.0,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 7.966857871255577e-05,
+                      "ap": 0.15728037521001276
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0,
+                      "ap": 0.16969598331065505
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0,
+                      "ap": 0.1534443924465566
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0,
+                      "ap": 0.17441591865625528
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0,
+                      "ap": 0.15728037521001276
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.011526669129205434,
+                0.014556378148587292
+              ]
+            }
+          }
+        }
+      },
+      "75": {
+        "raw": {
+          "epochs": {
+            "flare_matched": 2,
+            "hiflare": 34
+          },
+          "periods": {
+            "q7_to_q12": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.192208365737639,
+                "hiflare": 0.2284972049058454
+              },
+              "activity_hiflare_gain_ci95": [
+                0.019847726225922867,
+                0.049339385697886345
+              ],
+              "confirmed_onsets": 1180,
+              "same_false_alarms": 190,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.20537318289279938,
+                  "tp": 41,
+                  "fp": 190,
+                  "precision": 0.1774891774891775,
+                  "recall": 0.03474576271186441,
+                  "positives": 1180,
+                  "negatives": 19095,
+                  "fpr": 0.009950248756218905,
+                  "ap": 0.11550938542252882
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.23252561688423157,
+                  "tp": 50,
+                  "fp": 190,
+                  "precision": 0.20833333333333334,
+                  "recall": 0.0423728813559322,
+                  "positives": 1180,
+                  "negatives": 19095,
+                  "fpr": 0.009950248756218905,
+                  "ap": 0.14373218079216046
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.212985560297966,
+                      "tp": 34,
+                      "fp": 89,
+                      "precision": 0.2764227642276423,
+                      "recall": 0.056291390728476824,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009651881574666522,
+                      "ap": 0.1476492509407037
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.212985560297966,
+                      "tp": 26,
+                      "fp": 118,
+                      "precision": 0.18055555555555555,
+                      "recall": 0.022033898305084745,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.006179628174914899,
+                      "ap": 0.11550938542252882
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.24032814800739288,
+                      "tp": 27,
+                      "fp": 85,
+                      "precision": 0.24107142857142858,
+                      "recall": 0.04470198675496689,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009218089144344431,
+                      "ap": 0.17121174116184296
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.24032814800739288,
+                      "tp": 29,
+                      "fp": 126,
+                      "precision": 0.1870967741935484,
+                      "recall": 0.02457627118644068,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.006598586017282011,
+                      "ap": 0.14373218079216046
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2687065005302429,
+                      "tp": 1,
+                      "fp": 1,
+                      "precision": 0.5,
+                      "recall": 0.0016556291390728477,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.00010844810758052273,
+                      "ap": 0.1476492509407037
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2687065005302429,
+                      "tp": 0,
+                      "fp": 1,
+                      "precision": 0.0,
+                      "recall": 0.0,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 5.2369730295888974e-05,
+                      "ap": 0.11550938542252882
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0,
+                      "ap": 0.17121174116184296
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.0,
+                      "ap": 0.14373218079216046
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.015523255813953488,
+                0.024443617856796416
+              ]
+            },
+            "q13_to_q17": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.18191327292765275,
+                "hiflare": 0.22815663803612896
+              },
+              "activity_hiflare_gain_ci95": [
+                0.032319431087514915,
+                0.05889220576334587
+              ],
+              "confirmed_onsets": 817,
+              "same_false_alarms": 125,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.20378752052783966,
+                  "tp": 25,
+                  "fp": 125,
+                  "precision": 0.16666666666666666,
+                  "recall": 0.030599755201958383,
+                  "positives": 817,
+                  "negatives": 12552,
+                  "fpr": 0.009958572339069471,
+                  "ap": 0.1239801776345232
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.22927437722682953,
+                  "tp": 36,
+                  "fp": 125,
+                  "precision": 0.2236024844720497,
+                  "recall": 0.044063647490820076,
+                  "positives": 817,
+                  "negatives": 12552,
+                  "fpr": 0.009958572339069471,
+                  "ap": 0.15826999202861952
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.212985560297966,
+                      "tp": 34,
+                      "fp": 89,
+                      "precision": 0.2764227642276423,
+                      "recall": 0.056291390728476824,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009651881574666522,
+                      "ap": 0.1476492509407037
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.212985560297966,
+                      "tp": 12,
+                      "fp": 60,
+                      "precision": 0.16666666666666666,
+                      "recall": 0.014687882496940025,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.004780114722753346,
+                      "ap": 0.1239801776345232
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.24032814800739288,
+                      "tp": 27,
+                      "fp": 85,
+                      "precision": 0.24107142857142858,
+                      "recall": 0.04470198675496689,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009218089144344431,
+                      "ap": 0.17121174116184296
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.24032814800739288,
+                      "tp": 17,
+                      "fp": 61,
+                      "precision": 0.21794871794871795,
+                      "recall": 0.0208078335373317,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.004859783301465902,
+                      "ap": 0.15826999202861952
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2687065005302429,
+                      "tp": 1,
+                      "fp": 1,
+                      "precision": 0.5,
+                      "recall": 0.0016556291390728477,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.00010844810758052273,
+                      "ap": 0.1476492509407037
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2687065005302429,
+                      "tp": 1,
+                      "fp": 4,
+                      "precision": 0.2,
+                      "recall": 0.0012239902080783353,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.00031867431485022306,
+                      "ap": 0.1239801776345232
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0,
+                      "ap": 0.17121174116184296
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0,
+                      "ap": 0.15826999202861952
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.012095879680981277,
+                0.026395113600995935
+              ]
+            }
+          }
+        },
+        "same_history": {
+          "epochs": {
+            "flare_matched": 4,
+            "hiflare": 34
+          },
+          "periods": {
+            "q7_to_q12": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.20913117457738337,
+                "hiflare": 0.22682312632711626
+              },
+              "activity_hiflare_gain_ci95": [
+                0.011552746165444605,
+                0.024241980721684958
+              ],
+              "confirmed_onsets": 1180,
+              "same_false_alarms": 190,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.19730648441613052,
+                  "tp": 39,
+                  "fp": 190,
+                  "precision": 0.1703056768558952,
+                  "recall": 0.03305084745762712,
+                  "positives": 1180,
+                  "negatives": 19095,
+                  "fpr": 0.009950248756218905,
+                  "ap": 0.1355833696162022
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.22098949687298222,
+                  "tp": 45,
+                  "fp": 190,
+                  "precision": 0.19148936170212766,
+                  "recall": 0.038135593220338986,
+                  "positives": 1180,
+                  "negatives": 19095,
+                  "fpr": 0.009950248756218905,
+                  "ap": 0.14245720999715086
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.258093091905361,
+                      "tp": 33,
+                      "fp": 84,
+                      "precision": 0.28205128205128205,
+                      "recall": 0.054635761589403975,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009109641036763908,
+                      "ap": 0.17070963903844602
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.258093091905361,
+                      "tp": 1,
+                      "fp": 9,
+                      "precision": 0.1,
+                      "recall": 0.000847457627118644,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.0004713275726630008,
+                      "ap": 0.1355833696162022
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2490898388818585,
+                      "tp": 29,
+                      "fp": 90,
+                      "precision": 0.24369747899159663,
+                      "recall": 0.048013245033112585,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009760329682247045,
+                      "ap": 0.17096866544732967
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2490898388818585,
+                      "tp": 9,
+                      "fp": 39,
+                      "precision": 0.1875,
+                      "recall": 0.007627118644067797,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.00204241948153967,
+                      "ap": 0.14245720999715086
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.3113624177262249,
+                      "tp": 1,
+                      "fp": 1,
+                      "precision": 0.5,
+                      "recall": 0.0016556291390728477,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.00010844810758052273,
+                      "ap": 0.17070963903844602
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.3113624177262249,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.0,
+                      "ap": 0.1355833696162022
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0,
+                      "ap": 0.17096866544732967
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.0,
+                      "ap": 0.14245720999715086
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.0070308084979537585,
+                0.021989986173754614
+              ]
+            },
+            "q13_to_q17": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.20739931470530057,
+                "hiflare": 0.22465105842552163
+              },
+              "activity_hiflare_gain_ci95": [
+                0.008877218334032202,
+                0.0267530792622494
+              ],
+              "confirmed_onsets": 817,
+              "same_false_alarms": 125,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.1275556835514062,
+                  "tp": 28,
+                  "fp": 125,
+                  "precision": 0.1830065359477124,
+                  "recall": 0.03427172582619339,
+                  "positives": 817,
+                  "negatives": 12552,
+                  "fpr": 0.009958572339069471,
+                  "ap": 0.1537041768470553
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.19983760873396172,
+                  "tp": 28,
+                  "fp": 125,
+                  "precision": 0.1830065359477124,
+                  "recall": 0.03427172582619339,
+                  "positives": 817,
+                  "negatives": 12552,
+                  "fpr": 0.009958572339069471,
+                  "ap": 0.15701496701538725
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.258093091905361,
+                      "tp": 33,
+                      "fp": 84,
+                      "precision": 0.28205128205128205,
+                      "recall": 0.054635761589403975,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009109641036763908,
+                      "ap": 0.17070963903844602
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.258093091905361,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0,
+                      "ap": 0.1537041768470553
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2490898388818585,
+                      "tp": 29,
+                      "fp": 90,
+                      "precision": 0.24369747899159663,
+                      "recall": 0.048013245033112585,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009760329682247045,
+                      "ap": 0.17096866544732967
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2490898388818585,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0,
+                      "ap": 0.15701496701538725
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.3113624177262249,
+                      "tp": 1,
+                      "fp": 1,
+                      "precision": 0.5,
+                      "recall": 0.0016556291390728477,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.00010844810758052273,
+                      "ap": 0.17070963903844602
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.3113624177262249,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0,
+                      "ap": 0.1537041768470553
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0,
+                      "ap": 0.17096866544732967
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0,
+                      "ap": 0.15701496701538725
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.02062879371808459,
+                0.012014375149968368
+              ]
+            }
+          }
+        }
+      },
+      "100": {
+        "raw": {
+          "epochs": {
+            "flare_matched": 4,
+            "hiflare": 15
+          },
+          "periods": {
+            "q7_to_q12": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.19636863430582707,
+                "hiflare": 0.2278614179705195
+              },
+              "activity_hiflare_gain_ci95": [
+                0.01934717658879434,
+                0.04063828628350302
+              ],
+              "confirmed_onsets": 1180,
+              "same_false_alarms": 190,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.1988745629787445,
+                  "tp": 42,
+                  "fp": 190,
+                  "precision": 0.1810344827586207,
+                  "recall": 0.03559322033898305,
+                  "positives": 1180,
+                  "negatives": 19095,
+                  "fpr": 0.009950248756218905,
+                  "ap": 0.12117578510348076
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.2420884221792221,
+                  "tp": 52,
+                  "fp": 190,
+                  "precision": 0.21487603305785125,
+                  "recall": 0.04406779661016949,
+                  "positives": 1180,
+                  "negatives": 19095,
+                  "fpr": 0.009950248756218905,
+                  "ap": 0.1445162395191863
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.19524307548999786,
+                      "tp": 29,
+                      "fp": 91,
+                      "precision": 0.24166666666666667,
+                      "recall": 0.048013245033112585,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009868777789827567,
+                      "ap": 0.14270591901286647
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.19524307548999786,
+                      "tp": 44,
+                      "fp": 217,
+                      "precision": 0.1685823754789272,
+                      "recall": 0.03728813559322034,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.011364231474207908,
+                      "ap": 0.12117578510348076
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.24917031824588776,
+                      "tp": 32,
+                      "fp": 91,
+                      "precision": 0.2601626016260163,
+                      "recall": 0.052980132450331126,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009868777789827567,
+                      "ap": 0.17452896862133488
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.24917031824588776,
+                      "tp": 36,
+                      "fp": 131,
+                      "precision": 0.2155688622754491,
+                      "recall": 0.030508474576271188,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.006860434668761456,
+                      "ap": 0.1445162395191863
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0,
+                      "ap": 0.14270591901286647
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.0,
+                      "ap": 0.12117578510348076
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.30875706672668457,
+                      "tp": 1,
+                      "fp": 1,
+                      "precision": 0.5,
+                      "recall": 0.0016556291390728477,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.00010844810758052273,
+                      "ap": 0.17452896862133488
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.30875706672668457,
+                      "tp": 0,
+                      "fp": 1,
+                      "precision": 0.0,
+                      "recall": 0.0,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 5.2369730295888974e-05,
+                      "ap": 0.1445162395191863
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.012421995560911097,
+                0.036093640810621934
+              ]
+            },
+            "q13_to_q17": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.19308046391504097,
+                "hiflare": 0.22882476369640728
+              },
+              "activity_hiflare_gain_ci95": [
+                0.024781425224381655,
+                0.0452669918981399
+              ],
+              "confirmed_onsets": 817,
+              "same_false_alarms": 125,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.1882324367761612,
+                  "tp": 29,
+                  "fp": 125,
+                  "precision": 0.18831168831168832,
+                  "recall": 0.03549571603427173,
+                  "positives": 817,
+                  "negatives": 12552,
+                  "fpr": 0.009958572339069471,
+                  "ap": 0.13596155844519708
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.23235802352428436,
+                  "tp": 41,
+                  "fp": 125,
+                  "precision": 0.2469879518072289,
+                  "recall": 0.05018359853121175,
+                  "positives": 817,
+                  "negatives": 12552,
+                  "fpr": 0.009958572339069471,
+                  "ap": 0.15891673035209689
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.19524307548999786,
+                      "tp": 29,
+                      "fp": 91,
+                      "precision": 0.24166666666666667,
+                      "recall": 0.048013245033112585,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009868777789827567,
+                      "ap": 0.14270591901286647
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.19524307548999786,
+                      "tp": 22,
+                      "fp": 82,
+                      "precision": 0.21153846153846154,
+                      "recall": 0.02692778457772338,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.006532823454429573,
+                      "ap": 0.13596155844519708
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.24917031824588776,
+                      "tp": 32,
+                      "fp": 91,
+                      "precision": 0.2601626016260163,
+                      "recall": 0.052980132450331126,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009868777789827567,
+                      "ap": 0.17452896862133488
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.24917031824588776,
+                      "tp": 14,
+                      "fp": 57,
+                      "precision": 0.19718309859154928,
+                      "recall": 0.017135862913096694,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.004541108986615679,
+                      "ap": 0.15891673035209689
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0,
+                      "ap": 0.14270591901286647
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0,
+                      "ap": 0.13596155844519708
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.30875706672668457,
+                      "tp": 1,
+                      "fp": 1,
+                      "precision": 0.5,
+                      "recall": 0.0016556291390728477,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.00010844810758052273,
+                      "ap": 0.17452896862133488
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.30875706672668457,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0,
+                      "ap": 0.15891673035209689
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.014523507651101013,
+                0.02582795698924729
+              ]
+            }
+          }
+        },
+        "same_history": {
+          "epochs": {
+            "flare_matched": 8,
+            "hiflare": 30
+          },
+          "periods": {
+            "q7_to_q12": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.20611341145140125,
+                "hiflare": 0.22795398056939623
+              },
+              "activity_hiflare_gain_ci95": [
+                0.014972999432456191,
+                0.029318769069704365
+              ],
+              "confirmed_onsets": 1180,
+              "same_false_alarms": 190,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.19734016416394423,
+                  "tp": 36,
+                  "fp": 190,
+                  "precision": 0.1592920353982301,
+                  "recall": 0.030508474576271188,
+                  "positives": 1180,
+                  "negatives": 19095,
+                  "fpr": 0.009950248756218905,
+                  "ap": 0.13747181765969663
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.21139698680800606,
+                  "tp": 43,
+                  "fp": 190,
+                  "precision": 0.18454935622317598,
+                  "recall": 0.036440677966101696,
+                  "positives": 1180,
+                  "negatives": 19095,
+                  "fpr": 0.009950248756218905,
+                  "ap": 0.1431171407035355
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.25673006963639694,
+                      "tp": 30,
+                      "fp": 91,
+                      "precision": 0.24793388429752067,
+                      "recall": 0.04966887417218543,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009868777789827567,
+                      "ap": 0.1713194272122901
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.25673006963639694,
+                      "tp": 7,
+                      "fp": 13,
+                      "precision": 0.35,
+                      "recall": 0.005932203389830509,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.0006808064938465567,
+                      "ap": 0.13747181765969663
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.24979052731828263,
+                      "tp": 36,
+                      "fp": 92,
+                      "precision": 0.28125,
+                      "recall": 0.059602649006622516,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.00997722589740809,
+                      "ap": 0.17123301926597703
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.24979052731828263,
+                      "tp": 9,
+                      "fp": 28,
+                      "precision": 0.24324324324324326,
+                      "recall": 0.007627118644067797,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.0014663524482848914,
+                      "ap": 0.1431171407035355
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0,
+                      "ap": 0.1713194272122901
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.0,
+                      "ap": 0.13747181765969663
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0,
+                      "ap": 0.17123301926597703
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1180,
+                      "negatives": 19095,
+                      "fpr": 0.0,
+                      "ap": 0.1431171407035355
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.004016382158590307,
+                0.013343248710338491
+              ]
+            },
+            "q13_to_q17": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.20430274585689653,
+                "hiflare": 0.22635050062718834
+              },
+              "activity_hiflare_gain_ci95": [
+                0.009347947037219313,
+                0.03396595539400733
+              ],
+              "confirmed_onsets": 817,
+              "same_false_alarms": 125,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.12626137274289523,
+                  "tp": 31,
+                  "fp": 125,
+                  "precision": 0.1987179487179487,
+                  "recall": 0.037943696450428395,
+                  "positives": 817,
+                  "negatives": 12552,
+                  "fpr": 0.009958572339069471,
+                  "ap": 0.15570843358677744
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.1685122111082074,
+                  "tp": 29,
+                  "fp": 125,
+                  "precision": 0.18831168831168832,
+                  "recall": 0.03549571603427173,
+                  "positives": 817,
+                  "negatives": 12552,
+                  "fpr": 0.009958572339069471,
+                  "ap": 0.1557673526404674
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.25673006963639694,
+                      "tp": 30,
+                      "fp": 91,
+                      "precision": 0.24793388429752067,
+                      "recall": 0.04966887417218543,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.009868777789827567,
+                      "ap": 0.1713194272122901
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.25673006963639694,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0,
+                      "ap": 0.15570843358677744
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.24979052731828263,
+                      "tp": 36,
+                      "fp": 92,
+                      "precision": 0.28125,
+                      "recall": 0.059602649006622516,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.00997722589740809,
+                      "ap": 0.17123301926597703
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.24979052731828263,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0,
+                      "ap": 0.1557673526404674
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0,
+                      "ap": 0.1713194272122901
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0,
+                      "ap": 0.15570843358677744
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 604,
+                      "negatives": 9221,
+                      "fpr": 0.0,
+                      "ap": 0.17123301926597703
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 817,
+                      "negatives": 12552,
+                      "fpr": 0.0,
+                      "ap": 0.1557673526404674
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.017593733027717176,
+                0.011341212569172261
+              ]
+            }
+          }
+        }
+      }
+    },
+    "swapped": {
+      "25": {
+        "raw": {
+          "epochs": {
+            "flare_matched": 2,
+            "hiflare": 29
+          },
+          "periods": {
+            "q7_to_q12": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.2368230031479262,
+                "hiflare": 0.2741709370576392
+              },
+              "activity_hiflare_gain_ci95": [
+                0.028608144377760693,
+                0.04359172821916307
+              ],
+              "confirmed_onsets": 1562,
+              "same_false_alarms": 206,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.21382829546928406,
+                  "tp": 73,
+                  "fp": 206,
+                  "precision": 0.2616487455197133,
+                  "recall": 0.04673495518565941,
+                  "positives": 1562,
+                  "negatives": 20692,
+                  "fpr": 0.009955538372317803,
+                  "ap": 0.15651751407416928
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.2530488967895508,
+                  "tp": 73,
+                  "fp": 206,
+                  "precision": 0.2616487455197133,
+                  "recall": 0.04673495518565941,
+                  "positives": 1562,
+                  "negatives": 20692,
+                  "fpr": 0.009955538372317803,
+                  "ap": 0.18397482816425348
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.21053744852542877,
+                      "tp": 32,
+                      "fp": 74,
+                      "precision": 0.3018867924528302,
+                      "recall": 0.05745062836624776,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.00924306769922558,
+                      "ap": 0.15969299248258384
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.21053744852542877,
+                      "tp": 83,
+                      "fp": 231,
+                      "precision": 0.2643312101910828,
+                      "recall": 0.05313700384122919,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.011163734776725304,
+                      "ap": 0.15651751407416928
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.23481681942939758,
+                      "tp": 27,
+                      "fp": 75,
+                      "precision": 0.2647058823529412,
+                      "recall": 0.04847396768402154,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.009367974019485387,
+                      "ap": 0.1832250714677572
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.23481681942939758,
+                      "tp": 117,
+                      "fp": 345,
+                      "precision": 0.2532467532467532,
+                      "recall": 0.07490396927016646,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.016673110380823506,
+                      "ap": 0.18397482816425348
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.15969299248258384
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.0,
+                      "ap": 0.15651751407416928
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.3579220473766327,
+                      "tp": 1,
+                      "fp": 0,
+                      "precision": 1.0,
+                      "recall": 0.0017953321364452424,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.1832250714677572
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.3579220473766327,
+                      "tp": 1,
+                      "fp": 6,
+                      "precision": 0.14285714285714285,
+                      "recall": 0.0006402048655569782,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.00028996713705780014,
+                      "ap": 0.18397482816425348
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.015366488103682659,
+                0.013363774657970092
+              ]
+            },
+            "q13_to_q17": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.22270102425923563,
+                "hiflare": 0.2525106215338517
+              },
+              "activity_hiflare_gain_ci95": [
+                0.01975183989755557,
+                0.03880432574547184
+              ],
+              "confirmed_onsets": 1030,
+              "same_false_alarms": 136,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.21594129502773285,
+                  "tp": 37,
+                  "fp": 136,
+                  "precision": 0.2138728323699422,
+                  "recall": 0.035922330097087375,
+                  "positives": 1030,
+                  "negatives": 13649,
+                  "fpr": 0.009964099934061103,
+                  "ap": 0.14098470729197188
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.2481301873922348,
+                  "tp": 45,
+                  "fp": 136,
+                  "precision": 0.24861878453038674,
+                  "recall": 0.043689320388349516,
+                  "positives": 1030,
+                  "negatives": 13649,
+                  "fpr": 0.009964099934061103,
+                  "ap": 0.17649803720094784
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.21053744852542877,
+                      "tp": 32,
+                      "fp": 74,
+                      "precision": 0.3018867924528302,
+                      "recall": 0.05745062836624776,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.00924306769922558,
+                      "ap": 0.15969299248258384
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.21053744852542877,
+                      "tp": 46,
+                      "fp": 163,
+                      "precision": 0.22009569377990432,
+                      "recall": 0.04466019417475728,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.011942266832734999,
+                      "ap": 0.14098470729197188
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.23481681942939758,
+                      "tp": 27,
+                      "fp": 75,
+                      "precision": 0.2647058823529412,
+                      "recall": 0.04847396768402154,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.009367974019485387,
+                      "ap": 0.1832250714677572
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.23481681942939758,
+                      "tp": 66,
+                      "fp": 216,
+                      "precision": 0.23404255319148937,
+                      "recall": 0.06407766990291262,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.015825335189391165,
+                      "ap": 0.17649803720094784
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.15969299248258384
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.0,
+                      "ap": 0.14098470729197188
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.3579220473766327,
+                      "tp": 1,
+                      "fp": 0,
+                      "precision": 1.0,
+                      "recall": 0.0017953321364452424,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.1832250714677572
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.3579220473766327,
+                      "tp": 1,
+                      "fp": 0,
+                      "precision": 1.0,
+                      "recall": 0.000970873786407767,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.0,
+                      "ap": 0.17649803720094784
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.006175422284208895,
+                0.02308479532163742
+              ]
+            }
+          }
+        },
+        "same_history": {
+          "epochs": {
+            "flare_matched": 1,
+            "hiflare": 29
+          },
+          "periods": {
+            "q7_to_q12": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.258558831195039,
+                "hiflare": 0.2731670333792434
+              },
+              "activity_hiflare_gain_ci95": [
+                0.008393283852625178,
+                0.01949970813809773
+              ],
+              "confirmed_onsets": 1562,
+              "same_false_alarms": 206,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.24009210741271375,
+                  "tp": 76,
+                  "fp": 206,
+                  "precision": 0.2695035460992908,
+                  "recall": 0.04865556978233035,
+                  "positives": 1562,
+                  "negatives": 20692,
+                  "fpr": 0.009955538372317803,
+                  "ap": 0.1834288887409061
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.27723469732612877,
+                  "tp": 76,
+                  "fp": 206,
+                  "precision": 0.2695035460992908,
+                  "recall": 0.04865556978233035,
+                  "positives": 1562,
+                  "negatives": 20692,
+                  "fpr": 0.009955538372317803,
+                  "ap": 0.1831399632017613
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.26663712868805933,
+                      "tp": 33,
+                      "fp": 79,
+                      "precision": 0.29464285714285715,
+                      "recall": 0.059245960502693,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.009867599300524606,
+                      "ap": 0.1848768370108333
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.26663712868805933,
+                      "tp": 39,
+                      "fp": 123,
+                      "precision": 0.24074074074074073,
+                      "recall": 0.02496798975672215,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.0059443263096849025,
+                      "ap": 0.1834288887409061
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.26518569092789446,
+                      "tp": 33,
+                      "fp": 79,
+                      "precision": 0.29464285714285715,
+                      "recall": 0.059245960502693,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.009867599300524606,
+                      "ap": 0.18757963785432225
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.26518569092789446,
+                      "tp": 98,
+                      "fp": 288,
+                      "precision": 0.2538860103626943,
+                      "recall": 0.06274007682458387,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.013918422578774405,
+                      "ap": 0.1831399632017613
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.1848768370108333
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.0,
+                      "ap": 0.1834288887409061
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.36329194537549364,
+                      "tp": 1,
+                      "fp": 0,
+                      "precision": 1.0,
+                      "recall": 0.0017953321364452424,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.18757963785432225
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.36329194537549364,
+                      "tp": 4,
+                      "fp": 11,
+                      "precision": 0.26666666666666666,
+                      "recall": 0.002560819462227913,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.0005316064179393003,
+                      "ap": 0.1831399632017613
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.012746504785312002,
+                0.013865255797816976
+              ]
+            },
+            "q13_to_q17": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.23987651166122503,
+                "hiflare": 0.25192297014096526
+              },
+              "activity_hiflare_gain_ci95": [
+                0.006167577642918241,
+                0.01822515723011067
+              ],
+              "confirmed_onsets": 1030,
+              "same_false_alarms": 136,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.18621229382203305,
+                  "tp": 45,
+                  "fp": 136,
+                  "precision": 0.24861878453038674,
+                  "recall": 0.043689320388349516,
+                  "positives": 1030,
+                  "negatives": 13649,
+                  "fpr": 0.009964099934061103,
+                  "ap": 0.17581301546983338
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.26230160375227296,
+                  "tp": 47,
+                  "fp": 136,
+                  "precision": 0.2568306010928962,
+                  "recall": 0.04563106796116505,
+                  "positives": 1030,
+                  "negatives": 13649,
+                  "fpr": 0.009964099934061103,
+                  "ap": 0.17556284378388334
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.26663712868805933,
+                      "tp": 33,
+                      "fp": 79,
+                      "precision": 0.29464285714285715,
+                      "recall": 0.059245960502693,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.009867599300524606,
+                      "ap": 0.1848768370108333
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.26663712868805933,
+                      "tp": 4,
+                      "fp": 5,
+                      "precision": 0.4444444444444444,
+                      "recall": 0.003883495145631068,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.0003663272034581288,
+                      "ap": 0.17581301546983338
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.26518569092789446,
+                      "tp": 33,
+                      "fp": 79,
+                      "precision": 0.29464285714285715,
+                      "recall": 0.059245960502693,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.009867599300524606,
+                      "ap": 0.18757963785432225
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.26518569092789446,
+                      "tp": 44,
+                      "fp": 120,
+                      "precision": 0.2682926829268293,
+                      "recall": 0.04271844660194175,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.008791852882995091,
+                      "ap": 0.17556284378388334
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.1848768370108333
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.0,
+                      "ap": 0.17581301546983338
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.36329194537549364,
+                      "tp": 1,
+                      "fp": 0,
+                      "precision": 1.0,
+                      "recall": 0.0017953321364452424,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.18757963785432225
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.36329194537549364,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.0,
+                      "ap": 0.17556284378388334
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.013330399173332312,
+                0.017073915585419226
+              ]
+            }
+          }
+        }
+      },
+      "50": {
+        "raw": {
+          "epochs": {
+            "flare_matched": 1,
+            "hiflare": 34
+          },
+          "periods": {
+            "q7_to_q12": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.2416973992154859,
+                "hiflare": 0.2764105741893219
+              },
+              "activity_hiflare_gain_ci95": [
+                0.027543686350698874,
+                0.039460239307351576
+              ],
+              "confirmed_onsets": 1562,
+              "same_false_alarms": 206,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.2080770581960678,
+                  "tp": 60,
+                  "fp": 206,
+                  "precision": 0.22556390977443608,
+                  "recall": 0.03841229193341869,
+                  "positives": 1562,
+                  "negatives": 20692,
+                  "fpr": 0.009955538372317803,
+                  "ap": 0.16082370248745817
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.26167818903923035,
+                  "tp": 86,
+                  "fp": 206,
+                  "precision": 0.2945205479452055,
+                  "recall": 0.05505761843790013,
+                  "positives": 1562,
+                  "negatives": 20692,
+                  "fpr": 0.009955538372317803,
+                  "ap": 0.18754437052495287
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.20314767956733704,
+                      "tp": 28,
+                      "fp": 74,
+                      "precision": 0.27450980392156865,
+                      "recall": 0.05026929982046679,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.00924306769922558,
+                      "ap": 0.16221626086057078
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.20314767956733704,
+                      "tp": 73,
+                      "fp": 243,
+                      "precision": 0.2310126582278481,
+                      "recall": 0.04673495518565941,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.011743669050840904,
+                      "ap": 0.16082370248745817
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.24366061389446259,
+                      "tp": 32,
+                      "fp": 80,
+                      "precision": 0.2857142857142857,
+                      "recall": 0.05745062836624776,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.009992505620784412,
+                      "ap": 0.1909859955023977
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.24366061389446259,
+                      "tp": 132,
+                      "fp": 361,
+                      "precision": 0.26774847870182555,
+                      "recall": 0.08450704225352113,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.017446356079644308,
+                      "ap": 0.18754437052495287
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.29446616768836975,
+                      "tp": 1,
+                      "fp": 1,
+                      "precision": 0.5,
+                      "recall": 0.0017953321364452424,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.00012490632025980515,
+                      "ap": 0.16221626086057078
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.29446616768836975,
+                      "tp": 3,
+                      "fp": 6,
+                      "precision": 0.3333333333333333,
+                      "recall": 0.0019206145966709346,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.00028996713705780014,
+                      "ap": 0.16082370248745817
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2944813668727875,
+                      "tp": 1,
+                      "fp": 1,
+                      "precision": 0.5,
+                      "recall": 0.0017953321364452424,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.00012490632025980515,
+                      "ap": 0.1909859955023977
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2944813668727875,
+                      "tp": 33,
+                      "fp": 85,
+                      "precision": 0.2796610169491525,
+                      "recall": 0.02112676056338028,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.004107867774985501,
+                      "ap": 0.18754437052495287
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.003346737114032243,
+                0.025092035658307196
+              ]
+            },
+            "q13_to_q17": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.22351937063098154,
+                "hiflare": 0.25635517781324874
+              },
+              "activity_hiflare_gain_ci95": [
+                0.023568784820442574,
+                0.041749893177821296
+              ],
+              "confirmed_onsets": 1030,
+              "same_false_alarms": 136,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.20807181298732758,
+                  "tp": 34,
+                  "fp": 136,
+                  "precision": 0.2,
+                  "recall": 0.03300970873786408,
+                  "positives": 1030,
+                  "negatives": 13649,
+                  "fpr": 0.009964099934061103,
+                  "ap": 0.146121375199511
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.2654349207878113,
+                  "tp": 43,
+                  "fp": 136,
+                  "precision": 0.24022346368715083,
+                  "recall": 0.04174757281553398,
+                  "positives": 1030,
+                  "negatives": 13649,
+                  "fpr": 0.009964099934061103,
+                  "ap": 0.1787667795121236
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.20314767956733704,
+                      "tp": 28,
+                      "fp": 74,
+                      "precision": 0.27450980392156865,
+                      "recall": 0.05026929982046679,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.00924306769922558,
+                      "ap": 0.16221626086057078
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.20314767956733704,
+                      "tp": 38,
+                      "fp": 162,
+                      "precision": 0.19,
+                      "recall": 0.036893203883495145,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.011869001392043372,
+                      "ap": 0.146121375199511
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.24366061389446259,
+                      "tp": 32,
+                      "fp": 80,
+                      "precision": 0.2857142857142857,
+                      "recall": 0.05745062836624776,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.009992505620784412,
+                      "ap": 0.1909859955023977
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.24366061389446259,
+                      "tp": 84,
+                      "fp": 237,
+                      "precision": 0.2616822429906542,
+                      "recall": 0.08155339805825243,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.017363909443915304,
+                      "ap": 0.1787667795121236
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.29446616768836975,
+                      "tp": 1,
+                      "fp": 1,
+                      "precision": 0.5,
+                      "recall": 0.0017953321364452424,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.00012490632025980515,
+                      "ap": 0.16221626086057078
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.29446616768836975,
+                      "tp": 2,
+                      "fp": 3,
+                      "precision": 0.4,
+                      "recall": 0.001941747572815534,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.0002197963220748773,
+                      "ap": 0.146121375199511
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2944813668727875,
+                      "tp": 1,
+                      "fp": 1,
+                      "precision": 0.5,
+                      "recall": 0.0017953321364452424,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.00012490632025980515,
+                      "ap": 0.1909859955023977
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2944813668727875,
+                      "tp": 13,
+                      "fp": 46,
+                      "precision": 0.22033898305084745,
+                      "recall": 0.01262135922330097,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.003370210271814785,
+                      "ap": 0.1787667795121236
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.002937185525650126,
+                0.026345851047079198
+              ]
+            }
+          }
+        },
+        "same_history": {
+          "epochs": {
+            "flare_matched": 1,
+            "hiflare": 30
+          },
+          "periods": {
+            "q7_to_q12": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.261408561327711,
+                "hiflare": 0.27620823234231345
+              },
+              "activity_hiflare_gain_ci95": [
+                0.010929138011261028,
+                0.018811498266015747
+              ],
+              "confirmed_onsets": 1562,
+              "same_false_alarms": 206,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.24185669839947746,
+                  "tp": 73,
+                  "fp": 206,
+                  "precision": 0.2616487455197133,
+                  "recall": 0.04673495518565941,
+                  "positives": 1562,
+                  "negatives": 20692,
+                  "fpr": 0.009955538372317803,
+                  "ap": 0.18398417819293217
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.2857684373788066,
+                  "tp": 79,
+                  "fp": 206,
+                  "precision": 0.2771929824561403,
+                  "recall": 0.05057618437900128,
+                  "positives": 1562,
+                  "negatives": 20692,
+                  "fpr": 0.009955538372317803,
+                  "ap": 0.18608532470471523
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2698701865916631,
+                      "tp": 32,
+                      "fp": 73,
+                      "precision": 0.3047619047619048,
+                      "recall": 0.05745062836624776,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.009118161378965775,
+                      "ap": 0.18510406058722476
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2698701865916631,
+                      "tp": 37,
+                      "fp": 117,
+                      "precision": 0.24025974025974026,
+                      "recall": 0.023687580025608196,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.005654359172627102,
+                      "ap": 0.18398417819293217
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2632464509856548,
+                      "tp": 33,
+                      "fp": 74,
+                      "precision": 0.308411214953271,
+                      "recall": 0.059245960502693,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.00924306769922558,
+                      "ap": 0.18859753431548776
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2632464509856548,
+                      "tp": 127,
+                      "fp": 355,
+                      "precision": 0.26348547717842324,
+                      "recall": 0.08130601792573623,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.017156388942586507,
+                      "ap": 0.18608532470471523
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.18510406058722476
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.0,
+                      "ap": 0.18398417819293217
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.3185911115108384,
+                      "tp": 2,
+                      "fp": 1,
+                      "precision": 0.6666666666666666,
+                      "recall": 0.003590664272890485,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.00012490632025980515,
+                      "ap": 0.18859753431548776
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.3185911115108384,
+                      "tp": 35,
+                      "fp": 99,
+                      "precision": 0.26119402985074625,
+                      "recall": 0.02240717029449424,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.004784457761453702,
+                      "ap": 0.18608532470471523
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.009438883673036736,
+                0.01367635007500416
+              ]
+            },
+            "q13_to_q17": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.24094313404271284,
+                "hiflare": 0.25465726459431387
+              },
+              "activity_hiflare_gain_ci95": [
+                0.007558136001065611,
+                0.01953555110404467
+              ],
+              "confirmed_onsets": 1030,
+              "same_false_alarms": 136,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.1867534627574945,
+                  "tp": 46,
+                  "fp": 136,
+                  "precision": 0.25274725274725274,
+                  "recall": 0.04466019417475728,
+                  "positives": 1030,
+                  "negatives": 13649,
+                  "fpr": 0.009964099934061103,
+                  "ap": 0.1762750533599686
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.28259041483741204,
+                  "tp": 43,
+                  "fp": 136,
+                  "precision": 0.24022346368715083,
+                  "recall": 0.04174757281553398,
+                  "positives": 1030,
+                  "negatives": 13649,
+                  "fpr": 0.009964099934061103,
+                  "ap": 0.17643100293926176
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2698701865916631,
+                      "tp": 32,
+                      "fp": 73,
+                      "precision": 0.3047619047619048,
+                      "recall": 0.05745062836624776,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.009118161378965775,
+                      "ap": 0.18510406058722476
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2698701865916631,
+                      "tp": 4,
+                      "fp": 4,
+                      "precision": 0.5,
+                      "recall": 0.003883495145631068,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.000293061762766503,
+                      "ap": 0.1762750533599686
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2632464509856548,
+                      "tp": 33,
+                      "fp": 74,
+                      "precision": 0.308411214953271,
+                      "recall": 0.059245960502693,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.00924306769922558,
+                      "ap": 0.18859753431548776
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2632464509856548,
+                      "tp": 75,
+                      "fp": 213,
+                      "precision": 0.2604166666666667,
+                      "recall": 0.07281553398058252,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.015605538867316287,
+                      "ap": 0.17643100293926176
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.18510406058722476
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.0,
+                      "ap": 0.1762750533599686
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.3185911115108384,
+                      "tp": 2,
+                      "fp": 1,
+                      "precision": 0.6666666666666666,
+                      "recall": 0.003590664272890485,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.00012490632025980515,
+                      "ap": 0.18859753431548776
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.3185911115108384,
+                      "tp": 14,
+                      "fp": 45,
+                      "precision": 0.23728813559322035,
+                      "recall": 0.013592233009708738,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.003296944831123159,
+                      "ap": 0.17643100293926176
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.008854449237337128,
+                0.011840821739347578
+              ]
+            }
+          }
+        }
+      },
+      "75": {
+        "raw": {
+          "epochs": {
+            "flare_matched": 2,
+            "hiflare": 33
+          },
+          "periods": {
+            "q7_to_q12": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.23327171043850436,
+                "hiflare": 0.2783796709057335
+              },
+              "activity_hiflare_gain_ci95": [
+                0.03571889886682043,
+                0.05172914341439229
+              ],
+              "confirmed_onsets": 1562,
+              "same_false_alarms": 206,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.21350282430648804,
+                  "tp": 61,
+                  "fp": 206,
+                  "precision": 0.22846441947565543,
+                  "recall": 0.03905249679897567,
+                  "positives": 1562,
+                  "negatives": 20692,
+                  "fpr": 0.009955538372317803,
+                  "ap": 0.14865123962059942
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.27656084299087524,
+                  "tp": 83,
+                  "fp": 206,
+                  "precision": 0.28719723183391005,
+                  "recall": 0.05313700384122919,
+                  "positives": 1562,
+                  "negatives": 20692,
+                  "fpr": 0.009955538372317803,
+                  "ap": 0.18691922222346624
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2240018993616104,
+                      "tp": 29,
+                      "fp": 69,
+                      "precision": 0.29591836734693877,
+                      "recall": 0.05206463195691203,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.008618536097926555,
+                      "ap": 0.1511320742523194
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2240018993616104,
+                      "tp": 35,
+                      "fp": 123,
+                      "precision": 0.22151898734177214,
+                      "recall": 0.02240717029449424,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.0059443263096849025,
+                      "ap": 0.14865123962059942
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2501252293586731,
+                      "tp": 35,
+                      "fp": 79,
+                      "precision": 0.30701754385964913,
+                      "recall": 0.06283662477558348,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.009867599300524606,
+                      "ap": 0.18995817308202761
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2501252293586731,
+                      "tp": 150,
+                      "fp": 435,
+                      "precision": 0.2564102564102564,
+                      "recall": 0.09603072983354674,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.021022617436690507,
+                      "ap": 0.18691922222346624
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2934426963329315,
+                      "tp": 1,
+                      "fp": 0,
+                      "precision": 1.0,
+                      "recall": 0.0017953321364452424,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.1511320742523194
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2934426963329315,
+                      "tp": 2,
+                      "fp": 3,
+                      "precision": 0.4,
+                      "recall": 0.0012804097311139564,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.00014498356852890007,
+                      "ap": 0.14865123962059942
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.18995817308202761
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.0,
+                      "ap": 0.18691922222346624
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.009641935548149587,
+                0.028038547283558046
+              ]
+            },
+            "q13_to_q17": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.2199656798205907,
+                "hiflare": 0.2571178317185839
+              },
+              "activity_hiflare_gain_ci95": [
+                0.026994115447753327,
+                0.04436909317165893
+              ],
+              "confirmed_onsets": 1030,
+              "same_false_alarms": 136,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.2150479108095169,
+                  "tp": 36,
+                  "fp": 136,
+                  "precision": 0.20930232558139536,
+                  "recall": 0.03495145631067961,
+                  "positives": 1030,
+                  "negatives": 13649,
+                  "fpr": 0.009964099934061103,
+                  "ap": 0.14105712105633933
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.28015512228012085,
+                  "tp": 40,
+                  "fp": 136,
+                  "precision": 0.22727272727272727,
+                  "recall": 0.038834951456310676,
+                  "positives": 1030,
+                  "negatives": 13649,
+                  "fpr": 0.009964099934061103,
+                  "ap": 0.1769747524541922
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2240018993616104,
+                      "tp": 29,
+                      "fp": 69,
+                      "precision": 0.29591836734693877,
+                      "recall": 0.05206463195691203,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.008618536097926555,
+                      "ap": 0.1511320742523194
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2240018993616104,
+                      "tp": 25,
+                      "fp": 92,
+                      "precision": 0.21367521367521367,
+                      "recall": 0.024271844660194174,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.00674042054362957,
+                      "ap": 0.14105712105633933
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2501252293586731,
+                      "tp": 35,
+                      "fp": 79,
+                      "precision": 0.30701754385964913,
+                      "recall": 0.06283662477558348,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.009867599300524606,
+                      "ap": 0.18995817308202761
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2501252293586731,
+                      "tp": 101,
+                      "fp": 308,
+                      "precision": 0.2469437652811736,
+                      "recall": 0.09805825242718447,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.022565755733020734,
+                      "ap": 0.1769747524541922
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2934426963329315,
+                      "tp": 1,
+                      "fp": 0,
+                      "precision": 1.0,
+                      "recall": 0.0017953321364452424,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.1511320742523194
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2934426963329315,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.0,
+                      "ap": 0.14105712105633933
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.18995817308202761
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.0,
+                      "ap": 0.1769747524541922
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.008284347921240347,
+                0.026319809197127234
+              ]
+            }
+          }
+        },
+        "same_history": {
+          "epochs": {
+            "flare_matched": 1,
+            "hiflare": 34
+          },
+          "periods": {
+            "q7_to_q12": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.2574169306677027,
+                "hiflare": 0.2786426869273786
+              },
+              "activity_hiflare_gain_ci95": [
+                0.014895706381988678,
+                0.027259837839630555
+              ],
+              "confirmed_onsets": 1562,
+              "same_false_alarms": 206,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.23926158803412412,
+                  "tp": 75,
+                  "fp": 206,
+                  "precision": 0.2669039145907473,
+                  "recall": 0.04801536491677337,
+                  "positives": 1562,
+                  "negatives": 20692,
+                  "fpr": 0.009955538372317803,
+                  "ap": 0.18321089985388583
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.27575628834179905,
+                  "tp": 78,
+                  "fp": 206,
+                  "precision": 0.2746478873239437,
+                  "recall": 0.0499359795134443,
+                  "positives": 1562,
+                  "negatives": 20692,
+                  "fpr": 0.009955538372317803,
+                  "ap": 0.18648530570533586
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2670664491467121,
+                      "tp": 33,
+                      "fp": 80,
+                      "precision": 0.2920353982300885,
+                      "recall": 0.059245960502693,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.009992505620784412,
+                      "ap": 0.18439039501403875
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2670664491467121,
+                      "tp": 37,
+                      "fp": 117,
+                      "precision": 0.24025974025974026,
+                      "recall": 0.023687580025608196,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.005654359172627102,
+                      "ap": 0.18321089985388583
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.26310920613792216,
+                      "tp": 34,
+                      "fp": 80,
+                      "precision": 0.2982456140350877,
+                      "recall": 0.06104129263913824,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.009992505620784412,
+                      "ap": 0.18996779910308847
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.26310920613792216,
+                      "tp": 112,
+                      "fp": 290,
+                      "precision": 0.27860696517412936,
+                      "recall": 0.07170294494238157,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.014015078291127006,
+                      "ap": 0.18648530570533586
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.18439039501403875
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.0,
+                      "ap": 0.18321089985388583
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.18996779910308847
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.0,
+                      "ap": 0.18648530570533586
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.006439612751390672,
+                0.015048588643164305
+              ]
+            },
+            "q13_to_q17": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.2409646456225892,
+                "hiflare": 0.2573192607928284
+              },
+              "activity_hiflare_gain_ci95": [
+                0.010490265004123159,
+                0.022404195003458725
+              ],
+              "confirmed_onsets": 1030,
+              "same_false_alarms": 136,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.18698807277241922,
+                  "tp": 41,
+                  "fp": 136,
+                  "precision": 0.23163841807909605,
+                  "recall": 0.039805825242718446,
+                  "positives": 1030,
+                  "negatives": 13649,
+                  "fpr": 0.009964099934061103,
+                  "ap": 0.17558796575853647
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.2766045613084044,
+                  "tp": 48,
+                  "fp": 136,
+                  "precision": 0.2608695652173913,
+                  "recall": 0.04660194174757282,
+                  "positives": 1030,
+                  "negatives": 13649,
+                  "fpr": 0.009964099934061103,
+                  "ap": 0.17752743635303442
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2670664491467121,
+                      "tp": 33,
+                      "fp": 80,
+                      "precision": 0.2920353982300885,
+                      "recall": 0.059245960502693,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.009992505620784412,
+                      "ap": 0.18439039501403875
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2670664491467121,
+                      "tp": 1,
+                      "fp": 1,
+                      "precision": 0.5,
+                      "recall": 0.000970873786407767,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 7.326544069162575e-05,
+                      "ap": 0.17558796575853647
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.26310920613792216,
+                      "tp": 34,
+                      "fp": 80,
+                      "precision": 0.2982456140350877,
+                      "recall": 0.06104129263913824,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.009992505620784412,
+                      "ap": 0.18996779910308847
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.26310920613792216,
+                      "tp": 68,
+                      "fp": 192,
+                      "precision": 0.26153846153846155,
+                      "recall": 0.06601941747572816,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.014066964612792146,
+                      "ap": 0.17752743635303442
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.18439039501403875
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.0,
+                      "ap": 0.17558796575853647
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.18996779910308847
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.0,
+                      "ap": 0.17752743635303442
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.011175069596747335,
+                0.016000712377560105
+              ]
+            }
+          }
+        }
+      },
+      "100": {
+        "raw": {
+          "epochs": {
+            "flare_matched": 4,
+            "hiflare": 15
+          },
+          "periods": {
+            "q7_to_q12": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.23471573510551935,
+                "hiflare": 0.2746229699482478
+              },
+              "activity_hiflare_gain_ci95": [
+                0.0252565247550839,
+                0.05178141038201809
+              ],
+              "confirmed_onsets": 1562,
+              "same_false_alarms": 206,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.2097218632698059,
+                  "tp": 61,
+                  "fp": 206,
+                  "precision": 0.22846441947565543,
+                  "recall": 0.03905249679897567,
+                  "positives": 1562,
+                  "negatives": 20692,
+                  "fpr": 0.009955538372317803,
+                  "ap": 0.15309698447364173
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.2732127010822296,
+                  "tp": 81,
+                  "fp": 206,
+                  "precision": 0.28222996515679444,
+                  "recall": 0.051856594110115235,
+                  "positives": 1562,
+                  "negatives": 20692,
+                  "fpr": 0.009955538372317803,
+                  "ap": 0.18521860532285014
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.1904767006635666,
+                      "tp": 15,
+                      "fp": 78,
+                      "precision": 0.16129032258064516,
+                      "recall": 0.026929982046678635,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0097426929802648,
+                      "ap": 0.15235880774015256
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.1904767006635666,
+                      "tp": 123,
+                      "fp": 471,
+                      "precision": 0.20707070707070707,
+                      "recall": 0.07874519846350832,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.022762420259037307,
+                      "ap": 0.15309698447364173
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.24825362861156464,
+                      "tp": 31,
+                      "fp": 76,
+                      "precision": 0.2897196261682243,
+                      "recall": 0.05565529622980251,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.00949288033974519,
+                      "ap": 0.1869079228849891
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.24825362861156464,
+                      "tp": 147,
+                      "fp": 421,
+                      "precision": 0.25880281690140844,
+                      "recall": 0.0941101152368758,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.020346027450222307,
+                      "ap": 0.18521860532285014
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.15235880774015256
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.0,
+                      "ap": 0.15309698447364173
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2999274730682373,
+                      "tp": 1,
+                      "fp": 1,
+                      "precision": 0.5,
+                      "recall": 0.0017953321364452424,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.00012490632025980515,
+                      "ap": 0.1869079228849891
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2999274730682373,
+                      "tp": 34,
+                      "fp": 89,
+                      "precision": 0.2764227642276423,
+                      "recall": 0.02176696542893726,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.004301179199690702,
+                      "ap": 0.18521860532285014
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.005191121349214497,
+                0.02375348788943294
+              ]
+            },
+            "q13_to_q17": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.21814762098900173,
+                "hiflare": 0.2581109512425976
+              },
+              "activity_hiflare_gain_ci95": [
+                0.026888352907106637,
+                0.05036810109212806
+              ],
+              "confirmed_onsets": 1030,
+              "same_false_alarms": 136,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.21426592767238617,
+                  "tp": 29,
+                  "fp": 136,
+                  "precision": 0.17575757575757575,
+                  "recall": 0.02815533980582524,
+                  "positives": 1030,
+                  "negatives": 13649,
+                  "fpr": 0.009964099934061103,
+                  "ap": 0.1413484941637995
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.27561527490615845,
+                  "tp": 47,
+                  "fp": 136,
+                  "precision": 0.2568306010928962,
+                  "recall": 0.04563106796116505,
+                  "positives": 1030,
+                  "negatives": 13649,
+                  "fpr": 0.009964099934061103,
+                  "ap": 0.178420569883205
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.1904767006635666,
+                      "tp": 15,
+                      "fp": 78,
+                      "precision": 0.16129032258064516,
+                      "recall": 0.026929982046678635,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0097426929802648,
+                      "ap": 0.15235880774015256
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.1904767006635666,
+                      "tp": 75,
+                      "fp": 312,
+                      "precision": 0.1937984496124031,
+                      "recall": 0.07281553398058252,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.022858817495787238,
+                      "ap": 0.1413484941637995
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.24825362861156464,
+                      "tp": 31,
+                      "fp": 76,
+                      "precision": 0.2897196261682243,
+                      "recall": 0.05565529622980251,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.00949288033974519,
+                      "ap": 0.1869079228849891
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.24825362861156464,
+                      "tp": 98,
+                      "fp": 262,
+                      "precision": 0.2722222222222222,
+                      "recall": 0.09514563106796116,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.01919554546120595,
+                      "ap": 0.178420569883205
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.15235880774015256
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.0,
+                      "ap": 0.1413484941637995
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2999274730682373,
+                      "tp": 1,
+                      "fp": 1,
+                      "precision": 0.5,
+                      "recall": 0.0017953321364452424,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.00012490632025980515,
+                      "ap": 0.1869079228849891
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2999274730682373,
+                      "tp": 15,
+                      "fp": 44,
+                      "precision": 0.2542372881355932,
+                      "recall": 0.014563106796116505,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.0032236793904315336,
+                      "ap": 0.178420569883205
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                0.0,
+                0.0362624794029272
+              ]
+            }
+          }
+        },
+        "same_history": {
+          "epochs": {
+            "flare_matched": 4,
+            "hiflare": 19
+          },
+          "periods": {
+            "q7_to_q12": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.25905652731891204,
+                "hiflare": 0.27235206885633007
+              },
+              "activity_hiflare_gain_ci95": [
+                0.0059312300717976425,
+                0.019487147177961146
+              ],
+              "confirmed_onsets": 1562,
+              "same_false_alarms": 206,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.24717707521836438,
+                  "tp": 77,
+                  "fp": 206,
+                  "precision": 0.27208480565371024,
+                  "recall": 0.04929577464788732,
+                  "positives": 1562,
+                  "negatives": 20692,
+                  "fpr": 0.009955538372317803,
+                  "ap": 0.18421005058124132
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.26643738849800513,
+                  "tp": 77,
+                  "fp": 206,
+                  "precision": 0.27208480565371024,
+                  "recall": 0.04929577464788732,
+                  "positives": 1562,
+                  "negatives": 20692,
+                  "fpr": 0.009955538372317803,
+                  "ap": 0.1846643557232316
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2579369741370791,
+                      "tp": 31,
+                      "fp": 78,
+                      "precision": 0.28440366972477066,
+                      "recall": 0.05565529622980251,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0097426929802648,
+                      "ap": 0.18550068442371576
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2579369741370791,
+                      "tp": 54,
+                      "fp": 162,
+                      "precision": 0.25,
+                      "recall": 0.034571062740076826,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.007829112700560604,
+                      "ap": 0.18421005058124132
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2626347770777203,
+                      "tp": 37,
+                      "fp": 80,
+                      "precision": 0.3162393162393162,
+                      "recall": 0.06642728904847396,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.009992505620784412,
+                      "ap": 0.19011167540289398
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2626347770777203,
+                      "tp": 84,
+                      "fp": 229,
+                      "precision": 0.268370607028754,
+                      "recall": 0.05377720870678617,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.011067079064372704,
+                      "ap": 0.1846643557232316
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.18550068442371576
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.0,
+                      "ap": 0.18421005058124132
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.3030765109581971,
+                      "tp": 6,
+                      "fp": 6,
+                      "precision": 0.5,
+                      "recall": 0.010771992818671455,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0007494379215588309,
+                      "ap": 0.19011167540289398
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.3030765109581971,
+                      "tp": 22,
+                      "fp": 84,
+                      "precision": 0.20754716981132076,
+                      "recall": 0.014084507042253521,
+                      "positives": 1562,
+                      "negatives": 20692,
+                      "fpr": 0.0040595399188092015,
+                      "ap": 0.1846643557232316
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.01570279784639455,
+                0.010436716179737364
+              ]
+            },
+            "q13_to_q17": {
+              "natural_activity_ap48": {
+                "flare_matched": 0.23824925962039534,
+                "hiflare": 0.2579307675360563
+              },
+              "activity_hiflare_gain_ci95": [
+                0.01264687938321781,
+                0.02609373792804542
+              ],
+              "confirmed_onsets": 1030,
+              "same_false_alarms": 136,
+              "same_false_alarm_points": {
+                "flare_matched": {
+                  "threshold_inclusive": 0.19769763915740643,
+                  "tp": 37,
+                  "fp": 136,
+                  "precision": 0.2138728323699422,
+                  "recall": 0.035922330097087375,
+                  "positives": 1030,
+                  "negatives": 13649,
+                  "fpr": 0.009964099934061103,
+                  "ap": 0.1742745685340178
+                },
+                "hiflare": {
+                  "threshold_inclusive": 0.25599078622287186,
+                  "tp": 40,
+                  "fp": 136,
+                  "precision": 0.22727272727272727,
+                  "recall": 0.038834951456310676,
+                  "positives": 1030,
+                  "negatives": 13649,
+                  "fpr": 0.009964099934061103,
+                  "ap": 0.17628500577900266
+                }
+              },
+              "preselected_thresholds": {
+                "max_1pct_false_alarms": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2579369741370791,
+                      "tp": 31,
+                      "fp": 78,
+                      "precision": 0.28440366972477066,
+                      "recall": 0.05565529622980251,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0097426929802648,
+                      "ap": 0.18550068442371576
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2579369741370791,
+                      "tp": 7,
+                      "fp": 12,
+                      "precision": 0.3684210526315789,
+                      "recall": 0.006796116504854369,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.0008791852882995091,
+                      "ap": 0.1742745685340178
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.2626347770777203,
+                      "tp": 37,
+                      "fp": 80,
+                      "precision": 0.3162393162393162,
+                      "recall": 0.06642728904847396,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.009992505620784412,
+                      "ap": 0.19011167540289398
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.2626347770777203,
+                      "tp": 35,
+                      "fp": 111,
+                      "precision": 0.23972602739726026,
+                      "recall": 0.03398058252427184,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.00813246391677046,
+                      "ap": 0.17628500577900266
+                    }
+                  }
+                },
+                "max_1pct_false_alarms_and_precision_45pct": {
+                  "flare_matched": {
+                    "calibration": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0,
+                      "ap": 0.18550068442371576
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": null,
+                      "tp": 0,
+                      "fp": 0,
+                      "precision": null,
+                      "recall": 0.0,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.0,
+                      "ap": 0.1742745685340178
+                    }
+                  },
+                  "hiflare": {
+                    "calibration": {
+                      "threshold_inclusive": 0.3030765109581971,
+                      "tp": 6,
+                      "fp": 6,
+                      "precision": 0.5,
+                      "recall": 0.010771992818671455,
+                      "positives": 557,
+                      "negatives": 8006,
+                      "fpr": 0.0007494379215588309,
+                      "ap": 0.19011167540289398
+                    },
+                    "evaluation": {
+                      "threshold_inclusive": 0.3030765109581971,
+                      "tp": 5,
+                      "fp": 21,
+                      "precision": 0.19230769230769232,
+                      "recall": 0.0048543689320388345,
+                      "positives": 1030,
+                      "negatives": 13649,
+                      "fpr": 0.001538574254524141,
+                      "ap": 0.17628500577900266
+                    }
+                  }
+                }
+              },
+              "onset_recall_hiflare_gain_ci95": [
+                -0.006403757583367101,
+                0.013133218982275584
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

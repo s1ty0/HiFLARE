@@ -1,0 +1,17 @@
+{
+  "name": "Phi5_M0",
+  "encoder_type": "tiny_transformer",
+  "encoder_layers": 2,
+  "peft": "none",
+  "random_init": false,
+  "film": true,
+  "use_history": true,
+  "hist_token": false,
+  "hist_film": true,
+  "film_rise": false,
+  "use_rate": true,
+  "supervise": "both",
+  "epochs": 40,
+  "patience": 0,
+  "lr": 0.0001
+}

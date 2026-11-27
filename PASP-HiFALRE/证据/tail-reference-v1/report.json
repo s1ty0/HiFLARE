@@ -1,0 +1,550 @@
+{
+  "status": "PASS",
+  "test_opened": false,
+  "protocol_sha256": "4411191c65cf8169e654f93852c9d8c36a4c86b2939073f665c2306437a76fb8",
+  "source_sha256": "218674d380956219fa527ec53526cd7fd218be0bdf7f938b34f20d98b0138555",
+  "measured_tails_sha256": "a601d53ffb813a8c19ae6f117d104fe359695f32b05ddc234f2354eaa3c4001e",
+  "predictions_sha256": {
+    "42": "b9d2792e0e0671818d80d6eb6468a49a153b9431b11672fae397d6c8010abead",
+    "43": "ce689232f33ba799ba771bb231a51b78e0012a5fcfedcc7904ce7ad6688bf27c",
+    "44": "7ef1c4e5c5778a831e3f8dfafa091a2058ff2894dd25243f845edb72afa150a7"
+  },
+  "ratios": {
+    "1": {
+      "held_events": 634,
+      "held_stars": 108,
+      "calibration_events": 798,
+      "held_pairs": 1623,
+      "calibrated_log_ratio": -0.34242570400238037,
+      "calibrated_log_ratios_by_lag": [
+        -0.36823320388793945,
+        -0.2506577968597412,
+        -0.1664888858795166
+      ],
+      "ref_errors": {
+        "population_formula": 0.25740186029341516,
+        "single_calibrated_ratio": 0.2558358592443477,
+        "calibrated_ratio_by_lag": 0.24846446358787297
+      },
+      "fits": {
+        "42": {
+          "curve_auxiliary": {
+            "mean_abs_error": 0.4814991906457558,
+            "network_lag_template_error": 0.4284359741968476,
+            "network_lag_template_ratios": [
+              0.019607186317443848,
+              0.016926884651184082,
+              -0.026150941848754883
+            ],
+            "paired_error_differences_ci95_by_star": {
+              "population_formula": [
+                0.20448859286129137,
+                0.24369578695300434
+              ],
+              "single_calibrated_ratio": [
+                0.2059550462094614,
+                0.24555102197149656
+              ],
+              "calibrated_ratio_by_lag": [
+                0.2128171649019729,
+                0.2538814693662749
+              ],
+              "network_lag_template": [
+                0.0319644493383312,
+                0.07251318261471476
+              ]
+            }
+          },
+          "fixed_decay": {
+            "mean_abs_error": 0.4711581883815568,
+            "network_lag_template_error": 0.4144210998910493,
+            "network_lag_template_ratios": [
+              0.0023499727249145508,
+              -0.0022916793823242188,
+              -0.03708505630493164
+            ],
+            "paired_error_differences_ci95_by_star": {
+              "population_formula": [
+                0.19575522065516793,
+                0.23308842548595843
+              ],
+              "single_calibrated_ratio": [
+                0.19741540003903535,
+                0.23481185250067327
+              ],
+              "calibrated_ratio_by_lag": [
+                0.20398945403838245,
+                0.24321720509499428
+              ],
+              "network_lag_template": [
+                0.03716581522485875,
+                0.0754835066419365
+              ]
+            }
+          },
+          "individual_decay": {
+            "mean_abs_error": 0.47121403742982465,
+            "network_lag_template_error": 0.41404535871044895,
+            "network_lag_template_ratios": [
+              0.001441359519958496,
+              0.001119375228881836,
+              -0.04641294479370117
+            ],
+            "paired_error_differences_ci95_by_star": {
+              "population_formula": [
+                0.19580606512108464,
+                0.23311717539713503
+              ],
+              "single_calibrated_ratio": [
+                0.1974898668274166,
+                0.23499334299422678
+              ],
+              "calibrated_ratio_by_lag": [
+                0.20393548016099694,
+                0.2434207094834412
+              ],
+              "network_lag_template": [
+                0.0376850879826314,
+                0.07550400294520089
+              ]
+            }
+          }
+        },
+        "43": {
+          "curve_auxiliary": {
+            "mean_abs_error": 0.43986640832848034,
+            "network_lag_template_error": 0.40196247461996504,
+            "network_lag_template_ratios": [
+              -0.011735200881958008,
+              -0.03462636470794678,
+              -0.021590471267700195
+            ],
+            "paired_error_differences_ci95_by_star": {
+              "population_formula": [
+                0.16526002882381993,
+                0.20146747097310588
+              ],
+              "single_calibrated_ratio": [
+                0.16609719740374795,
+                0.20369030292542306
+              ],
+              "calibrated_ratio_by_lag": [
+                0.17258972829293842,
+                0.21257364003137397
+              ],
+              "network_lag_template": [
+                0.026475081569465302,
+                0.04914193886198015
+              ]
+            }
+          },
+          "fixed_decay": {
+            "mean_abs_error": 0.4345581883629826,
+            "network_lag_template_error": 0.3955030881513841,
+            "network_lag_template_ratios": [
+              -0.02148592472076416,
+              -0.033419251441955566,
+              -0.03224074840545654
+            ],
+            "paired_error_differences_ci95_by_star": {
+              "population_formula": [
+                0.15983870373811992,
+                0.19525975187765032
+              ],
+              "single_calibrated_ratio": [
+                0.16067316128904813,
+                0.19750476895636382
+              ],
+              "calibrated_ratio_by_lag": [
+                0.1666984736545292,
+                0.20645096831500223
+              ],
+              "network_lag_template": [
+                0.02788038063743022,
+                0.04952738423104787
+              ]
+            }
+          },
+          "individual_decay": {
+            "mean_abs_error": 0.43370487725957235,
+            "network_lag_template_error": 0.398307626128905,
+            "network_lag_template_ratios": [
+              -0.017946600914001465,
+              -0.029176712036132812,
+              -0.02465975284576416
+            ],
+            "paired_error_differences_ci95_by_star": {
+              "population_formula": [
+                0.15912848879925334,
+                0.19440586880107957
+              ],
+              "single_calibrated_ratio": [
+                0.15989504078711061,
+                0.19667961525462846
+              ],
+              "calibrated_ratio_by_lag": [
+                0.16596077146300645,
+                0.20555191102794593
+              ],
+              "network_lag_template": [
+                0.02432321401535023,
+                0.04565432449339336
+              ]
+            }
+          }
+        },
+        "44": {
+          "curve_auxiliary": {
+            "mean_abs_error": 0.4707655209216863,
+            "network_lag_template_error": 0.43200699251060953,
+            "network_lag_template_ratios": [
+              0.024794578552246094,
+              0.011480927467346191,
+              0.013428807258605957
+            ],
+            "paired_error_differences_ci95_by_star": {
+              "population_formula": [
+                0.1941561686521682,
+                0.23483705355302628
+              ],
+              "single_calibrated_ratio": [
+                0.19522289716839175,
+                0.2375248548974345
+              ],
+              "calibrated_ratio_by_lag": [
+                0.20199507266091501,
+                0.24553910816224342
+              ],
+              "network_lag_template": [
+                0.02008564404856822,
+                0.056682708892903486
+              ]
+            }
+          },
+          "fixed_decay": {
+            "mean_abs_error": 0.44629730063076195,
+            "network_lag_template_error": 0.41584545749539686,
+            "network_lag_template_ratios": [
+              0.004956841468811035,
+              -0.006805419921875,
+              -0.029013752937316895
+            ],
+            "paired_error_differences_ci95_by_star": {
+              "population_formula": [
+                0.17245130023307445,
+                0.20745434446047178
+              ],
+              "single_calibrated_ratio": [
+                0.173568285041165,
+                0.2098507326765464
+              ],
+              "calibrated_ratio_by_lag": [
+                0.1802329627783128,
+                0.21791490794802726
+              ],
+              "network_lag_template": [
+                0.014774509364851066,
+                0.044580450337450714
+              ]
+            }
+          },
+          "individual_decay": {
+            "mean_abs_error": 0.44554278711261464,
+            "network_lag_template_error": 0.41515258700935614,
+            "network_lag_template_ratios": [
+              0.004987359046936035,
+              -0.014806509017944336,
+              -0.02375936508178711
+            ],
+            "paired_error_differences_ci95_by_star": {
+              "population_formula": [
+                0.17185296305961556,
+                0.20661595268934155
+              ],
+              "single_calibrated_ratio": [
+                0.17263892923928012,
+                0.20909866397019916
+              ],
+              "calibrated_ratio_by_lag": [
+                0.17960673083713763,
+                0.21734488320430234
+              ],
+              "network_lag_template": [
+                0.014925962479312483,
+                0.04437649356888357
+              ]
+            }
+          }
+        }
+      }
+    },
+    "2": {
+      "held_events": 599,
+      "held_stars": 107,
+      "calibration_events": 761,
+      "held_pairs": 1499,
+      "calibrated_log_ratio": -0.3383641242980957,
+      "calibrated_log_ratios_by_lag": [
+        -0.364874005317688,
+        -0.24769330024719238,
+        -0.1634211540222168
+      ],
+      "ref_errors": {
+        "population_formula": 0.25331463661830794,
+        "single_calibrated_ratio": 0.2524283228842845,
+        "calibrated_ratio_by_lag": 0.24524301571359303
+      },
+      "fits": {
+        "42": {
+          "curve_auxiliary": {
+            "mean_abs_error": 0.4759346476112602,
+            "network_lag_template_error": 0.4234685264116041,
+            "network_lag_template_ratios": [
+              0.02570474147796631,
+              0.019113481044769287,
+              -0.02340036630630493
+            ],
+            "paired_error_differences_ci95_by_star": {
+              "population_formula": [
+                0.20028632132521768,
+                0.2448923183798248
+              ],
+              "single_calibrated_ratio": [
+                0.20121051242058835,
+                0.24597127903062416
+              ],
+              "calibrated_ratio_by_lag": [
+                0.20756297541422955,
+                0.2539719302775483
+              ],
+              "network_lag_template": [
+                0.03031075663850101,
+                0.07385480472660154
+              ]
+            }
+          },
+          "fixed_decay": {
+            "mean_abs_error": 0.46575610315020416,
+            "network_lag_template_error": 0.41032173388846344,
+            "network_lag_template_ratios": [
+              0.009661197662353516,
+              0.0003905296325683594,
+              -0.03708505630493164
+            ],
+            "paired_error_differences_ci95_by_star": {
+              "population_formula": [
+                0.19099914729387826,
+                0.23377037935283965
+              ],
+              "single_calibrated_ratio": [
+                0.19161008037978958,
+                0.23511817400729734
+              ],
+              "calibrated_ratio_by_lag": [
+                0.19802340483249167,
+                0.24420004961086045
+              ],
+              "network_lag_template": [
+                0.035142112284086535,
+                0.07495441436025593
+              ]
+            }
+          },
+          "individual_decay": {
+            "mean_abs_error": 0.4657967220864048,
+            "network_lag_template_error": 0.4083214506956503,
+            "network_lag_template_ratios": [
+              0.0067996978759765625,
+              0.001119375228881836,
+              -0.04641294479370117
+            ],
+            "paired_error_differences_ci95_by_star": {
+              "population_formula": [
+                0.1908855499136743,
+                0.23379360854765696
+              ],
+              "single_calibrated_ratio": [
+                0.1916889375896194,
+                0.2353994996235187
+              ],
+              "calibrated_ratio_by_lag": [
+                0.19842193373923236,
+                0.24386157307038056
+              ],
+              "network_lag_template": [
+                0.037189150451392636,
+                0.07689237032685158
+              ]
+            }
+          }
+        },
+        "43": {
+          "curve_auxiliary": {
+            "mean_abs_error": 0.4346271028178492,
+            "network_lag_template_error": 0.3923770472063574,
+            "network_lag_template_ratios": [
+              -0.012115120887756348,
+              -0.035051822662353516,
+              -0.02534353733062744
+            ],
+            "paired_error_differences_ci95_by_star": {
+              "population_formula": [
+                0.16399815264006534,
+                0.20086601781889962
+              ],
+              "single_calibrated_ratio": [
+                0.1644025783301216,
+                0.20231115006777284
+              ],
+              "calibrated_ratio_by_lag": [
+                0.17008730031647418,
+                0.21094147802466642
+              ],
+              "network_lag_template": [
+                0.030933709507060612,
+                0.05341964734105315
+              ]
+            }
+          },
+          "fixed_decay": {
+            "mean_abs_error": 0.428334340465402,
+            "network_lag_template_error": 0.3880272571027998,
+            "network_lag_template_ratios": [
+              -0.0194394588470459,
+              -0.029015064239501953,
+              -0.03003108501434326
+            ],
+            "paired_error_differences_ci95_by_star": {
+              "population_formula": [
+                0.158128837388798,
+                0.19418987670101864
+              ],
+              "single_calibrated_ratio": [
+                0.15840750082507069,
+                0.1958241126949238
+              ],
+              "calibrated_ratio_by_lag": [
+                0.16407062037989043,
+                0.20429869227486597
+              ],
+              "network_lag_template": [
+                0.029518673269683177,
+                0.05046864082042306
+              ]
+            }
+          },
+          "individual_decay": {
+            "mean_abs_error": 0.4273894901226255,
+            "network_lag_template_error": 0.3905118748215482,
+            "network_lag_template_ratios": [
+              -0.016123414039611816,
+              -0.02657914161682129,
+              -0.022225618362426758
+            ],
+            "paired_error_differences_ci95_by_star": {
+              "population_formula": [
+                0.15711876488413537,
+                0.19326226510132158
+              ],
+              "single_calibrated_ratio": [
+                0.1574572114837199,
+                0.19460680542909026
+              ],
+              "calibrated_ratio_by_lag": [
+                0.1631822802906859,
+                0.20332116688878255
+              ],
+              "network_lag_template": [
+                0.02610578864100246,
+                0.046902337046392524
+              ]
+            }
+          }
+        },
+        "44": {
+          "curve_auxiliary": {
+            "mean_abs_error": 0.4643317468662683,
+            "network_lag_template_error": 0.41966693829371216,
+            "network_lag_template_ratios": [
+              0.020673036575317383,
+              0.011321067810058594,
+              0.01392662525177002
+            ],
+            "paired_error_differences_ci95_by_star": {
+              "population_formula": [
+                0.18975166089077966,
+                0.23368009655310082
+              ],
+              "single_calibrated_ratio": [
+                0.19006985024603468,
+                0.23540321385537735
+              ],
+              "calibrated_ratio_by_lag": [
+                0.1953732746045692,
+                0.24453261913190438
+              ],
+              "network_lag_template": [
+                0.02697726219766501,
+                0.062322197386794155
+              ]
+            }
+          },
+          "fixed_decay": {
+            "mean_abs_error": 0.438153970045101,
+            "network_lag_template_error": 0.4061828865939181,
+            "network_lag_template_ratios": [
+              0.004587054252624512,
+              -0.006805419921875,
+              -0.03343403339385986
+            ],
+            "paired_error_differences_ci95_by_star": {
+              "population_formula": [
+                0.16608050842543606,
+                0.20494272987807288
+              ],
+              "single_calibrated_ratio": [
+                0.16634725192255453,
+                0.206554509026387
+              ],
+              "calibrated_ratio_by_lag": [
+                0.1717363606941244,
+                0.21553232529512587
+              ],
+              "network_lag_template": [
+                0.01681802541201953,
+                0.04735464381281703
+              ]
+            }
+          },
+          "individual_decay": {
+            "mean_abs_error": 0.43746054473703844,
+            "network_lag_template_error": 0.4046153358046608,
+            "network_lag_template_ratios": [
+              0.0033539533615112305,
+              -0.014806509017944336,
+              -0.03154778480529785
+            ],
+            "paired_error_differences_ci95_by_star": {
+              "population_formula": [
+                0.16546862847926289,
+                0.20415989571420282
+              ],
+              "single_calibrated_ratio": [
+                0.16585191559204207,
+                0.20571206567110417
+              ],
+              "calibrated_ratio_by_lag": [
+                0.17132911314443738,
+                0.21448439355115942
+              ],
+              "network_lag_template": [
+                0.017629096788005668,
+                0.04810635864256998
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

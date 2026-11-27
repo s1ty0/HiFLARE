@@ -1,0 +1,545 @@
+{
+  "status": "PASS",
+  "test_opened": false,
+  "seed": 42,
+  "source_epoch": 3,
+  "validation_windows": 210506,
+  "starting_checkpoint_AP48": 0.25020607106521164,
+  "starting_checkpoint_AP480": 0.7113953507831566,
+  "results": {
+    "activity": {
+      "48": {
+        "full_validation_ap": {
+          "classification_only": 0.25198689303592897,
+          "rise_auxiliary": 0.25153465030491234,
+          "rise_physics": 0.251562620554448
+        },
+        "frozen_activity_fpr_1pct": {
+          "classification_only": {
+            "calibration": {
+              "threshold_inclusive": 0.23619334399700165,
+              "tp": 855,
+              "fp": 1038,
+              "precision": 0.45166402535657685,
+              "recall": 0.11916376306620209,
+              "positives": 7175,
+              "negatives": 104053,
+              "fpr": 0.009975685467982663,
+              "ap": 0.26314608471692
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.23619334399700165,
+              "tp": 456,
+              "fp": 272,
+              "precision": 0.6263736263736264,
+              "recall": 0.08254887762490949,
+              "positives": 5524,
+              "negatives": 93754,
+              "fpr": 0.002901209548392602,
+              "ap": 0.2366506851836535
+            }
+          },
+          "rise_auxiliary": {
+            "calibration": {
+              "threshold_inclusive": 0.23886597156524658,
+              "tp": 863,
+              "fp": 1039,
+              "precision": 0.453732912723449,
+              "recall": 0.1202787456445993,
+              "positives": 7175,
+              "negatives": 104053,
+              "fpr": 0.009985295954946037,
+              "ap": 0.2628631739969362
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.23886597156524658,
+              "tp": 459,
+              "fp": 297,
+              "precision": 0.6071428571428571,
+              "recall": 0.083091962346126,
+              "positives": 5524,
+              "negatives": 93754,
+              "fpr": 0.003167864837766922,
+              "ap": 0.23588142324294767
+            }
+          },
+          "rise_physics": {
+            "calibration": {
+              "threshold_inclusive": 0.2430640608072281,
+              "tp": 860,
+              "fp": 1040,
+              "precision": 0.45263157894736844,
+              "recall": 0.11986062717770035,
+              "positives": 7175,
+              "negatives": 104053,
+              "fpr": 0.009994906441909411,
+              "ap": 0.2626900964386952
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.2430640608072281,
+              "tp": 450,
+              "fp": 273,
+              "precision": 0.6224066390041494,
+              "recall": 0.08146270818247647,
+              "positives": 5524,
+              "negatives": 93754,
+              "fpr": 0.0029118757599675745,
+              "ap": 0.2362691027450872
+            }
+          }
+        },
+        "confirmed_onsets_at_activity_cut": {
+          "1-12": {
+            "event_count": 154,
+            "windows": 154,
+            "hits_by_event": {
+              "classification_only": 1,
+              "rise_auxiliary": 0,
+              "rise_physics": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "classification_only": [
+                -0.018867924528301886,
+                0.0
+              ],
+              "rise_auxiliary": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 351,
+            "windows": 351,
+            "hits_by_event": {
+              "classification_only": 0,
+              "rise_auxiliary": 0,
+              "rise_physics": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "classification_only": [
+                0.0,
+                0.0
+              ],
+              "rise_auxiliary": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 505,
+            "windows": 505,
+            "hits_by_event": {
+              "classification_only": 1,
+              "rise_auxiliary": 0,
+              "rise_physics": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "classification_only": [
+                -0.006122448979591836,
+                0.0
+              ],
+              "rise_auxiliary": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "by_observed_origin_on_matched_rows": {
+          "quiet_then_confirmed_onset": {
+            "windows": 505,
+            "window_hits_at_activity_cut": {
+              "classification_only": 1,
+              "rise_auxiliary": 0,
+              "rise_physics": 0
+            },
+            "median_score": {
+              "classification_only": 0.09100835770368576,
+              "rise_auxiliary": 0.0958704724907875,
+              "rise_physics": 0.09439203143119812
+            }
+          },
+          "already_active_then_activity": {
+            "windows": 51,
+            "window_hits_at_activity_cut": {
+              "classification_only": 51,
+              "rise_auxiliary": 51,
+              "rise_physics": 51
+            },
+            "median_score": {
+              "classification_only": 0.8444055318832397,
+              "rise_auxiliary": 0.8558865189552307,
+              "rise_physics": 0.8621313571929932
+            }
+          }
+        }
+      },
+      "480": {
+        "full_validation_ap": {
+          "classification_only": 0.7126106309905877,
+          "rise_auxiliary": 0.7120925310517755,
+          "rise_physics": 0.7122421500768136
+        },
+        "frozen_activity_fpr_1pct": {
+          "classification_only": {
+            "calibration": {
+              "threshold_inclusive": 0.8469237089157104,
+              "tp": 6234,
+              "fp": 671,
+              "precision": 0.9028240405503258,
+              "recall": 0.14130927554628706,
+              "positives": 44116,
+              "negatives": 67112,
+              "fpr": 0.00999821194421266,
+              "ap": 0.7327055374688772
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.8469237089157104,
+              "tp": 3852,
+              "fp": 582,
+              "precision": 0.8687415426251691,
+              "recall": 0.10772715831865089,
+              "positives": 35757,
+              "negatives": 63521,
+              "fpr": 0.009162324270713623,
+              "ap": 0.6853725029029465
+            }
+          },
+          "rise_auxiliary": {
+            "calibration": {
+              "threshold_inclusive": 0.8508149981498718,
+              "tp": 6265,
+              "fp": 671,
+              "precision": 0.9032583621683967,
+              "recall": 0.142011968446822,
+              "positives": 44116,
+              "negatives": 67112,
+              "fpr": 0.00999821194421266,
+              "ap": 0.7322152938962926
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.8508149981498718,
+              "tp": 3881,
+              "fp": 591,
+              "precision": 0.8678443649373881,
+              "recall": 0.1085381883267612,
+              "positives": 35757,
+              "negatives": 63521,
+              "fpr": 0.009304009697580327,
+              "ap": 0.6847518575180073
+            }
+          },
+          "rise_physics": {
+            "calibration": {
+              "threshold_inclusive": 0.8494977951049805,
+              "tp": 6243,
+              "fp": 671,
+              "precision": 0.9029505351460804,
+              "recall": 0.1415132831625714,
+              "positives": 44116,
+              "negatives": 67112,
+              "fpr": 0.00999821194421266,
+              "ap": 0.7325047617989358
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.8494977951049805,
+              "tp": 3853,
+              "fp": 588,
+              "precision": 0.8675973879756812,
+              "recall": 0.1077551248706547,
+              "positives": 35757,
+              "negatives": 63521,
+              "fpr": 0.009256781221958093,
+              "ap": 0.6846943880399241
+            }
+          }
+        },
+        "confirmed_onsets_at_activity_cut": {
+          "1-480": {
+            "event_count": 517,
+            "windows": 724,
+            "hits_by_event": {
+              "classification_only": 71,
+              "rise_auxiliary": 71,
+              "rise_physics": 69
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "classification_only": [
+                -0.011520737327188932,
+                0.0037595754924033237
+              ],
+              "rise_auxiliary": [
+                -0.00986193293885601,
+                0.0
+              ]
+            }
+          }
+        },
+        "by_observed_origin_on_matched_rows": {
+          "quiet_then_confirmed_onset": {
+            "windows": 724,
+            "window_hits_at_activity_cut": {
+              "classification_only": 92,
+              "rise_auxiliary": 91,
+              "rise_physics": 88
+            },
+            "median_score": {
+              "classification_only": 0.5970235466957092,
+              "rise_auxiliary": 0.6076515913009644,
+              "rise_physics": 0.6054794788360596
+            }
+          },
+          "already_active_then_activity": {
+            "windows": 63,
+            "window_hits_at_activity_cut": {
+              "classification_only": 50,
+              "rise_auxiliary": 55,
+              "rise_physics": 55
+            },
+            "median_score": {
+              "classification_only": 0.969617486000061,
+              "rise_auxiliary": 0.9731554985046387,
+              "rise_physics": 0.973964273929596
+            }
+          }
+        }
+      }
+    },
+    "quiet_origin_48": {
+      "frozen_quiet_onset_fpr_1pct_precision_45pct": {
+        "classification_only": {
+          "calibration": {
+            "threshold_inclusive": 0.28807178139686584,
+            "tp": 1,
+            "fp": 0,
+            "precision": 1.0,
+            "recall": 0.0017391304347826088,
+            "positives": 575,
+            "negatives": 6513,
+            "fpr": 0.0,
+            "ap": 0.20633262086631318
+          },
+          "evaluation": {
+            "threshold_inclusive": 0.28807178139686584,
+            "tp": 0,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "positives": 505,
+            "negatives": 6024,
+            "fpr": 0.0,
+            "ap": 0.19073865862241124
+          }
+        },
+        "rise_auxiliary": {
+          "calibration": {
+            "threshold_inclusive": 0.28414982557296753,
+            "tp": 3,
+            "fp": 2,
+            "precision": 0.6,
+            "recall": 0.0052173913043478265,
+            "positives": 575,
+            "negatives": 6513,
+            "fpr": 0.00030707815138952864,
+            "ap": 0.20673763769827105
+          },
+          "evaluation": {
+            "threshold_inclusive": 0.28414982557296753,
+            "tp": 0,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "positives": 505,
+            "negatives": 6024,
+            "fpr": 0.0,
+            "ap": 0.19028158163870354
+          }
+        },
+        "rise_physics": {
+          "calibration": {
+            "threshold_inclusive": 0.2816745936870575,
+            "tp": 5,
+            "fp": 5,
+            "precision": 0.5,
+            "recall": 0.008695652173913044,
+            "positives": 575,
+            "negatives": 6513,
+            "fpr": 0.0007676953784738216,
+            "ap": 0.20952172342898207
+          },
+          "evaluation": {
+            "threshold_inclusive": 0.2816745936870575,
+            "tp": 0,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "positives": 505,
+            "negatives": 6024,
+            "fpr": 0.0,
+            "ap": 0.18986437739479542
+          }
+        }
+      },
+      "quiet_eligible_ap48": {
+        "classification_only": 0.19877523317429055,
+        "rise_auxiliary": 0.1987510013508705,
+        "rise_physics": 0.2003167332493998
+      },
+      "confirmed_onsets_at_quiet_cut": {
+        "1-12": {
+          "event_count": 154,
+          "windows": 154,
+          "hits_by_event": {
+            "classification_only": 0,
+            "rise_auxiliary": 0,
+            "rise_physics": 0
+          },
+          "physics_minus_control_recall_ci95_by_star": {
+            "classification_only": [
+              0.0,
+              0.0
+            ],
+            "rise_auxiliary": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "13-48": {
+          "event_count": 351,
+          "windows": 351,
+          "hits_by_event": {
+            "classification_only": 0,
+            "rise_auxiliary": 0,
+            "rise_physics": 0
+          },
+          "physics_minus_control_recall_ci95_by_star": {
+            "classification_only": [
+              0.0,
+              0.0
+            ],
+            "rise_auxiliary": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "1-48": {
+          "event_count": 505,
+          "windows": 505,
+          "hits_by_event": {
+            "classification_only": 0,
+            "rise_auxiliary": 0,
+            "rise_physics": 0
+          },
+          "physics_minus_control_recall_ci95_by_star": {
+            "classification_only": [
+              0.0,
+              0.0
+            ],
+            "rise_auxiliary": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "retrospective_quiet_fpr_1pct": {
+        "classification_only": {
+          "threshold_inclusive": 0.20454932749271393,
+          "tp": 24,
+          "fp": 54,
+          "precision": 0.3076923076923077,
+          "recall": 0.047524752475247525,
+          "positives": 505,
+          "negatives": 6024,
+          "fpr": 0.008964143426294821,
+          "ap": 0.19073865862241124
+        },
+        "rise_auxiliary": {
+          "threshold_inclusive": 0.20927658677101135,
+          "tp": 21,
+          "fp": 60,
+          "precision": 0.25925925925925924,
+          "recall": 0.041584158415841586,
+          "positives": 505,
+          "negatives": 6024,
+          "fpr": 0.0099601593625498,
+          "ap": 0.19028158163870354
+        },
+        "rise_physics": {
+          "threshold_inclusive": 0.21302688121795654,
+          "tp": 24,
+          "fp": 58,
+          "precision": 0.2926829268292683,
+          "recall": 0.047524752475247525,
+          "positives": 505,
+          "negatives": 6024,
+          "fpr": 0.009628154050464808,
+          "ap": 0.18986437739479542
+        }
+      },
+      "retrospective_onsets": {
+        "1-12": {
+          "event_count": 154,
+          "windows": 154,
+          "hits_by_event": {
+            "classification_only": 9,
+            "rise_auxiliary": 8,
+            "rise_physics": 9
+          },
+          "physics_minus_control_recall_ci95_by_star": {
+            "classification_only": [
+              0.0,
+              0.0
+            ],
+            "rise_auxiliary": [
+              0.0,
+              0.018867924528301883
+            ]
+          }
+        },
+        "13-48": {
+          "event_count": 351,
+          "windows": 351,
+          "hits_by_event": {
+            "classification_only": 15,
+            "rise_auxiliary": 13,
+            "rise_physics": 15
+          },
+          "physics_minus_control_recall_ci95_by_star": {
+            "classification_only": [
+              -0.008982710255165347,
+              0.008108657437925729
+            ],
+            "rise_auxiliary": [
+              -0.005379298121233605,
+              0.0169971671388102
+            ]
+          }
+        },
+        "1-48": {
+          "event_count": 505,
+          "windows": 505,
+          "hits_by_event": {
+            "classification_only": 24,
+            "rise_auxiliary": 21,
+            "rise_physics": 24
+          },
+          "physics_minus_control_recall_ci95_by_star": {
+            "classification_only": [
+              -0.005618505533496663,
+              0.005338316174091761
+            ],
+            "rise_auxiliary": [
+              -0.0025056198910081737,
+              0.016205115176151755
+            ]
+          }
+        }
+      }
+    }
+  }
+}

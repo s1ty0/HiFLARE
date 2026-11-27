@@ -1,0 +1,16 @@
+{
+  "test_opened": false,
+  "factors": {
+    "mixture": 0.425,
+    "empirical": 0.7000000000000001
+  },
+  "ordinary_control_selected": "empirical_rate_adjustment",
+  "train_errors": {
+    "hold": 0.18408326904021013,
+    "linear": 0.16707544795095983,
+    "one_exponential": 0.11875169106658383,
+    "empirical_rate_adjustment": 0.11340621500426173,
+    "two_exponentials": 0.11237135625349899
+  },
+  "protocol_sha256": "b13f35d121c2e15ffb71de3e10903287f30818b79b0da167589be9773dcddd6c"
+}

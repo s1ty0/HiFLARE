@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "test_opened": false,
+  "split": "validation",
+  "validation_rows": 210506,
+  "validation_stars": 342,
+  "raw_validation_segments_seen": 3230,
+  "matched_validation_segments": 3230,
+  "independent_scalar_checks": 9688,
+  "origin_known_windows": 197876,
+  "reviewed_exclusion_intervals": 1,
+  "by_span": {
+    "48": {
+      "confirmed_new_windows": 9040,
+      "confirmed_new_events": 9040,
+      "confirmed_quiet_negative_windows": 100754,
+      "already_active_positive_windows": 949
+    },
+    "480": {
+      "confirmed_new_windows": 13498,
+      "confirmed_new_events": 9125,
+      "confirmed_quiet_negative_windows": 0,
+      "already_active_positive_windows": 1087
+    }
+  },
+  "prior_crosswalk": {
+    "rows": 24105,
+    "equal_by_name": {
+      "event": 24105,
+      "censor": 24105,
+      "quiet_origin": 24105,
+      "active_origin": 24105
+    },
+    "sha256": "421f9fce2407d743d64732864df36412017cfc35450b266faa712caeb57797fb"
+  },
+  "source_file": "StellarFcast-main/DataProcessProject/data/all.parquet",
+  "source_bytes": 522004563,
+  "source_mtime_ns": 1789174178000000000,
+  "registry_sha256": "a26d847dabe8bd3a3da0a93208ede87bc3f1ed9a380acf586f7492af0674cb6e",
+  "frozen_contract_sha256": "8121ab9270412d077ad9cc317e8887b0ac17da108ec6e4fd1b84117a8a373097",
+  "sidecar_sha256": "4fe11d4ca22a6404cd0f0c9bc55c485442dd9c3d8f002440d8a53a3dc943dda3",
+  "method_sha256": {
+    "build_unified.py": "2eb713bbd8975bb08d8c924f00fc8a302506e1416244952f18dc7fead3dc6c7b",
+    "export_events.py": "1335eb481dca4cdd1af2cea99f14072067cee2d9831e731cea652abd8074faf8",
+    "methods.py": "827a087547e77184b41eac2d252e6e5d4c436e7eebf2ce70faa7dae62389d320",
+    "build_validation_onsets.py": "f5a53dedfcc95a9e386c6c3c9b57a0f6d7f4faeaae604dc2295974f64abc5099"
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "test_opened": false,
+  "activity": {
+    "48": {
+      "All origins": {
+        "windows": 210506,
+        "positives": 12699,
+        "prevalence": 0.06032607146589646,
+        "persistence_ap": 0.11541372570670869,
+        "ap": {
+          "flare_matched": 0.12820484916940852,
+          "hiflare": 0.2569475024790381,
+          "history_rate": 0.15530471449209693
+        },
+        "model_diagnostics": {
+          "flare_matched": {
+            "recall_at_fpr": {
+              "0.001": 0.03614457831325301,
+              "0.005": 0.06276084731081187,
+              "0.01": 0.08103000236239075,
+              "0.05": 0.1539491298527443
+            },
+            "precision_at_top": {
+              "0.01": 0.4121557454890788,
+              "0.05": 0.1748052441573247
+            }
+          },
+          "hiflare": {
+            "recall_at_fpr": {
+              "0.001": 0.06748562878966848,
+              "0.005": 0.0951256004409796,
+              "0.01": 0.11780455153949129,
+              "0.05": 0.27309236947791166
+            },
+            "precision_at_top": {
+              "0.01": 0.5622032288698955,
+              "0.05": 0.28082842485274556
+            }
+          }
+        }
+      },
+      "Excluding active origins": {
+        "windows": 209316,
+        "positives": 11750,
+        "prevalence": 0.05613522138775822,
+        "persistence_ap": 0.05613522138775822,
+        "ap": {
+          "flare_matched": 0.06307662287589698,
+          "hiflare": 0.158830409752774,
+          "history_rate": 0.14398382009772376
+        },
+        "model_diagnostics": {
+          "flare_matched": {
+            "recall_at_fpr": {
+              "0.001": 0.002468085106382979,
+              "0.005": 0.011914893617021277,
+              "0.01": 0.024851063829787235,
+              "0.05": 0.09336170212765957
+            },
+            "precision_at_top": {
+              "0.01": 0.12989493791786055,
+              "0.05": 0.10099369386585133
+            }
+          },
+          "hiflare": {
+            "recall_at_fpr": {
+              "0.001": 0.005702127659574468,
+              "0.005": 0.029446808510638297,
+              "0.01": 0.05378723404255319,
+              "0.05": 0.21821276595744682
+            },
+            "precision_at_top": {
+              "0.01": 0.24737344794651384,
+              "0.05": 0.2114465889547105
+            }
+          }
+        }
+      }
+    },
+    "480": {
+      "All origins": {
+        "windows": 210506,
+        "positives": 79873,
+        "prevalence": 0.37943336531975336,
+        "persistence_ap": 0.3867007905817048,
+        "ap": {
+          "hiflare": 0.7155499416961463,
+          "history_rate": 0.6886598671770456
+        },
+        "model_diagnostics": {
+          "hiflare": {
+            "recall_at_fpr": {
+              "0.001": 0.03352822605886845,
+              "0.005": 0.08561090731536314,
+              "0.01": 0.1306824584027143,
+              "0.05": 0.3583563907703479
+            },
+            "precision_at_top": {
+              "0.01": 0.9582146248812915,
+              "0.05": 0.8932167965038951
+            }
+          }
+        }
+      },
+      "Excluding active origins": {
+        "windows": 209316,
+        "positives": 78786,
+        "prevalence": 0.37639740870263144,
+        "persistence_ap": 0.37639740870263144,
+        "ap": {
+          "hiflare": 0.708163802630444,
+          "history_rate": 0.6848016470124989
+        },
+        "model_diagnostics": {
+          "hiflare": {
+            "recall_at_fpr": {
+              "0.001": 0.027987205848754856,
+              "0.005": 0.07854187292158506,
+              "0.01": 0.12427334805676135,
+              "0.05": 0.3526768715253979
+            },
+            "precision_at_top": {
+              "0.01": 0.9469914040114613,
+              "0.05": 0.8842919931205809
+            }
+          }
+        }
+      }
+    }
+  },
+  "threshold_transfer": {
+    "flare_matched": {
+      "threshold": 0.9010940790176392,
+      "events": 47,
+      "false_alarms": 340,
+      "precision": 0.12144702842377261,
+      "event_recall": 0.01517597675169519,
+      "realised_fpr": 0.007116394918056806,
+      "median_lead_hours": 11.279353333333331,
+      "alerts_per_1000_eligible_origins": 7.607029130793726
+    },
+    "hiflare": {
+      "threshold": 0.2656024694442749,
+      "events": 36,
+      "false_alarms": 116,
+      "precision": 0.23684210526315788,
+      "event_recall": 0.011624152405553761,
+      "realised_fpr": 0.002427946501454675,
+      "median_lead_hours": 12.995776666666666,
+      "alerts_per_1000_eligible_origins": 2.9877737154538666
+    }
+  },
+  "tail": {
+    "kepler": {
+      "events": 9248,
+      "stars": 341,
+      "improved": 4995,
+      "worsened": 4253,
+      "ties": 0,
+      "equal_star_improved_fraction": 0.5461956005472856,
+      "equal_star_worsened_fraction": 0.4538043994527144,
+      "equal_star_mean_signed_residual": {
+        "empirical_rate_adjustment": 0.022382161275961283,
+        "two_exponentials": 0.027995734169095822
+      },
+      "equal_star_mean_absolute_error": {
+        "empirical_rate_adjustment": 0.1122357182363163,
+        "two_exponentials": 0.11075940908826795
+      },
+      "missing_target_rejections": 26
+    },
+    "tess": {
+      "events": 264,
+      "stars": 98,
+      "improved": 164,
+      "worsened": 100,
+      "ties": 0,
+      "equal_star_improved_fraction": 0.653340621963071,
+      "equal_star_worsened_fraction": 0.3466593780369291,
+      "equal_star_mean_signed_residual": {
+        "empirical_rate_adjustment": -0.001190308389884038,
+        "two_exponentials": -0.004496183763503991
+      },
+      "equal_star_mean_absolute_error": {
+        "empirical_rate_adjustment": 0.06772422737759022,
+        "two_exponentials": 0.06346763053648595
+      },
+      "complete_native_exposures": 81
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": "KEPLER_EXPOSURE_AUDIT_PROTOCOL",
+  "test_opened": false,
+  "paired_products_sha256": "06fc1e54d2f462447c1c1c661960cbef6e985f3f47a3e9b1216da2f1ff49af80",
+  "source_sha256": "874b0ca2c891f280f04770c92b71442813ddacb458e31dec736608fc348d02ce",
+  "prediction_time": "The prior long-cadence input becomes available at its nominal exposure end. Compare actual long timestamps and a one-minute timing guard.",
+  "optical_reference": "Isolated events with a short-cadence peak at least eight noise units. Locate the contiguous rise to the same peak at 3 and 5 noise units, requiring three consecutive bright points and a seen earlier boundary. The bracket includes the exposures of both first detectable points. This measures visible optical brightening, not a physical trigger time.",
+  "background": "Use only the interval from 240 to 75 minutes before the catalogue first bin. Exclude nearby catalogue episodes through the event end. No training or thresholds for classifier scores, and no formal test stars."
+}

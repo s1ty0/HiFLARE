@@ -1,0 +1,113 @@
+{
+  "identity": {
+    "arm": "hiflare",
+    "fraction": "100",
+    "seed": 44,
+    "data_contract_sha256": "8121ab9270412d077ad9cc317e8887b0ac17da108ec6e4fd1b84117a8a373097",
+    "initialization_sha256": "7b1d1132d50b11ded09648b5570d82665e4e94ed6fa73bbee084ba5babc1ebd1",
+    "parameters": {
+      "total": 13397894,
+      "trainable": 13299333
+    },
+    "precision": "fp32",
+    "batch": 64,
+    "training_windows": 1750297,
+    "steps_per_epoch": 27349,
+    "full_validation_windows": 210506,
+    "code_sha256": {
+      "train_scale.py": "9a170b441cc4b1619099db5ba2252025c9af341950a0cca38d941ac1e0006dfd",
+      "pilot.py": "d927e6e2bdd06684f234ee824a828fc01dbe937a6c18780d579c8cdcb81dcb5e",
+      "prepare.py": "ed9f41b8292f18dcd422c72ec81d8f96d397ad554f1feeafa9e0b41b6bcc8ab1"
+    },
+    "recipe": "Patent HiFLARE architecture and dual loss",
+    "warmup_updates": 15,
+    "lr": 0.0001,
+    "label_smoothing": 0.0,
+    "heads": [
+      48,
+      480
+    ],
+    "early_stopping": {
+      "allow_after_epoch": 40,
+      "patience": 10,
+      "maximum_epoch": 80
+    },
+    "checkpoint_selection": "AP48 on shared full validation after each epoch"
+  },
+  "readiness": {
+    "photometric_channels": 4,
+    "history_features": 5,
+    "rate_features": 3,
+    "matching_release_manifest": true,
+    "heads": [
+      48,
+      480
+    ]
+  },
+  "epochs_done": 3,
+  "updates": 82047,
+  "presentations": 5250891,
+  "cursor": 0,
+  "test_opened": false,
+  "validation": [
+    {
+      "step": 3000,
+      "epoch": 1,
+      "epoch_end": false,
+      "validation_seconds": 37.797,
+      "presentations": 192000,
+      "AP48": 0.2017855505677054,
+      "AP480": 0.7020746184647045
+    },
+    {
+      "step": 27349,
+      "epoch": 1,
+      "epoch_end": true,
+      "validation_seconds": 37.701,
+      "presentations": 1750297,
+      "AP48": 0.24401908249080959,
+      "AP480": 0.7081339225934787
+    },
+    {
+      "step": 54698,
+      "epoch": 2,
+      "epoch_end": true,
+      "validation_seconds": 37.828,
+      "presentations": 3500594,
+      "AP48": 0.2505689510534217,
+      "AP480": 0.7118336028111144
+    },
+    {
+      "step": 82047,
+      "epoch": 3,
+      "epoch_end": true,
+      "validation_seconds": 37.659,
+      "presentations": 5250891,
+      "AP48": 0.2525835116902642,
+      "AP480": 0.7131114863559277
+    }
+  ],
+  "best": {
+    "step": 82047,
+    "epoch": 3,
+    "epoch_end": true,
+    "validation_seconds": 37.659,
+    "presentations": 5250891,
+    "AP48": 0.2525835116902642,
+    "AP480": 0.7131114863559277,
+    "checkpoint": "best_through_40.pt"
+  },
+  "best_through_40": {
+    "step": 82047,
+    "epoch": 3,
+    "epoch_end": true,
+    "validation_seconds": 37.659,
+    "presentations": 5250891,
+    "AP48": 0.2525835116902642,
+    "AP480": 0.7131114863559277,
+    "checkpoint": "best_through_40.pt"
+  },
+  "elapsed_seconds": 2587.6449406705797,
+  "status": "BUDGET_COMPLETE",
+  "last_loss": 0.5431641340255737
+}

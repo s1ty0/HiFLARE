@@ -1,0 +1,54 @@
+{
+  "scope": "One matched epoch at 25 per cent training size on development stars",
+  "test_opened": false,
+  "seed": 42,
+  "windows": 437574,
+  "updates": 6838,
+  "results": {
+    "HiFLARE": {
+      "parameters": {
+        "total": 13397894,
+        "trainable": 13299333
+      },
+      "score_sha256": "3eed54c8772e431dfbc85dc69ade69bf3b2c40bfb41fa4676f6300384e9bc4e3",
+      "activity_ap48": {
+        "all": 0.2265718364957542,
+        "without_known_active_origins": 0.14255682007829482
+      },
+      "activity_ap480": {
+        "all": 0.7053069525336624,
+        "without_known_active_origins": 0.6985669110597377
+      }
+    },
+    "DLinear": {
+      "parameters": {
+        "total": 1052420,
+        "trainable": 1052420
+      },
+      "score_sha256": "0ad2c2309016861136cb99cbbdcf4d2a0eba412a0ea55f03efb72db4954661c2",
+      "activity_ap48": {
+        "all": 0.19337726543359773,
+        "without_known_active_origins": 0.14275187999478176
+      },
+      "activity_ap480": {
+        "all": 0.7018746820304,
+        "without_known_active_origins": 0.6972196823573874
+      }
+    },
+    "PatchTST": {
+      "parameters": {
+        "total": 8658692,
+        "trainable": 8658692
+      },
+      "score_sha256": "bd7d45361cc862f46f278b96bf2e402dd6bd0519502351ab5432a3044d7eee74",
+      "activity_ap48": {
+        "all": 0.14534691003788264,
+        "without_known_active_origins": 0.116220684313751
+      },
+      "activity_ap480": {
+        "all": 0.6525613093408057,
+        "without_known_active_origins": 0.6444196609582256
+      }
+    }
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "status": "VALIDATION_ALERT_SENSITIVITY_COMPUTED",
+  "test_opened": false,
+  "protocol_sha256": "b3db979f12e4e1d70dac72960a604b4903626848adc06d21af4186442fb520b3",
+  "bootstrap_recall_sha256": "892f6e2f6405222da58fa75127d09826f9f6890c91d76dc08f432e4b773cc5ba",
+  "resampled_curve_checks": 64,
+  "results": {
+    "48": {
+      "each_half": {
+        "original": {
+          "strength_auxiliary": {
+            "same_false_alarms": 477,
+            "cases": {
+              "new_onsets": {
+                "onsets": 3097,
+                "both_hit": 148,
+                "physics_only": 2,
+                "ordinary_only": 5,
+                "stars_with_a_changed_hit": 7
+              },
+              "strong_new_onsets": {
+                "onsets": 741,
+                "both_hit": 49,
+                "physics_only": 0,
+                "ordinary_only": 1,
+                "stars_with_a_changed_hit": 1
+              }
+            }
+          },
+          "flat_strength_link": {
+            "same_false_alarms": 477,
+            "cases": {
+              "new_onsets": {
+                "onsets": 3097,
+                "both_hit": 148,
+                "physics_only": 2,
+                "ordinary_only": 4,
+                "stars_with_a_changed_hit": 5
+              },
+              "strong_new_onsets": {
+                "onsets": 741,
+                "both_hit": 49,
+                "physics_only": 0,
+                "ordinary_only": 1,
+                "stars_with_a_changed_hit": 1
+              }
+            }
+          }
+        },
+        "swap_calibration_and_evaluation": {
+          "strength_auxiliary": {
+            "same_false_alarms": 529,
+            "cases": {
+              "new_onsets": {
+                "onsets": 3965,
+                "both_hit": 200,
+                "physics_only": 1,
+                "ordinary_only": 1,
+                "stars_with_a_changed_hit": 2
+              },
+              "strong_new_onsets": {
+                "onsets": 1048,
+                "both_hit": 61,
+                "physics_only": 1,
+                "ordinary_only": 0,
+                "stars_with_a_changed_hit": 1
+              }
+            }
+          },
+          "flat_strength_link": {
+            "same_false_alarms": 529,
+            "cases": {
+              "new_onsets": {
+                "onsets": 3965,
+                "both_hit": 199,
+                "physics_only": 2,
+                "ordinary_only": 2,
+                "stars_with_a_changed_hit": 4
+              },
+              "strong_new_onsets": {
+                "onsets": 1048,
+                "both_hit": 61,
+                "physics_only": 1,
+                "ordinary_only": 2,
+                "stars_with_a_changed_hit": 3
+              }
+            }
+          }
+        }
+      },
+      "both_halves": {
+        "strength_auxiliary": {
+          "new_onsets": {
+            "onsets": 7062,
+            "stars_available_for_resampling": 342,
+            "both_hit": 348,
+            "physics_only": 3,
+            "ordinary_only": 6,
+            "observed_recall_delta": -0.0004248088360237893,
+            "ci95_fixed_matched_cuts": [
+              -0.00124818681246153,
+              0.0004012762610390254
+            ],
+            "ci95_rematching_false_alarms_each_draw": [
+              -0.0018213347066115809,
+              0.0017403109436015347
+            ],
+            "detectable_gain_at_80pct_under_additive_shift": 0.0024806835791929757,
+            "gain_scenarios": [
+              {
+                "assumed_true_recall_gain": 0.0025,
+                "estimated_detection_chance_at_current_sample": 0.8058333333333333,
+                "equivalent_stars_same_mix_under_inverse_root_scaling": 337,
+                "equivalent_onsets_under_same_scaling": 6954
+              },
+              {
+                "assumed_true_recall_gain": 0.005,
+                "estimated_detection_chance_at_current_sample": 0.9991666666666666,
+                "equivalent_stars_same_mix_under_inverse_root_scaling": 85,
+                "equivalent_onsets_under_same_scaling": 1739
+              },
+              {
+                "assumed_true_recall_gain": 0.01,
+                "estimated_detection_chance_at_current_sample": 1.0,
+                "equivalent_stars_same_mix_under_inverse_root_scaling": 22,
+                "equivalent_onsets_under_same_scaling": 435
+              }
+            ]
+          },
+          "strong_new_onsets": {
+            "onsets": 1789,
+            "stars_available_for_resampling": 342,
+            "both_hit": 110,
+            "physics_only": 1,
+            "ordinary_only": 1,
+            "observed_recall_delta": 0.0,
+            "ci95_fixed_matched_cuts": [
+              -0.0016661380822313462,
+              0.0014896842619591144
+            ],
+            "ci95_rematching_false_alarms_each_draw": [
+              -0.0035483539844339,
+              0.0038762829884399145
+            ],
+            "detectable_gain_at_80pct_under_additive_shift": 0.004989499547070417,
+            "gain_scenarios": [
+              {
+                "assumed_true_recall_gain": 0.0025,
+                "estimated_detection_chance_at_current_sample": 0.2275,
+                "equivalent_stars_same_mix_under_inverse_root_scaling": 1363,
+                "equivalent_onsets_under_same_scaling": 7126
+              },
+              {
+                "assumed_true_recall_gain": 0.005,
+                "estimated_detection_chance_at_current_sample": 0.8041666666666667,
+                "equivalent_stars_same_mix_under_inverse_root_scaling": 341,
+                "equivalent_onsets_under_same_scaling": 1782
+              },
+              {
+                "assumed_true_recall_gain": 0.01,
+                "estimated_detection_chance_at_current_sample": 1.0,
+                "equivalent_stars_same_mix_under_inverse_root_scaling": 86,
+                "equivalent_onsets_under_same_scaling": 446
+              }
+            ]
+          }
+        },
+        "flat_strength_link": {
+          "new_onsets": {
+            "onsets": 7062,
+            "stars_available_for_resampling": 342,
+            "both_hit": 347,
+            "physics_only": 4,
+            "ordinary_only": 6,
+            "observed_recall_delta": -0.0002832058906825262,
+            "ci95_fixed_matched_cuts": [
+              -0.001281343579652959,
+              0.0006357628630057909
+            ],
+            "ci95_rematching_false_alarms_each_draw": [
+              -0.001572238898547711,
+              0.0015670255799178719
+            ],
+            "detectable_gain_at_80pct_under_additive_shift": 0.0022608162269500084,
+            "gain_scenarios": [
+              {
+                "assumed_true_recall_gain": 0.0025,
+                "estimated_detection_chance_at_current_sample": 0.8808333333333334,
+                "equivalent_stars_same_mix_under_inverse_root_scaling": 280,
+                "equivalent_onsets_under_same_scaling": 5776
+              },
+              {
+                "assumed_true_recall_gain": 0.005,
+                "estimated_detection_chance_at_current_sample": 1.0,
+                "equivalent_stars_same_mix_under_inverse_root_scaling": 70,
+                "equivalent_onsets_under_same_scaling": 1444
+              },
+              {
+                "assumed_true_recall_gain": 0.01,
+                "estimated_detection_chance_at_current_sample": 1.0,
+                "equivalent_stars_same_mix_under_inverse_root_scaling": 18,
+                "equivalent_onsets_under_same_scaling": 361
+              }
+            ]
+          },
+          "strong_new_onsets": {
+            "onsets": 1789,
+            "stars_available_for_resampling": 342,
+            "both_hit": 110,
+            "physics_only": 1,
+            "ordinary_only": 3,
+            "observed_recall_delta": -0.0011179429849077697,
+            "ci95_fixed_matched_cuts": [
+              -0.0034604076244574675,
+              0.0010118531479359563
+            ],
+            "ci95_rematching_false_alarms_each_draw": [
+              -0.003348589646060218,
+              0.00331872196210134
+            ],
+            "detectable_gain_at_80pct_under_additive_shift": 0.004531436951946199,
+            "gain_scenarios": [
+              {
+                "assumed_true_recall_gain": 0.0025,
+                "estimated_detection_chance_at_current_sample": 0.26666666666666666,
+                "equivalent_stars_same_mix_under_inverse_root_scaling": 1124,
+                "equivalent_onsets_under_same_scaling": 5878
+              },
+              {
+                "assumed_true_recall_gain": 0.005,
+                "estimated_detection_chance_at_current_sample": 0.8658333333333333,
+                "equivalent_stars_same_mix_under_inverse_root_scaling": 281,
+                "equivalent_onsets_under_same_scaling": 1470
+              },
+              {
+                "assumed_true_recall_gain": 0.01,
+                "estimated_detection_chance_at_current_sample": 1.0,
+                "equivalent_stars_same_mix_under_inverse_root_scaling": 71,
+                "equivalent_onsets_under_same_scaling": 368
+              }
+            ]
+          }
+        }
+      }
+    },
+    "480": {
+      "each_half": {
+        "original": {
+          "strength_auxiliary": {
+            "same_false_alarms": 635,
+            "cases": {
+              "new_onsets": {
+                "onsets": 3972,
+                "both_hit": 671,
+                "physics_only": 6,
+                "ordinary_only": 4,
+                "stars_with_a_changed_hit": 8
+              }
+            }
+          },
+          "flat_strength_link": {
+            "same_false_alarms": 635,
+            "cases": {
+              "new_onsets": {
+                "onsets": 3972,
+                "both_hit": 670,
+                "physics_only": 7,
+                "ordinary_only": 5,
+                "stars_with_a_changed_hit": 10
+              }
+            }
+          }
+        },
+        "swap_calibration_and_evaluation": {
+          "strength_auxiliary": {
+            "same_false_alarms": 671,
+            "cases": {
+              "new_onsets": {
+                "onsets": 5153,
+                "both_hit": 1044,
+                "physics_only": 5,
+                "ordinary_only": 6,
+                "stars_with_a_changed_hit": 9
+              }
+            }
+          },
+          "flat_strength_link": {
+            "same_false_alarms": 671,
+            "cases": {
+              "new_onsets": {
+                "onsets": 5153,
+                "both_hit": 1044,
+                "physics_only": 5,
+                "ordinary_only": 7,
+                "stars_with_a_changed_hit": 7
+              }
+            }
+          }
+        }
+      },
+      "both_halves": {
+        "strength_auxiliary": {
+          "new_onsets": {
+            "onsets": 9125,
+            "stars_available_for_resampling": 342,
+            "both_hit": 1715,
+            "physics_only": 11,
+            "ordinary_only": 10,
+            "observed_recall_delta": 0.00010958904109589041,
+            "ci95_fixed_matched_cuts": [
+              -0.0007218824302492189,
+              0.0009154601425296955
+            ],
+            "ci95_rematching_false_alarms_each_draw": [
+              -0.0016775020002509852,
+              0.002208052298451283
+            ],
+            "detectable_gain_at_80pct_under_additive_shift": 0.0027901720036562945,
+            "gain_scenarios": [
+              {
+                "assumed_true_recall_gain": 0.0025,
+                "estimated_detection_chance_at_current_sample": 0.705,
+                "equivalent_stars_same_mix_under_inverse_root_scaling": 426,
+                "equivalent_onsets_under_same_scaling": 11367
+              },
+              {
+                "assumed_true_recall_gain": 0.005,
+                "estimated_detection_chance_at_current_sample": 0.9958333333333333,
+                "equivalent_stars_same_mix_under_inverse_root_scaling": 107,
+                "equivalent_onsets_under_same_scaling": 2842
+              },
+              {
+                "assumed_true_recall_gain": 0.01,
+                "estimated_detection_chance_at_current_sample": 1.0,
+                "equivalent_stars_same_mix_under_inverse_root_scaling": 27,
+                "equivalent_onsets_under_same_scaling": 711
+              }
+            ]
+          }
+        },
+        "flat_strength_link": {
+          "new_onsets": {
+            "onsets": 9125,
+            "stars_available_for_resampling": 342,
+            "both_hit": 1714,
+            "physics_only": 12,
+            "ordinary_only": 12,
+            "observed_recall_delta": 0.0,
+            "ci95_fixed_matched_cuts": [
+              -0.0008436029322369564,
+              0.0008584430323126795
+            ],
+            "ci95_rematching_false_alarms_each_draw": [
+              -0.001598979918947392,
+              0.0023324934361467612
+            ],
+            "detectable_gain_at_80pct_under_additive_shift": 0.00284295799212862,
+            "gain_scenarios": [
+              {
+                "assumed_true_recall_gain": 0.0025,
+                "estimated_detection_chance_at_current_sample": 0.6766666666666666,
+                "equivalent_stars_same_mix_under_inverse_root_scaling": 443,
+                "equivalent_onsets_under_same_scaling": 11801
+              },
+              {
+                "assumed_true_recall_gain": 0.005,
+                "estimated_detection_chance_at_current_sample": 0.9975,
+                "equivalent_stars_same_mix_under_inverse_root_scaling": 111,
+                "equivalent_onsets_under_same_scaling": 2951
+              },
+              {
+                "assumed_true_recall_gain": 0.01,
+                "estimated_detection_chance_at_current_sample": 1.0,
+                "equivalent_stars_same_mix_under_inverse_root_scaling": 28,
+                "equivalent_onsets_under_same_scaling": 738
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "status": "PASS",
+  "test_opened": false,
+  "positive_onsets": 3097,
+  "quiet_windows": 47777,
+  "scope": "Quiet-origin 48-cadence forecast; evaluation on 171 development stars.",
+  "paired_intervals": "Resample stars, with each positive-quiet pair contributing once and ties half.",
+  "three_epoch_history": {
+    "42": {
+      "archived_scores": {
+        "complete": {
+          "source": "PASP-HiFALRE/\u8bc1\u636e/history-ablation.iqjr8RV8/epochs1-3-a/full/validation_82047.npz",
+          "sha256": "c69cbd464c91e8e9df7e34cd99a6ada3f6db2e77d07fa45633b020196480803d",
+          "validation_activity_AP48": 0.25020607106521164,
+          "training_updates": 82047,
+          "seed": 42,
+          "contract": "8121ab9270412d077ad9cc317e8887b0ac17da108ec6e4fd1b84117a8a373097",
+          "initialization": "b5206e29522f0d9584bf4eda74cf6d7759d25bd3e054404974a2b1076c3f6be9"
+        },
+        "no_h": {
+          "source": "PASP-HiFALRE/\u8bc1\u636e/history-ablation.iqjr8RV8/epochs1-3-h/masked_h/hiflare-100-s42/validation_82047.npz",
+          "sha256": "17fb835ac8e97a506b72b5a119a6bc865e1dbcb2a0f2285d22d19f823cea63f4",
+          "validation_activity_AP48": 0.1634305691781848,
+          "training_updates": 82047,
+          "seed": 42,
+          "contract": "8121ab9270412d077ad9cc317e8887b0ac17da108ec6e4fd1b84117a8a373097",
+          "initialization": "b5206e29522f0d9584bf4eda74cf6d7759d25bd3e054404974a2b1076c3f6be9"
+        },
+        "no_a": {
+          "source": "PASP-HiFALRE/\u8bc1\u636e/history-ablation.iqjr8RV8/epochs1-3-a/a/validation_82047.npz",
+          "sha256": "b0e3ca5d0e9b77ed38d065300fa5f9811fad0870c14443a109a040a52858e87a",
+          "validation_activity_AP48": 0.23213177762892684,
+          "training_updates": 82047,
+          "seed": 42,
+          "contract": "8121ab9270412d077ad9cc317e8887b0ac17da108ec6e4fd1b84117a8a373097",
+          "initialization": "b5206e29522f0d9584bf4eda74cf6d7759d25bd3e054404974a2b1076c3f6be9"
+        }
+      },
+      "between_star_pairs": 146657856,
+      "between_star_AUC": {
+        "complete": 0.7476862098679526,
+        "no_h": 0.7358178207650875,
+        "no_a": 0.7156754630314519
+      },
+      "same_star": {
+        "pairs": 1307513,
+        "segments": 159,
+        "stars": 159,
+        "ordering_AUC": {
+          "complete": 0.5235446989819604,
+          "no_h": 0.4854636244534471,
+          "no_a": 0.536246293535896
+        },
+        "paired_difference_intervals": {
+          "h_increment": [
+            0.026194662700995734,
+            0.050402971232056316
+          ],
+          "a_increment": [
+            -0.020523017429060344,
+            -0.005239473244890962
+          ]
+        },
+        "ordering_AUC_ci95": {}
+      },
+      "same_segment": {
+        "pairs": 95513,
+        "segments": 1101,
+        "stars": 159,
+        "ordering_AUC": {
+          "complete": 0.4746788395296975,
+          "no_h": 0.4471433208044978,
+          "no_a": 0.43981447551642183
+        },
+        "paired_difference_intervals": {
+          "h_increment": [
+            0.010960507324681033,
+            0.04852071336518645
+          ],
+          "a_increment": [
+            0.025245176366320232,
+            0.046022310554470994
+          ]
+        },
+        "ordering_AUC_ci95": {}
+      }
+    },
+    "43": {
+      "archived_scores": {
+        "complete": {
+          "source": "PASP-HiFALRE/\u8bc1\u636e/history-repeats-recovery.wDTuZU7k/seed43-h-epoch3.beeKjn8m/evidence/seed43/full/hiflare-100-s43/validation_82047.npz",
+          "sha256": "59efbaa3f14563f52c3d4244fd21823f6dd123f32f78c09989f1c47d1577dbba",
+          "validation_activity_AP48": 0.2519926936934747,
+          "training_updates": 82047,
+          "seed": 43,
+          "contract": "8121ab9270412d077ad9cc317e8887b0ac17da108ec6e4fd1b84117a8a373097",
+          "initialization": "88a689f7ded21fb60f30eb8f4cd54673b4ac1d62463e94ddb27fdcb430531468"
+        },
+        "no_h": {
+          "source": "PASP-HiFALRE/\u8bc1\u636e/history-repeats-recovery.wDTuZU7k/seed43-h-epoch3.beeKjn8m/evidence/seed43/masked_h/hiflare-100-s43/validation_82047.npz",
+          "sha256": "7214d5d634f699ef712cc4a299382b9f000e28701ac48a549421c975785f2428",
+          "validation_activity_AP48": 0.16393304677766252,
+          "training_updates": 82047,
+          "seed": 43,
+          "contract": "8121ab9270412d077ad9cc317e8887b0ac17da108ec6e4fd1b84117a8a373097",
+          "initialization": "88a689f7ded21fb60f30eb8f4cd54673b4ac1d62463e94ddb27fdcb430531468"
+        },
+        "no_a": {
+          "source": "PASP-HiFALRE/\u8bc1\u636e/history-repeats-recovery.wDTuZU7k/seed43-a-epoch3.9VWtpfXd/evidence/seed43/masked_a/hiflare-100-s43/validation_82047.npz",
+          "sha256": "d8488a2a435f4ebb8d07d1819a36c87f62e73d4ab2345b4e080ce5c8236da368",
+          "validation_activity_AP48": 0.23389404854552695,
+          "training_updates": 82047,
+          "seed": 43,
+          "contract": "8121ab9270412d077ad9cc317e8887b0ac17da108ec6e4fd1b84117a8a373097",
+          "initialization": "88a689f7ded21fb60f30eb8f4cd54673b4ac1d62463e94ddb27fdcb430531468"
+        }
+      },
+      "between_star_pairs": 146657856,
+      "between_star_AUC": {
+        "complete": 0.7469285995835095,
+        "no_h": 0.7369917401492627,
+        "no_a": 0.7159218528327593
+      },
+      "same_star": {
+        "pairs": 1307513,
+        "segments": 159,
+        "stars": 159,
+        "ordering_AUC": {
+          "complete": 0.5202410989412725,
+          "no_h": 0.48513513823571924,
+          "no_a": 0.5339178272032477
+        },
+        "paired_difference_intervals": {
+          "h_increment": [
+            0.02199992694738049,
+            0.048132194458877745
+          ],
+          "a_increment": [
+            -0.023957789247809662,
+            -0.0050045078249891396
+          ]
+        },
+        "ordering_AUC_ci95": {}
+      },
+      "same_segment": {
+        "pairs": 95513,
+        "segments": 1101,
+        "stars": 159,
+        "ordering_AUC": {
+          "complete": 0.47634353438798904,
+          "no_h": 0.455320218190194,
+          "no_a": 0.42938657564938804
+        },
+        "paired_difference_intervals": {
+          "h_increment": [
+            0.0018113223153448392,
+            0.042078382495495115
+          ],
+          "a_increment": [
+            0.03667750479407869,
+            0.05747550293486908
+          ]
+        },
+        "ordering_AUC_ci95": {}
+      }
+    },
+    "44": {
+      "archived_scores": {
+        "complete": {
+          "source": "B/incoming/PASP-scale-v1/nov23-verification.hjDKGdwK/evidence/history/full/validation_82047.npz",
+          "sha256": "5c664b383fb003f1d230f635831dbe297510664e9abf5a7d3b3af7d88c194854",
+          "validation_activity_AP48": 0.2525835116902642,
+          "training_updates": 82047,
+          "seed": 44,
+          "contract": "8121ab9270412d077ad9cc317e8887b0ac17da108ec6e4fd1b84117a8a373097",
+          "initialization": "7b1d1132d50b11ded09648b5570d82665e4e94ed6fa73bbee084ba5babc1ebd1"
+        },
+        "no_h": {
+          "source": "B/incoming/PASP-scale-v1/nov23-verification.hjDKGdwK/evidence/history/masked_h/validation_82047.npz",
+          "sha256": "05eb3f9359b5118df1262370c391473af9c0921f31843339ea62db72df59e07b",
+          "validation_activity_AP48": 0.1624152045040756,
+          "training_updates": 82047,
+          "seed": 44,
+          "contract": "8121ab9270412d077ad9cc317e8887b0ac17da108ec6e4fd1b84117a8a373097",
+          "initialization": "7b1d1132d50b11ded09648b5570d82665e4e94ed6fa73bbee084ba5babc1ebd1"
+        },
+        "no_a": {
+          "source": "B/incoming/PASP-scale-v1/nov23-verification.hjDKGdwK/evidence/history/masked_a/validation_82047.npz",
+          "sha256": "6387e47a8296ee66e04525c23aceefa59bf5d7e8b44dab626995e3d7c5d76306",
+          "validation_activity_AP48": 0.23360258351505309,
+          "training_updates": 82047,
+          "seed": 44,
+          "contract": "8121ab9270412d077ad9cc317e8887b0ac17da108ec6e4fd1b84117a8a373097",
+          "initialization": "7b1d1132d50b11ded09648b5570d82665e4e94ed6fa73bbee084ba5babc1ebd1"
+        }
+      },
+      "between_star_pairs": 146657856,
+      "between_star_AUC": {
+        "complete": 0.7479872643167511,
+        "no_h": 0.7373052453460114,
+        "no_a": 0.7150920745766254
+      },
+      "same_star": {
+        "pairs": 1307513,
+        "segments": 159,
+        "stars": 159,
+        "ordering_AUC": {
+          "complete": 0.5203550557432316,
+          "no_h": 0.4875511753994033,
+          "no_a": 0.5323679382155283
+        },
+        "paired_difference_intervals": {
+          "h_increment": [
+            0.022426531234105374,
+            0.044161082508734906
+          ],
+          "a_increment": [
+            -0.0201456478634412,
+            -0.004664984608346173
+          ]
+        },
+        "ordering_AUC_ci95": {}
+      },
+      "same_segment": {
+        "pairs": 95513,
+        "segments": 1101,
+        "stars": 159,
+        "ordering_AUC": {
+          "complete": 0.46736046402060455,
+          "no_h": 0.45982222315286925,
+          "no_a": 0.43346978945274467
+        },
+        "paired_difference_intervals": {
+          "h_increment": [
+            -0.008676272947828346,
+            0.025460217096578114
+          ],
+          "a_increment": [
+            0.025917924562600267,
+            0.04223344353221608
+          ]
+        },
+        "ordering_AUC_ci95": {}
+      }
+    }
+  },
+  "eleven_epoch_fair_pair": {
+    "archived_scores": {
+      "flare_matched": {
+        "source": "B/incoming/PASP-scale-v1/nov23-epoch11.QT5iGUdZ/evidence/curve/flare_matched-100-s42/validation_300839.npz",
+        "sha256": "5be91bcc1044782d8dbcfd48c2db1401e8cd1cabb265e4c6a9a12a0ecd27635a",
+        "validation_activity_AP48": 0.19357050348326288,
+        "training_updates": 300839,
+        "seed": 42,
+        "contract": "8121ab9270412d077ad9cc317e8887b0ac17da108ec6e4fd1b84117a8a373097",
+        "initialization": "76076b31457a20267daa0ce9a773d3d2934d6aec9657c4f42675d3e4cb20109b"
+      },
+      "hiflare": {
+        "source": "B/incoming/PASP-scale-v1/nov23-epoch11.QT5iGUdZ/evidence/curve/hiflare-100-s42/validation_300839.npz",
+        "sha256": "9614b57112ffac0aa263d95d947f9a494148f4bb41db1cba5b0d603815cb44f7",
+        "validation_activity_AP48": 0.25570084190697223,
+        "training_updates": 300839,
+        "seed": 42,
+        "contract": "8121ab9270412d077ad9cc317e8887b0ac17da108ec6e4fd1b84117a8a373097",
+        "initialization": "b5206e29522f0d9584bf4eda74cf6d7759d25bd3e054404974a2b1076c3f6be9"
+      }
+    },
+    "between_star_pairs": 146657856,
+    "between_star_AUC": {
+      "flare_matched": 0.6472586132719683,
+      "hiflare": 0.7487957856141031
+    },
+    "same_star": {
+      "pairs": 1307513,
+      "segments": 159,
+      "stars": 159,
+      "ordering_AUC": {
+        "flare_matched": 0.5132381092960452,
+        "hiflare": 0.5252131336361474
+      },
+      "paired_difference_intervals": {
+        "HiFLARE_minus_FLARE": [
+          -0.0034856291582421456,
+          0.02843907882841135
+        ]
+      },
+      "ordering_AUC_ci95": {}
+    },
+    "same_segment": {
+      "pairs": 95513,
+      "segments": 1101,
+      "stars": 159,
+      "ordering_AUC": {
+        "flare_matched": 0.5051616010386021,
+        "hiflare": 0.4807722508977835
+      },
+      "paired_difference_intervals": {
+        "HiFLARE_minus_FLARE": [
+          -0.04287230571800541,
+          -0.003518410366107574
+        ]
+      },
+      "ordering_AUC_ci95": {}
+    }
+  }
+}

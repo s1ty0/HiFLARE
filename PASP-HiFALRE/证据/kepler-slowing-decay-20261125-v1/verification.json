@@ -1,0 +1,118 @@
+{
+  "status": "PASS",
+  "test_opened": false,
+  "report_sha256": "fa4e36be1142f7a57e5bb773873f7b8cb4c3041b09c2134b59d07de113e31ccb",
+  "verifier_sha256": "db8b87dc629101aaaeab3dcaaedf629393d3f22f54004f5f38506ad56f6785e1",
+  "sample_source_replays": {
+    "train": 770,
+    "validation": 96
+  },
+  "fitted_candidates_checked": 120,
+  "kepler_prediction_values_checked": 92480,
+  "kepler_aggregate_values_checked": 76,
+  "tess_transfer": {
+    "source_sha256": "953d54f781f79e9150ecb0f6583d43bc07bc2c6fdd0e8b49c421e595089beefa",
+    "admitted": 410,
+    "kepler_fit": {
+      "mixture": 0.425,
+      "empirical": 0.7000000000000001
+    },
+    "nominal_two_minute_steps": true,
+    "error_divisor": "observed peak above background",
+    "tess_calibration_events": 146,
+    "tess_calibration_stars": 16,
+    "kepler_control": "empirical_rate_adjustment",
+    "tess_only_calibration": {
+      "mixture": 0.6,
+      "empirical": 0.7250000000000001
+    },
+    "tess_control": "empirical_rate_adjustment",
+    "fixed_kepler_on_tess": {
+      "events": 264,
+      "stars": 98,
+      "equal_star_mean_error": {
+        "hold": 0.13299247077166465,
+        "linear": 0.14648339768085672,
+        "one_exponential": 0.07834227215571142,
+        "empirical_rate_adjustment": 0.06772422737759023,
+        "two_exponentials": 0.06346763053648595
+      },
+      "first_cadence_error": {
+        "hold": 0.09865945125590705,
+        "linear": 0.11195622505129404,
+        "one_exponential": 0.0609540214334161,
+        "empirical_rate_adjustment": 0.0528700537523348,
+        "two_exponentials": 0.05128429279956865
+      },
+      "second_cadence_error": {
+        "hold": 0.16732549028742225,
+        "linear": 0.1810105703104194,
+        "one_exponential": 0.09573052287800672,
+        "empirical_rate_adjustment": 0.08257840100284564,
+        "two_exponentials": 0.07565096827340324
+      },
+      "two_exponentials_minus_selected_control_error_ci95": [
+        -0.0062662142057268826,
+        -0.002237361988814558
+      ]
+    },
+    "fixed_kepler_on_complete_tess_bins": {
+      "events": 81,
+      "stars": 55,
+      "equal_star_mean_error": {
+        "hold": 0.1419910351962784,
+        "linear": 0.12290323726985918,
+        "one_exponential": 0.0664472655293029,
+        "empirical_rate_adjustment": 0.062179489241957146,
+        "two_exponentials": 0.058759394613267964
+      },
+      "first_cadence_error": {
+        "hold": 0.107170350632213,
+        "linear": 0.09402234834214436,
+        "one_exponential": 0.054042234872825536,
+        "empirical_rate_adjustment": 0.051882320017391285,
+        "two_exponentials": 0.049994064504910576
+      },
+      "second_cadence_error": {
+        "hold": 0.17681171976034382,
+        "linear": 0.15178412619757403,
+        "one_exponential": 0.07885229618578028,
+        "empirical_rate_adjustment": 0.07247665846652303,
+        "two_exponentials": 0.06752472472162535
+      },
+      "two_exponentials_minus_selected_control_error_ci95": [
+        -0.006217852532735725,
+        -0.00028676893298208744
+      ]
+    },
+    "previous_tess_calibration_stars_refit": {
+      "events": 264,
+      "stars": 98,
+      "equal_star_mean_error": {
+        "hold": 0.13299247077166465,
+        "linear": 0.14648339768085672,
+        "one_exponential": 0.07834227215571142,
+        "empirical_rate_adjustment": 0.06812943012642264,
+        "two_exponentials": 0.06473158530898837
+      },
+      "first_cadence_error": {
+        "hold": 0.09865945125590705,
+        "linear": 0.11195622505129404,
+        "one_exponential": 0.0609540214334161,
+        "empirical_rate_adjustment": 0.05312233489415327,
+        "two_exponentials": 0.05245146363295052
+      },
+      "second_cadence_error": {
+        "hold": 0.16732549028742225,
+        "linear": 0.1810105703104194,
+        "one_exponential": 0.09573052287800672,
+        "empirical_rate_adjustment": 0.08313652535869198,
+        "two_exponentials": 0.07701170698502621
+      },
+      "two_exponentials_minus_selected_control_error_ci95": [
+        -0.005684025201420526,
+        -0.0010734145267823187
+      ]
+    }
+  }
+}

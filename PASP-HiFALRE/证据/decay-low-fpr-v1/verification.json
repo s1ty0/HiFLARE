@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "test_opened": false,
+  "area_calculations": 36,
+  "report_sha256": "1c342ef03829a071c74e5c800fee229b99c3224b5f3ddd786110ae51fa68e4b2",
+  "maximum_allowed_absolute_difference": 1e-12,
+  "method": "Integrate the fraction of each tied score achievable at each possible false-alarm budget."
+}

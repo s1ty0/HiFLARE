@@ -1,0 +1,208 @@
+{
+  "status": "PASS",
+  "dataset": "unified/kepler",
+  "test_opened": false,
+  "task": "Activity in the next 48/480 points after the 512-point input",
+  "source_contract_sha256": "9de01a5212fe7c3e9a12b692e9535f5055767cd8f98cec6c97f4a4200d928bf8",
+  "legacy25_sha256": "590415b69f1cd0564634adb022b745f25b484ad8912a8fa76bac878bf8edd7a5",
+  "nesting_seed": 42,
+  "identities": {
+    "train": {
+      "file_metadata": {
+        "X.npy": {
+          "bytes": 3584608384,
+          "mtime_ns": 1789487084000000000
+        },
+        "Xhat.npy": {
+          "bytes": 3584608384,
+          "mtime_ns": 1789487115000000000
+        },
+        "mask.npy": {
+          "bytes": 896152192,
+          "mtime_ns": 1789487123000000000
+        },
+        "wlabel.npy": {
+          "bytes": 896152192,
+          "mtime_ns": 1790431695000000000
+        },
+        "meta.npy": {
+          "bytes": 245041708,
+          "mtime_ns": 1789487135000000000
+        },
+        "history.npy": {
+          "bytes": 35006068,
+          "mtime_ns": 1789487136000000000
+        },
+        "events.npz": {
+          "bytes": 1141195398,
+          "mtime_ns": 1789655106000000000
+        },
+        "kid.npy": {
+          "bytes": 17945114,
+          "mtime_ns": 1789487133000000000
+        },
+        "t_start.npy": {
+          "bytes": 14002504,
+          "mtime_ns": 1789487133000000000
+        },
+        "y48.npy": {
+          "bytes": 14002504,
+          "mtime_ns": 1789487132000000000
+        },
+        "y480.npy": {
+          "bytes": 14002504,
+          "mtime_ns": 1789487132000000000
+        }
+      },
+      "row_reference_hashes": {
+        "kid.npy": "0d799ea8b8b794c714a491e7c23950b61631f8b77b34873fdb2ae8bed79266ae",
+        "t_start.npy": "416b8f0da6f62ed3b8d990f1b927e1d6b07544511787dbb33c2565975c2cb4b0",
+        "y48.npy": "1eecb3172b34eb150ac345fe18a680eb2dc25fb04ec6d87139c8c56fffa993ff",
+        "y480.npy": "797e72a5026ea5c17c03ad2eaf6ef06abe7ec35194e74edd38cb131225d650ed"
+      }
+    },
+    "val": {
+      "file_metadata": {
+        "X.npy": {
+          "bytes": 431116416,
+          "mtime_ns": 1789487186000000000
+        },
+        "Xhat.npy": {
+          "bytes": 431116416,
+          "mtime_ns": 1789487190000000000
+        },
+        "mask.npy": {
+          "bytes": 107779200,
+          "mtime_ns": 1789487191000000000
+        },
+        "wlabel.npy": {
+          "bytes": 107779200,
+          "mtime_ns": 1789487192000000000
+        },
+        "meta.npy": {
+          "bytes": 29470968,
+          "mtime_ns": 1789487192000000000
+        },
+        "history.npy": {
+          "bytes": 4210248,
+          "mtime_ns": 1789487192000000000
+        },
+        "events.npz": {
+          "bytes": 137251666,
+          "mtime_ns": 1789655112000000000
+        },
+        "kid.npy": {
+          "bytes": 2159586,
+          "mtime_ns": 1789487192000000000
+        },
+        "t_start.npy": {
+          "bytes": 1684176,
+          "mtime_ns": 1789487192000000000
+        },
+        "y48.npy": {
+          "bytes": 1684176,
+          "mtime_ns": 1789487192000000000
+        },
+        "y480.npy": {
+          "bytes": 1684176,
+          "mtime_ns": 1789487192000000000
+        }
+      },
+      "row_reference_hashes": {
+        "kid.npy": "7d44034f25c0715f160fc1854690f3c307c8c60976c816fb53e666e85d83f38c",
+        "t_start.npy": "e87e725b628b64262259a787bf3bc8e2bd8792b1688f0ec3d2a68f6ff7fd0f9b",
+        "y48.npy": "72b8dafa139379b65ecf00077895f7d1677c1c83169d636a2563253f8f6dc251",
+        "y480.npy": "c40b5f0c508763441d3917cd47ce4e59f7f23a3398b383218a1256f9e4a6b67d"
+      }
+    }
+  },
+  "nesting_rule": "Preserve old 25% order, then append one permutation of all remaining train rows.",
+  "training": {
+    "25": {
+      "path": "train25.npy",
+      "sha256": "590415b69f1cd0564634adb022b745f25b484ad8912a8fa76bac878bf8edd7a5",
+      "rows": 437574,
+      "stars": 2731,
+      "positive": {
+        "48": 25189,
+        "480": 162298
+      },
+      "prevalence": {
+        "48": 0.057565120413918563,
+        "480": 0.37090412136004425
+      }
+    },
+    "50": {
+      "path": "train50.npy",
+      "sha256": "51319ff2e66becc75a7b779107298ce6853b784e6f75c752f7025c5ea1587376",
+      "rows": 875148,
+      "stars": 2735,
+      "positive": {
+        "48": 50393,
+        "480": 324238
+      },
+      "prevalence": {
+        "48": 0.057582260371959945,
+        "480": 0.3704950476947899
+      }
+    },
+    "75": {
+      "path": "train75.npy",
+      "sha256": "a6ff8f522230b7c84c16e5700b94b8f66d333a481e5440205fd8d1177aeba18c",
+      "rows": 1312722,
+      "stars": 2736,
+      "positive": {
+        "48": 75670,
+        "480": 486429
+      },
+      "prevalence": {
+        "48": 0.05764358333295245,
+        "480": 0.3705498955605223
+      }
+    },
+    "100": {
+      "path": "train100.npy",
+      "sha256": "f2e9aaa6ce149867f7bb6797030814e454ad8091a518c68ec7383c1ce9dfcbfe",
+      "rows": 1750297,
+      "stars": 2736,
+      "positive": {
+        "48": 100986,
+        "480": 649025
+      },
+      "prevalence": {
+        "48": 0.057696493795053067,
+        "480": 0.3708084970722112
+      }
+    }
+  },
+  "validation": {
+    "pilot": {
+      "path": "val_pilot.npy",
+      "sha256": "d99b1663212a6e3a0b4ffbbaf321cb7649d4a6b9f9c64e1cee847f0ed285c1f6",
+      "rows": 20000,
+      "stars": 335,
+      "positive": {
+        "48": 1232,
+        "480": 7601
+      },
+      "prevalence": {
+        "48": 0.0616,
+        "480": 0.38005
+      }
+    },
+    "full": {
+      "path": "val_full.npy",
+      "sha256": "f2c364f6b95a4dd31eb2e1002178586a5246c00a2333fbfe63a53751e5595f94",
+      "rows": 210506,
+      "stars": 342,
+      "positive": {
+        "48": 12699,
+        "480": 79873
+      },
+      "prevalence": {
+        "48": 0.06032607146589646,
+        "480": 0.37943336531975336
+      }
+    }
+  }
+}

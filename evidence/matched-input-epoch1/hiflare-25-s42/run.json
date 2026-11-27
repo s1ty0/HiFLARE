@@ -1,0 +1,95 @@
+{
+  "identity": {
+    "arm": "hiflare",
+    "fraction": "25",
+    "seed": 42,
+    "data_contract_sha256": "8121ab9270412d077ad9cc317e8887b0ac17da108ec6e4fd1b84117a8a373097",
+    "initialization_sha256": "b5206e29522f0d9584bf4eda74cf6d7759d25bd3e054404974a2b1076c3f6be9",
+    "parameters": {
+      "total": 13397894,
+      "trainable": 13299333
+    },
+    "precision": "fp32",
+    "batch": 64,
+    "training_windows": 437574,
+    "steps_per_epoch": 6838,
+    "full_validation_windows": 210506,
+    "code_sha256": {
+      "train_scale.py": "9a170b441cc4b1619099db5ba2252025c9af341950a0cca38d941ac1e0006dfd",
+      "pilot.py": "d927e6e2bdd06684f234ee824a828fc01dbe937a6c18780d579c8cdcb81dcb5e",
+      "prepare.py": "ed9f41b8292f18dcd422c72ec81d8f96d397ad554f1feeafa9e0b41b6bcc8ab1"
+    },
+    "recipe": "Patent HiFLARE architecture and dual loss",
+    "warmup_updates": 15,
+    "lr": 0.0001,
+    "label_smoothing": 0.0,
+    "heads": [
+      48,
+      480
+    ],
+    "early_stopping": {
+      "allow_after_epoch": 40,
+      "patience": 10,
+      "maximum_epoch": 80
+    },
+    "checkpoint_selection": "AP48 on shared full validation after each epoch"
+  },
+  "readiness": {
+    "photometric_channels": 4,
+    "history_features": 5,
+    "rate_features": 3,
+    "matching_release_manifest": true,
+    "heads": [
+      48,
+      480
+    ]
+  },
+  "epochs_done": 1,
+  "updates": 6838,
+  "presentations": 437574,
+  "cursor": 0,
+  "test_opened": false,
+  "validation": [
+    {
+      "step": 3000,
+      "epoch": 1,
+      "epoch_end": false,
+      "validation_seconds": 38.742,
+      "presentations": 192000,
+      "AP48": 0.2053751147008269,
+      "AP480": 0.7005310436921314
+    },
+    {
+      "step": 6838,
+      "epoch": 1,
+      "epoch_end": true,
+      "validation_seconds": 38.731,
+      "presentations": 437574,
+      "AP48": 0.22657183649575424,
+      "AP480": 0.7053069525336624
+    }
+  ],
+  "best": {
+    "step": 6838,
+    "epoch": 1,
+    "epoch_end": true,
+    "validation_seconds": 38.731,
+    "presentations": 437574,
+    "AP48": 0.22657183649575424,
+    "AP480": 0.7053069525336624,
+    "checkpoint": "best_through_40.pt"
+  },
+  "best_through_40": {
+    "step": 6838,
+    "epoch": 1,
+    "epoch_end": true,
+    "validation_seconds": 38.731,
+    "presentations": 437574,
+    "AP48": 0.22657183649575424,
+    "AP480": 0.7053069525336624,
+    "checkpoint": "best_through_40.pt"
+  },
+  "elapsed_seconds": 287.471208255738,
+  "status": "BUDGET_COMPLETE",
+  "last_loss": 0.42594030499458313
+}

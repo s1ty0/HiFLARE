@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "test_opened": false,
+  "candidate_windows": 1080,
+  "validation_shape_metrics": {
+    "rise_auxiliary": {
+      "all": {
+        "events": 27,
+        "stars": 23,
+        "rise_error": 0.6789215876645628,
+        "peak_error": 0.8136635674136271,
+        "events_with_dips": 21
+      },
+      "rear": {
+        "events": 13,
+        "stars": 10,
+        "rise_error": 0.8623618660047527,
+        "peak_error": 1.0493273793382956,
+        "events_with_dips": 10
+      }
+    },
+    "rise_physics": {
+      "all": {
+        "events": 27,
+        "stars": 23,
+        "rise_error": 0.6872870460677378,
+        "peak_error": 0.8569787729957757,
+        "events_with_dips": 16
+      },
+      "rear": {
+        "events": 13,
+        "stars": 10,
+        "rise_error": 0.8898055977471334,
+        "peak_error": 1.126007950858584,
+        "events_with_dips": 6
+      }
+    }
+  },
+  "evaluation_difference_95pct_by_star": [
+    [
+      -0.027461115148552054,
+      0.12896571990303818
+    ],
+    [
+      -0.0366725376003535,
+      0.3017381119528228
+    ],
+    [
+      -0.6363636363636364,
+      0.0
+    ]
+  ]
+}

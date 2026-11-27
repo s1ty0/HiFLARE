@@ -1,0 +1,3960 @@
+{
+  "status": "PASS",
+  "test_opened": false,
+  "data_contract_sha256": "8121ab9270412d077ad9cc317e8887b0ac17da108ec6e4fd1b84117a8a373097",
+  "training_fraction": 25,
+  "training_windows": 437574,
+  "steps_per_epoch": 6838,
+  "validation_windows": 210506,
+  "cases": {
+    "seed42_205140": {
+      "seed": 42,
+      "updates": 205140,
+      "presentations": 13127220,
+      "arms": {
+        "flare_matched": {
+          "activity_ap": {
+            "48": 0.14251576538348076
+          },
+          "checkpoint_scores_sha256": "bc98abde8228644ea84ea3dd10dac47ee99ac33c3abec55ee5bee0035d8f636c",
+          "best_completed_epoch": 6,
+          "best_completed_activity_ap48": 0.21975677590834758
+        },
+        "hiflare": {
+          "activity_ap": {
+            "48": 0.25412084188147005,
+            "480": 0.712997889627364
+          },
+          "checkpoint_scores_sha256": "83e122bcc488c216767888c5083871939126a6b9dd1a2ab1fe6580312b001d29",
+          "best_completed_epoch": 32,
+          "best_completed_activity_ap48": 0.25421116052894455
+        }
+      },
+      "activity_ap48_hiflare_minus_flare_ci95_by_star": [
+        0.09757247109776436,
+        0.1226768496516478
+      ],
+      "matched_coverage_onsets": {
+        "frozen_quiet_onset_fpr_1pct_precision_45pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": 0.9540695548057556,
+              "tp": 6,
+              "fp": 7,
+              "precision": 0.46153846153846156,
+              "recall": 0.0015132408575031526,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.00013213281235253035,
+              "ap": 0.08055694719119444
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.9540695548057556,
+              "tp": 0,
+              "fp": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 8.372229315360948e-05,
+              "ap": 0.06980714568947753
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": 0.421007364988327,
+              "tp": 3,
+              "fp": 3,
+              "precision": 0.5,
+              "recall": 0.0007566204287515763,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 5.662834815108443e-05,
+              "ap": 0.18121026539201496
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.421007364988327,
+              "tp": 0,
+              "fp": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 2.093057328840237e-05,
+              "ap": 0.15469319007161444
+            }
+          }
+        },
+        "quiet_eligible_ap48": {
+          "flare_matched": 0.0754940211905923,
+          "hiflare": 0.1702073359976498
+        },
+        "confirmed_onsets_at_quiet_cut": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "retrospective_quiet_fpr_1pct": {
+          "flare_matched": {
+            "threshold_inclusive": 0.8617572784423828,
+            "tp": 72,
+            "fp": 475,
+            "precision": 0.1316270566727605,
+            "recall": 0.023248304811107522,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.009942022311991126,
+            "ap": 0.06980714568947753
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.2632434368133545,
+            "tp": 127,
+            "fp": 477,
+            "precision": 0.21026490066225165,
+            "recall": 0.04100742654181466,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.15469319007161444
+          }
+        },
+        "retrospective_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 27,
+              "hiflare": 36
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.013955416468913146,
+                0.04067898102100882
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 45,
+              "hiflare": 91
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.005588103844889912,
+                0.04637954471157688
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 72,
+              "hiflare": 127
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.004795397675864167,
+                0.0437697054086735
+              ]
+            }
+          }
+        },
+        "frozen_quiet_fpr_1pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": 0.912255585193634,
+              "tp": 94,
+              "fp": 526,
+              "precision": 0.15161290322580645,
+              "recall": 0.023707440100882726,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.009928837042490138,
+              "ap": 0.08055694719119444
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.912255585193634,
+              "tp": 47,
+              "fp": 286,
+              "precision": 0.14114114114114115,
+              "recall": 0.01517597675169519,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.005986143960483078,
+              "ap": 0.06980714568947753
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": 0.293334037065506,
+              "tp": 195,
+              "fp": 528,
+              "precision": 0.2697095435684647,
+              "recall": 0.04918032786885246,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.00996658927459086,
+              "ap": 0.18121026539201496
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.293334037065506,
+              "tp": 38,
+              "fp": 144,
+              "precision": 0.2087912087912088,
+              "recall": 0.012269938650306749,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.003014002553529941,
+              "ap": 0.15469319007161444
+            }
+          }
+        },
+        "confirmed_onsets_at_frozen_quiet_fpr": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 17,
+              "hiflare": 17
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.013851816313022892,
+                0.015152955409609398
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 30,
+              "hiflare": 21
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.013393243326742462,
+                0.004614304014436251
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 47,
+              "hiflare": 38
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.011166253101736974,
+                0.00553358474234895
+              ]
+            }
+          }
+        },
+        "retrospective_exact_false_alarms": 477,
+        "retrospective_exact_quiet": {
+          "flare_matched": {
+            "threshold_inclusive": 0.8610682487487793,
+            "tp": 72,
+            "fp": 477,
+            "precision": 0.13114754098360656,
+            "recall": 0.023248304811107522,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.06980714568947753
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.2632434368133545,
+            "tp": 127,
+            "fp": 477,
+            "precision": 0.21026490066225165,
+            "recall": 0.04100742654181466,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.15469319007161444
+          }
+        },
+        "retrospective_exact_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 27,
+              "hiflare": 36
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.013955416468913146,
+                0.04067898102100882
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 45,
+              "hiflare": 91
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.005588103844889912,
+                0.04637954471157688
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 72,
+              "hiflare": 127
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.004795397675864167,
+                0.0437697054086735
+              ]
+            }
+          }
+        }
+      }
+    },
+    "seed42_211978": {
+      "seed": 42,
+      "updates": 211978,
+      "presentations": 13564794,
+      "arms": {
+        "flare_matched": {
+          "activity_ap": {
+            "48": 0.11100719082598816
+          },
+          "checkpoint_scores_sha256": "e2ce34817de2e463ba355183151cc2934b51b9234fb2d14e86939b38c52bec53",
+          "best_completed_epoch": 6,
+          "best_completed_activity_ap48": 0.21975677590834758
+        },
+        "hiflare": {
+          "activity_ap": {
+            "48": 0.2529443642893294,
+            "480": 0.7133614247388523
+          },
+          "checkpoint_scores_sha256": "23bfeae7e2b7b3143112a4a8700d3cc1938ead34674a2f8dd3cd5a9088a83c5d",
+          "best_completed_epoch": 32,
+          "best_completed_activity_ap48": 0.25421116052894455
+        }
+      },
+      "activity_ap48_hiflare_minus_flare_ci95_by_star": [
+        0.12750083234725726,
+        0.15278929219824577
+      ],
+      "matched_coverage_onsets": {
+        "frozen_quiet_onset_fpr_1pct_precision_45pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.0,
+              "ap": 0.07508910787958586
+            },
+            "evaluation": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0,
+              "ap": 0.06282246703110715
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": 0.5021241903305054,
+              "tp": 1,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 0.00025220680958385876,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.0,
+              "ap": 0.1788604017933426
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.5021241903305054,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0,
+              "ap": 0.154519158127549
+            }
+          }
+        },
+        "quiet_eligible_ap48": {
+          "flare_matched": 0.06947140074529097,
+          "hiflare": 0.16854795421950292
+        },
+        "confirmed_onsets_at_quiet_cut": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "retrospective_quiet_fpr_1pct": {
+          "flare_matched": {
+            "threshold_inclusive": 0.8870044946670532,
+            "tp": 77,
+            "fp": 461,
+            "precision": 0.14312267657992564,
+            "recall": 0.02486277042298999,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.009648994285953493,
+            "ap": 0.06282246703110715
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.23468752205371857,
+            "tp": 133,
+            "fp": 475,
+            "precision": 0.21875,
+            "recall": 0.04294478527607362,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.009942022311991126,
+            "ap": 0.154519158127549
+          }
+        },
+        "retrospective_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 28,
+              "hiflare": 37
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0109107873465722,
+                0.03630728939621443
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 49,
+              "hiflare": 96
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0030932727773325714,
+                0.04550355659184102
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 77,
+              "hiflare": 133
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0016352957709221978,
+                0.04091076150936957
+              ]
+            }
+          }
+        },
+        "frozen_quiet_fpr_1pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": 0.9318864345550537,
+              "tp": 91,
+              "fp": 527,
+              "precision": 0.14724919093851133,
+              "recall": 0.022950819672131147,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.009947713158540499,
+              "ap": 0.07508910787958586
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.9318864345550537,
+              "tp": 54,
+              "fp": 306,
+              "precision": 0.15,
+              "recall": 0.01743622860833064,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.006404755426251125,
+              "ap": 0.06282246703110715
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": 0.26202452182769775,
+              "tp": 177,
+              "fp": 526,
+              "precision": 0.25177809388335703,
+              "recall": 0.044640605296343,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.009928837042490138,
+              "ap": 0.1788604017933426
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.26202452182769775,
+              "tp": 42,
+              "fp": 166,
+              "precision": 0.20192307692307693,
+              "recall": 0.013561511139812722,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0034744751658747934,
+              "ap": 0.154519158127549
+            }
+          }
+        },
+        "confirmed_onsets_at_frozen_quiet_fpr": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 22,
+              "hiflare": 13
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.028303799082100966,
+                0.005775871871861021
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 32,
+              "hiflare": 29
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.010326989353834993,
+                0.008067744939028034
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 54,
+              "hiflare": 42
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.012235829308702121,
+                0.005416049131127487
+              ]
+            }
+          }
+        },
+        "retrospective_exact_false_alarms": 477,
+        "retrospective_exact_quiet": {
+          "flare_matched": {
+            "threshold_inclusive": 0.8780472874641418,
+            "tp": 77,
+            "fp": 477,
+            "precision": 0.13898916967509026,
+            "recall": 0.02486277042298999,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.06282246703110715
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.23454135656356812,
+            "tp": 133,
+            "fp": 477,
+            "precision": 0.2180327868852459,
+            "recall": 0.04294478527607362,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.154519158127549
+          }
+        },
+        "retrospective_exact_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 28,
+              "hiflare": 37
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0109107873465722,
+                0.03630728939621443
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 49,
+              "hiflare": 96
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0030932727773325714,
+                0.04550355659184102
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 77,
+              "hiflare": 133
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0016352957709221978,
+                0.04091076150936957
+              ]
+            }
+          }
+        }
+      }
+    },
+    "seed42_218816": {
+      "seed": 42,
+      "updates": 218816,
+      "presentations": 14002368,
+      "arms": {
+        "flare_matched": {
+          "activity_ap": {
+            "48": 0.1176466201413631
+          },
+          "checkpoint_scores_sha256": "cff4846476679dd97f852176389ebea451e9ae1dbb102db318ee5f9c38a32c92",
+          "best_completed_epoch": 6,
+          "best_completed_activity_ap48": 0.21975677590834758
+        },
+        "hiflare": {
+          "activity_ap": {
+            "48": 0.2542111605289445,
+            "480": 0.7132183710534666
+          },
+          "checkpoint_scores_sha256": "1facd95af177cc6132aed974951280dbba72e14717e5afe8097bd4ee54fd69d6",
+          "best_completed_epoch": 32,
+          "best_completed_activity_ap48": 0.25421116052894455
+        }
+      },
+      "activity_ap48_hiflare_minus_flare_ci95_by_star": [
+        0.1223571332321901,
+        0.146569883077346
+      ],
+      "matched_coverage_onsets": {
+        "frozen_quiet_onset_fpr_1pct_precision_45pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": 0.9521312713623047,
+              "tp": 1,
+              "fp": 1,
+              "precision": 0.5,
+              "recall": 0.00025220680958385876,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 1.8876116050361476e-05,
+              "ap": 0.07730344416713202
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.9521312713623047,
+              "tp": 0,
+              "fp": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 4.186114657680474e-05,
+              "ap": 0.06682870951262314
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": 0.40998050570487976,
+              "tp": 2,
+              "fp": 1,
+              "precision": 0.6666666666666666,
+              "recall": 0.0005044136191677175,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 1.8876116050361476e-05,
+              "ap": 0.18090607055175925
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.40998050570487976,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0,
+              "ap": 0.15503771871910385
+            }
+          }
+        },
+        "quiet_eligible_ap48": {
+          "flare_matched": 0.07235929564211416,
+          "hiflare": 0.17019053797975386
+        },
+        "confirmed_onsets_at_quiet_cut": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "retrospective_quiet_fpr_1pct": {
+          "flare_matched": {
+            "threshold_inclusive": 0.8491234183311462,
+            "tp": 64,
+            "fp": 476,
+            "precision": 0.11851851851851852,
+            "recall": 0.020665159832095575,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.009962952885279527,
+            "ap": 0.06682870951262314
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.22715286910533905,
+            "tp": 123,
+            "fp": 475,
+            "precision": 0.205685618729097,
+            "recall": 0.03971585405230869,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.009942022311991126,
+            "ap": 0.15503771871910385
+          }
+        },
+        "retrospective_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 21,
+              "hiflare": 35
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.012162986156888596,
+                0.04989864864864864
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 43,
+              "hiflare": 88
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.00586865991619733,
+                0.045155921934644676
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 64,
+              "hiflare": 123
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.004498409281727935,
+                0.04391806563823349
+              ]
+            }
+          }
+        },
+        "frozen_quiet_fpr_1pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": 0.889727771282196,
+              "tp": 110,
+              "fp": 522,
+              "precision": 0.17405063291139242,
+              "recall": 0.027742749054224466,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.00985333257828869,
+              "ap": 0.07730344416713202
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.889727771282196,
+              "tp": 48,
+              "fp": 360,
+              "precision": 0.11764705882352941,
+              "recall": 0.015498869874071682,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.007535006383824853,
+              "ap": 0.06682870951262314
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": 0.2525106966495514,
+              "tp": 187,
+              "fp": 529,
+              "precision": 0.2611731843575419,
+              "recall": 0.04716267339218159,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.009985465390641221,
+              "ap": 0.18090607055175925
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.2525106966495514,
+              "tp": 39,
+              "fp": 130,
+              "precision": 0.23076923076923078,
+              "recall": 0.012592831772683243,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.002720974527492308,
+              "ap": 0.15503771871910385
+            }
+          }
+        },
+        "confirmed_onsets_at_frozen_quiet_fpr": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 17,
+              "hiflare": 12
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.019711961194659396,
+                0.005427777623939668
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 31,
+              "hiflare": 27
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.010546251355886363,
+                0.006680420488407119
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 48,
+              "hiflare": 39
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.011061475824715212,
+                0.0049110375580306
+              ]
+            }
+          }
+        },
+        "retrospective_exact_false_alarms": 477,
+        "retrospective_exact_quiet": {
+          "flare_matched": {
+            "threshold_inclusive": 0.8478333353996277,
+            "tp": 64,
+            "fp": 477,
+            "precision": 0.11829944547134935,
+            "recall": 0.020665159832095575,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.06682870951262314
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.22711315751075745,
+            "tp": 123,
+            "fp": 477,
+            "precision": 0.205,
+            "recall": 0.03971585405230869,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.15503771871910385
+          }
+        },
+        "retrospective_exact_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 21,
+              "hiflare": 35
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.012162986156888596,
+                0.04989864864864864
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 43,
+              "hiflare": 88
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.00586865991619733,
+                0.045155921934644676
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 64,
+              "hiflare": 123
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.004498409281727935,
+                0.04391806563823349
+              ]
+            }
+          }
+        }
+      }
+    },
+    "seed42_225654": {
+      "seed": 42,
+      "updates": 225654,
+      "presentations": 14439942,
+      "arms": {
+        "flare_matched": {
+          "activity_ap": {
+            "48": 0.12636182499944218
+          },
+          "checkpoint_scores_sha256": "4e38b5a057783ff8506ce165ecde2f1b92c079e99dee2efd193659bd5d9350b6",
+          "best_completed_epoch": 6,
+          "best_completed_activity_ap48": 0.21975677590834758
+        },
+        "hiflare": {
+          "activity_ap": {
+            "48": 0.2524116840750542,
+            "480": 0.7133622602102407
+          },
+          "checkpoint_scores_sha256": "e4efefc2b468c9848d025ef67a5475663614ab512f28322059239cf4eaa03fff",
+          "best_completed_epoch": 32,
+          "best_completed_activity_ap48": 0.25421116052894455
+        }
+      },
+      "activity_ap48_hiflare_minus_flare_ci95_by_star": [
+        0.11059993886058062,
+        0.1371297800759432
+      ],
+      "matched_coverage_onsets": {
+        "frozen_quiet_onset_fpr_1pct_precision_45pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.0,
+              "ap": 0.06826353586346513
+            },
+            "evaluation": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0,
+              "ap": 0.06081134033583473
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.0,
+              "ap": 0.1779066903199591
+            },
+            "evaluation": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0,
+              "ap": 0.15402624508308807
+            }
+          }
+        },
+        "quiet_eligible_ap48": {
+          "flare_matched": 0.06464696622563511,
+          "hiflare": 0.16790755275114558
+        },
+        "confirmed_onsets_at_quiet_cut": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "retrospective_quiet_fpr_1pct": {
+          "flare_matched": {
+            "threshold_inclusive": 0.31609517335891724,
+            "tp": 62,
+            "fp": 475,
+            "precision": 0.1154562383612663,
+            "recall": 0.02001937358734259,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.009942022311991126,
+            "ap": 0.06081134033583473
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.23311620950698853,
+            "tp": 124,
+            "fp": 473,
+            "precision": 0.20770519262981574,
+            "recall": 0.04003874717468518,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00990016116541432,
+            "ap": 0.15402624508308807
+          }
+        },
+        "retrospective_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 21,
+              "hiflare": 28
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.01020838296408057,
+                0.0264587052071937
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 41,
+              "hiflare": 96
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0024070663996037145,
+                0.05229589432246618
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 62,
+              "hiflare": 124
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0018915401981688196,
+                0.043318885237383115
+              ]
+            }
+          }
+        },
+        "frozen_quiet_fpr_1pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": 0.788914680480957,
+              "tp": 91,
+              "fp": 517,
+              "precision": 0.14967105263157895,
+              "recall": 0.022950819672131147,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.009758951998036884,
+              "ap": 0.06826353586346513
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.788914680480957,
+              "tp": 49,
+              "fp": 327,
+              "precision": 0.13031914893617022,
+              "recall": 0.015821762996448177,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.006844297465307575,
+              "ap": 0.06081134033583473
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": 0.2567479610443115,
+              "tp": 180,
+              "fp": 527,
+              "precision": 0.2545968882602546,
+              "recall": 0.04539722572509458,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.009947713158540499,
+              "ap": 0.1779066903199591
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.2567479610443115,
+              "tp": 38,
+              "fp": 146,
+              "precision": 0.20652173913043478,
+              "recall": 0.012269938650306749,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.003055863700106746,
+              "ap": 0.15402624508308807
+            }
+          }
+        },
+        "confirmed_onsets_at_frozen_quiet_fpr": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 17,
+              "hiflare": 10
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.018919318727011036,
+                0.001559742491904904
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 32,
+              "hiflare": 28
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.010456304828648825,
+                0.006094258362006406
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 49,
+              "hiflare": 38
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.010530808086985755,
+                0.003003053136609061
+              ]
+            }
+          }
+        },
+        "retrospective_exact_false_alarms": 477,
+        "retrospective_exact_quiet": {
+          "flare_matched": {
+            "threshold_inclusive": 0.31355974078178406,
+            "tp": 62,
+            "fp": 477,
+            "precision": 0.1150278293135436,
+            "recall": 0.02001937358734259,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.06081134033583473
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.23290258646011353,
+            "tp": 124,
+            "fp": 477,
+            "precision": 0.20632279534109818,
+            "recall": 0.04003874717468518,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.15402624508308807
+          }
+        },
+        "retrospective_exact_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 21,
+              "hiflare": 28
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.01020838296408057,
+                0.0264587052071937
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 41,
+              "hiflare": 96
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0024070663996037145,
+                0.05229589432246618
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 62,
+              "hiflare": 124
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0018915401981688196,
+                0.043318885237383115
+              ]
+            }
+          }
+        }
+      }
+    },
+    "seed42_232492": {
+      "seed": 42,
+      "updates": 232492,
+      "presentations": 14877516,
+      "arms": {
+        "flare_matched": {
+          "activity_ap": {
+            "48": 0.13334148689898828
+          },
+          "checkpoint_scores_sha256": "6fa65450ab17322d26aba28c0c71c71beb42b503224676e7b38931dd635d0e7d",
+          "best_completed_epoch": 6,
+          "best_completed_activity_ap48": 0.21975677590834758
+        },
+        "hiflare": {
+          "activity_ap": {
+            "48": 0.2526862344156786,
+            "480": 0.7144664833443322
+          },
+          "checkpoint_scores_sha256": "6f370ee019a3822b31a77cb1fd7c26f248dbe8b55b0ed3a41bf149645444795a",
+          "best_completed_epoch": 32,
+          "best_completed_activity_ap48": 0.25421116052894455
+        }
+      },
+      "activity_ap48_hiflare_minus_flare_ci95_by_star": [
+        0.10609597877119924,
+        0.12929349427804504
+      ],
+      "matched_coverage_onsets": {
+        "frozen_quiet_onset_fpr_1pct_precision_45pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.0,
+              "ap": 0.07638825589393498
+            },
+            "evaluation": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0,
+              "ap": 0.07006812582262259
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": 0.41616982221603394,
+              "tp": 1,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 0.00025220680958385876,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.0,
+              "ap": 0.1792824596824816
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.41616982221603394,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0,
+              "ap": 0.1531752761062852
+            }
+          }
+        },
+        "quiet_eligible_ap48": {
+          "flare_matched": 0.0732446331591359,
+          "hiflare": 0.16845749604587934
+        },
+        "confirmed_onsets_at_quiet_cut": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "retrospective_quiet_fpr_1pct": {
+          "flare_matched": {
+            "threshold_inclusive": 0.8913489580154419,
+            "tp": 87,
+            "fp": 476,
+            "precision": 0.15452930728241562,
+            "recall": 0.028091701646754924,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.009962952885279527,
+            "ap": 0.07006812582262259
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.23352639377117157,
+            "tp": 127,
+            "fp": 474,
+            "precision": 0.2113144758735441,
+            "recall": 0.04100742654181466,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.009921091738702724,
+            "ap": 0.1531752761062852
+          }
+        },
+        "retrospective_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 34,
+              "hiflare": 36
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.027288872420497903,
+                0.029871575448648772
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 53,
+              "hiflare": 91
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.005783096872536413,
+                0.03901363304181348
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 87,
+              "hiflare": 127
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.008020293034078238,
+                0.033016426276502905
+              ]
+            }
+          }
+        },
+        "frozen_quiet_fpr_1pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": 0.9136186242103577,
+              "tp": 111,
+              "fp": 525,
+              "precision": 0.17452830188679244,
+              "recall": 0.027994955863808322,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.009909960926439776,
+              "ap": 0.07638825589393498
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.9136186242103577,
+              "tp": 64,
+              "fp": 357,
+              "precision": 0.15201900237529692,
+              "recall": 0.020665159832095575,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0074722146639596455,
+              "ap": 0.07006812582262259
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": 0.26115480065345764,
+              "tp": 176,
+              "fp": 525,
+              "precision": 0.25106990014265335,
+              "recall": 0.04438839848675914,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.009909960926439776,
+              "ap": 0.1792824596824816
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.26115480065345764,
+              "tp": 44,
+              "fp": 162,
+              "precision": 0.21359223300970873,
+              "recall": 0.014207297384565708,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.003390752872721184,
+              "ap": 0.1531752761062852
+            }
+          }
+        },
+        "confirmed_onsets_at_frozen_quiet_fpr": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 27,
+              "hiflare": 10
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.034325471797925694,
+                -0.007842371323529418
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 37,
+              "hiflare": 34
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.014493550979791795,
+                0.011681126184380232
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 64,
+              "hiflare": 44
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.01592298934731994,
+                0.0029872687804062166
+              ]
+            }
+          }
+        },
+        "retrospective_exact_false_alarms": 477,
+        "retrospective_exact_quiet": {
+          "flare_matched": {
+            "threshold_inclusive": 0.8912193775177002,
+            "tp": 87,
+            "fp": 477,
+            "precision": 0.15425531914893617,
+            "recall": 0.028091701646754924,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.07006812582262259
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.23341858386993408,
+            "tp": 127,
+            "fp": 477,
+            "precision": 0.21026490066225165,
+            "recall": 0.04100742654181466,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.1531752761062852
+          }
+        },
+        "retrospective_exact_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 34,
+              "hiflare": 36
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.027288872420497903,
+                0.029871575448648772
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 53,
+              "hiflare": 91
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.005783096872536413,
+                0.03901363304181348
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 87,
+              "hiflare": 127
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.008020293034078238,
+                0.033016426276502905
+              ]
+            }
+          }
+        }
+      }
+    },
+    "seed42_239330": {
+      "seed": 42,
+      "updates": 239330,
+      "presentations": 15315090,
+      "arms": {
+        "flare_matched": {
+          "activity_ap": {
+            "48": 0.10508400633597824
+          },
+          "checkpoint_scores_sha256": "8090250cfd7865356949ab933bc54741609e73c3540604ce2bba17bad9d0b17b",
+          "best_completed_epoch": 6,
+          "best_completed_activity_ap48": 0.21975677590834758
+        },
+        "hiflare": {
+          "activity_ap": {
+            "48": 0.25355625217364847,
+            "480": 0.7138145011683286
+          },
+          "checkpoint_scores_sha256": "f1a06deef5f189cf6bb77f828f71d5e12967e62daffd7be99b7313af7031ab0d",
+          "best_completed_epoch": 32,
+          "best_completed_activity_ap48": 0.25421116052894455
+        }
+      },
+      "activity_ap48_hiflare_minus_flare_ci95_by_star": [
+        0.13457207614152575,
+        0.15863641064207482
+      ],
+      "matched_coverage_onsets": {
+        "frozen_quiet_onset_fpr_1pct_precision_45pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.0,
+              "ap": 0.07674132459762356
+            },
+            "evaluation": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0,
+              "ap": 0.06790746185103277
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.0,
+              "ap": 0.1802950576084104
+            },
+            "evaluation": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0,
+              "ap": 0.15447431827346153
+            }
+          }
+        },
+        "quiet_eligible_ap48": {
+          "flare_matched": 0.07245533463268758,
+          "hiflare": 0.16968974625704195
+        },
+        "confirmed_onsets_at_quiet_cut": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "retrospective_quiet_fpr_1pct": {
+          "flare_matched": {
+            "threshold_inclusive": 0.8726586103439331,
+            "tp": 73,
+            "fp": 475,
+            "precision": 0.1332116788321168,
+            "recall": 0.023571197933484018,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.009942022311991126,
+            "ap": 0.06790746185103277
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.23594307899475098,
+            "tp": 148,
+            "fp": 477,
+            "precision": 0.2368,
+            "recall": 0.04778818211172102,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.15447431827346153
+          }
+        },
+        "retrospective_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 26,
+              "hiflare": 35
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.016373323452298746,
+                0.041532358241335256
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 47,
+              "hiflare": 113
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0009440568228307802,
+                0.05871966649721113
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 73,
+              "hiflare": 148
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0015304453394204614,
+                0.051924669094160096
+              ]
+            }
+          }
+        },
+        "frozen_quiet_fpr_1pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": 0.8985446691513062,
+              "tp": 102,
+              "fp": 514,
+              "precision": 0.16558441558441558,
+              "recall": 0.025725094577553596,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.0097023236498858,
+              "ap": 0.07674132459762356
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.8985446691513062,
+              "tp": 59,
+              "fp": 364,
+              "precision": 0.13947990543735225,
+              "recall": 0.019050694220213108,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.007618728676978463,
+              "ap": 0.06790746185103277
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": 0.2633972764015198,
+              "tp": 182,
+              "fp": 527,
+              "precision": 0.2566995768688293,
+              "recall": 0.04590163934426229,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.009947713158540499,
+              "ap": 0.1802950576084104
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.2633972764015198,
+              "tp": 26,
+              "fp": 108,
+              "precision": 0.19402985074626866,
+              "recall": 0.008395221181788828,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.002260501915147456,
+              "ap": 0.15447431827346153
+            }
+          }
+        },
+        "confirmed_onsets_at_frozen_quiet_fpr": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 20,
+              "hiflare": 3
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.034444659776055125,
+                -0.009458822029576751
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 39,
+              "hiflare": 23
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.01770605873728062,
+                0.003153683207550639
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 59,
+              "hiflare": 26
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.018643878795886106,
+                -0.0034116016228949993
+              ]
+            }
+          }
+        },
+        "retrospective_exact_false_alarms": 477,
+        "retrospective_exact_quiet": {
+          "flare_matched": {
+            "threshold_inclusive": 0.8722410202026367,
+            "tp": 73,
+            "fp": 477,
+            "precision": 0.13272727272727272,
+            "recall": 0.023571197933484018,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.06790746185103277
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.23594307899475098,
+            "tp": 148,
+            "fp": 477,
+            "precision": 0.2368,
+            "recall": 0.04778818211172102,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.15447431827346153
+          }
+        },
+        "retrospective_exact_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 26,
+              "hiflare": 35
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.016373323452298746,
+                0.041532358241335256
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 47,
+              "hiflare": 113
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0009440568228307802,
+                0.05871966649721113
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 73,
+              "hiflare": 148
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0015304453394204614,
+                0.051924669094160096
+              ]
+            }
+          }
+        }
+      }
+    },
+    "seed42_246168": {
+      "seed": 42,
+      "updates": 246168,
+      "presentations": 15752664,
+      "arms": {
+        "flare_matched": {
+          "activity_ap": {
+            "48": 0.10341187568983078
+          },
+          "checkpoint_scores_sha256": "b39b13e31deb8a07713f7f00eb3df576e2e388f2014df0da665098aceaa36381",
+          "best_completed_epoch": 6,
+          "best_completed_activity_ap48": 0.21975677590834758
+        },
+        "hiflare": {
+          "activity_ap": {
+            "48": 0.2525624635905383,
+            "480": 0.7131053701991971
+          },
+          "checkpoint_scores_sha256": "f0d5cd687639ef829313b3e377c88093ec9ec84ced07f64b43e3e167dda4e97a",
+          "best_completed_epoch": 32,
+          "best_completed_activity_ap48": 0.25421116052894455
+        }
+      },
+      "activity_ap48_hiflare_minus_flare_ci95_by_star": [
+        0.13435363542251916,
+        0.15985204299887085
+      ],
+      "matched_coverage_onsets": {
+        "frozen_quiet_onset_fpr_1pct_precision_45pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.0,
+              "ap": 0.07617482538203561
+            },
+            "evaluation": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0,
+              "ap": 0.06927444534409448
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": 0.4140799343585968,
+              "tp": 5,
+              "fp": 2,
+              "precision": 0.7142857142857143,
+              "recall": 0.0012610340479192938,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 3.775223210072295e-05,
+              "ap": 0.17913236625385903
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.4140799343585968,
+              "tp": 0,
+              "fp": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 2.093057328840237e-05,
+              "ap": 0.1542812705824634
+            }
+          }
+        },
+        "quiet_eligible_ap48": {
+          "flare_matched": 0.07287514311396179,
+          "hiflare": 0.16862250419060273
+        },
+        "confirmed_onsets_at_quiet_cut": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "retrospective_quiet_fpr_1pct": {
+          "flare_matched": {
+            "threshold_inclusive": 0.9426265358924866,
+            "tp": 67,
+            "fp": 470,
+            "precision": 0.12476722532588454,
+            "recall": 0.021633839199225055,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.009837369445549114,
+            "ap": 0.06927444534409448
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.25538885593414307,
+            "tp": 146,
+            "fp": 468,
+            "precision": 0.23778501628664495,
+            "recall": 0.047142395866968036,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.009795508298972308,
+            "ap": 0.1542812705824634
+          }
+        },
+        "retrospective_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 17,
+              "hiflare": 38
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0052462623583313245,
+                0.05911249498797111
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 50,
+              "hiflare": 108
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.004873834250083751,
+                0.055227375672055386
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 67,
+              "hiflare": 146
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0014823040208591465,
+                0.054246711927682024
+              ]
+            }
+          }
+        },
+        "frozen_quiet_fpr_1pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": 0.950350284576416,
+              "tp": 106,
+              "fp": 516,
+              "precision": 0.17041800643086816,
+              "recall": 0.02673392181588903,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.009740075881986523,
+              "ap": 0.07617482538203561
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.950350284576416,
+              "tp": 55,
+              "fp": 384,
+              "precision": 0.1252847380410023,
+              "recall": 0.017759121730707136,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.00803734014274651,
+              "ap": 0.06927444534409448
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": 0.28455567359924316,
+              "tp": 182,
+              "fp": 527,
+              "precision": 0.2566995768688293,
+              "recall": 0.04590163934426229,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.009947713158540499,
+              "ap": 0.17913236625385903
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.28455567359924316,
+              "tp": 38,
+              "fp": 136,
+              "precision": 0.21839080459770116,
+              "recall": 0.012269938650306749,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.002846557967222722,
+              "ap": 0.1542812705824634
+            }
+          }
+        },
+        "confirmed_onsets_at_frozen_quiet_fpr": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 16,
+              "hiflare": 8
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.023836583197931704,
+                0.00461401063693451
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 39,
+              "hiflare": 30
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.017398694621543705,
+                0.008756737952685546
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 55,
+              "hiflare": 38
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.016844038647120994,
+                0.006670413424722457
+              ]
+            }
+          }
+        },
+        "retrospective_exact_false_alarms": 477,
+        "retrospective_exact_quiet": {
+          "flare_matched": {
+            "threshold_inclusive": 0.9420909881591797,
+            "tp": 67,
+            "fp": 477,
+            "precision": 0.12316176470588236,
+            "recall": 0.021633839199225055,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.06927444534409448
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.25519394874572754,
+            "tp": 146,
+            "fp": 477,
+            "precision": 0.23434991974317818,
+            "recall": 0.047142395866968036,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.1542812705824634
+          }
+        },
+        "retrospective_exact_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 17,
+              "hiflare": 38
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0052462623583313245,
+                0.05911249498797111
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 50,
+              "hiflare": 108
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.004873834250083751,
+                0.055227375672055386
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 67,
+              "hiflare": 146
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0014823040208591465,
+                0.054246711927682024
+              ]
+            }
+          }
+        }
+      }
+    },
+    "seed42_253006": {
+      "seed": 42,
+      "updates": 253006,
+      "presentations": 16190238,
+      "arms": {
+        "flare_matched": {
+          "activity_ap": {
+            "48": 0.1224383628220056
+          },
+          "checkpoint_scores_sha256": "cc69d5f53166dba50e7cf5d770582c164b49fd5517adda3eb78dec57a2bb8ad2",
+          "best_completed_epoch": 6,
+          "best_completed_activity_ap48": 0.21975677590834758
+        },
+        "hiflare": {
+          "activity_ap": {
+            "48": 0.25403914887731205,
+            "480": 0.7128748398171607
+          },
+          "checkpoint_scores_sha256": "4afa46ee971833b7ee810751974fb2d002000247dd1d6c8999b8328fb9dda5b2",
+          "best_completed_epoch": 32,
+          "best_completed_activity_ap48": 0.25421116052894455
+        }
+      },
+      "activity_ap48_hiflare_minus_flare_ci95_by_star": [
+        0.11722749771091727,
+        0.1421348465294935
+      ],
+      "matched_coverage_onsets": {
+        "frozen_quiet_onset_fpr_1pct_precision_45pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": 0.956824541091919,
+              "tp": 2,
+              "fp": 2,
+              "precision": 0.5,
+              "recall": 0.0005044136191677175,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 3.775223210072295e-05,
+              "ap": 0.07050185074914668
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.956824541091919,
+              "tp": 0,
+              "fp": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 4.186114657680474e-05,
+              "ap": 0.06156545291312506
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": 0.358346551656723,
+              "tp": 3,
+              "fp": 3,
+              "precision": 0.5,
+              "recall": 0.0007566204287515763,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 5.662834815108443e-05,
+              "ap": 0.180878460095509
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.358346551656723,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0,
+              "ap": 0.154994056283529
+            }
+          }
+        },
+        "quiet_eligible_ap48": {
+          "flare_matched": 0.06611633843474121,
+          "hiflare": 0.17028751618944576
+        },
+        "confirmed_onsets_at_quiet_cut": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "retrospective_quiet_fpr_1pct": {
+          "flare_matched": {
+            "threshold_inclusive": 0.8516244292259216,
+            "tp": 78,
+            "fp": 476,
+            "precision": 0.1407942238267148,
+            "recall": 0.025185663545366485,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.009962952885279527,
+            "ap": 0.06156545291312506
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.21067047119140625,
+            "tp": 132,
+            "fp": 477,
+            "precision": 0.21674876847290642,
+            "recall": 0.042621892153697126,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.154994056283529
+          }
+        },
+        "retrospective_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 21,
+              "hiflare": 36
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.01145355773798345,
+                0.04718372359418375
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 57,
+              "hiflare": 96
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.011155235064073243,
+                0.04442557618853769
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 78,
+              "hiflare": 132
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0073279818648990845,
+                0.04308341402652478
+              ]
+            }
+          }
+        },
+        "frozen_quiet_fpr_1pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": 0.8983044624328613,
+              "tp": 105,
+              "fp": 526,
+              "precision": 0.1664025356576862,
+              "recall": 0.02648171500630517,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.009928837042490138,
+              "ap": 0.07050185074914668
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.8983044624328613,
+              "tp": 65,
+              "fp": 390,
+              "precision": 0.14285714285714285,
+              "recall": 0.02098805295447207,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.008162923582476923,
+              "ap": 0.06156545291312506
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": 0.2375764548778534,
+              "tp": 207,
+              "fp": 528,
+              "precision": 0.2816326530612245,
+              "recall": 0.05220680958385877,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.00996658927459086,
+              "ap": 0.180878460095509
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.2375764548778534,
+              "tp": 36,
+              "fp": 137,
+              "precision": 0.20809248554913296,
+              "recall": 0.011624152405553761,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0028674885405111246,
+              "ap": 0.154994056283529
+            }
+          }
+        },
+        "confirmed_onsets_at_frozen_quiet_fpr": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 19,
+              "hiflare": 10
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.029812424805862405,
+                0.00514289248214052
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 46,
+              "hiflare": 26
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.021552103569694028,
+                0.004572404608881926
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 65,
+              "hiflare": 36
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.020583720232346368,
+                0.002395462554226763
+              ]
+            }
+          }
+        },
+        "retrospective_exact_false_alarms": 477,
+        "retrospective_exact_quiet": {
+          "flare_matched": {
+            "threshold_inclusive": 0.8499588966369629,
+            "tp": 78,
+            "fp": 477,
+            "precision": 0.14054054054054055,
+            "recall": 0.025185663545366485,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.06156545291312506
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.21067047119140625,
+            "tp": 132,
+            "fp": 477,
+            "precision": 0.21674876847290642,
+            "recall": 0.042621892153697126,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.154994056283529
+          }
+        },
+        "retrospective_exact_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 21,
+              "hiflare": 36
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.01145355773798345,
+                0.04718372359418375
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 57,
+              "hiflare": 96
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.011155235064073243,
+                0.04442557618853769
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 78,
+              "hiflare": 132
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0073279818648990845,
+                0.04308341402652478
+              ]
+            }
+          }
+        }
+      }
+    },
+    "seed42_259844": {
+      "seed": 42,
+      "updates": 259844,
+      "presentations": 16627812,
+      "arms": {
+        "flare_matched": {
+          "activity_ap": {
+            "48": 0.12239210935503422
+          },
+          "checkpoint_scores_sha256": "a33034fcaf297dfc4bb0fdfafc3a21786223f5d7a2b0d7a725a5413143756a5c",
+          "best_completed_epoch": 6,
+          "best_completed_activity_ap48": 0.21975677590834758
+        },
+        "hiflare": {
+          "activity_ap": {
+            "48": 0.25330231437101514,
+            "480": 0.7132211009558727
+          },
+          "checkpoint_scores_sha256": "263aacf410abd2c055e062940be5521a937cbdaef25985733344a697241f36a2",
+          "best_completed_epoch": 32,
+          "best_completed_activity_ap48": 0.25421116052894455
+        }
+      },
+      "activity_ap48_hiflare_minus_flare_ci95_by_star": [
+        0.11522278575711871,
+        0.14285986562618638
+      ],
+      "matched_coverage_onsets": {
+        "frozen_quiet_onset_fpr_1pct_precision_45pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.0,
+              "ap": 0.07054578299589638
+            },
+            "evaluation": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0,
+              "ap": 0.06080713152644739
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": 0.4344978928565979,
+              "tp": 4,
+              "fp": 2,
+              "precision": 0.6666666666666666,
+              "recall": 0.001008827238335435,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 3.775223210072295e-05,
+              "ap": 0.18006863231134987
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.4344978928565979,
+              "tp": 1,
+              "fp": 1,
+              "precision": 0.5,
+              "recall": 0.00032289312237649337,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 2.093057328840237e-05,
+              "ap": 0.1558429837020247
+            }
+          }
+        },
+        "quiet_eligible_ap48": {
+          "flare_matched": 0.06583158575711037,
+          "hiflare": 0.1699470784614325
+        },
+        "confirmed_onsets_at_quiet_cut": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 1
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0013066629463098567
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 1
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0010419583762607625
+              ]
+            }
+          }
+        },
+        "retrospective_quiet_fpr_1pct": {
+          "flare_matched": {
+            "threshold_inclusive": 0.8592143058776855,
+            "tp": 63,
+            "fp": 473,
+            "precision": 0.11753731343283583,
+            "recall": 0.020342266709719083,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00990016116541432,
+            "ap": 0.06080713152644739
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.22521443665027618,
+            "tp": 132,
+            "fp": 476,
+            "precision": 0.21710526315789475,
+            "recall": 0.042621892153697126,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.009962952885279527,
+            "ap": 0.1558429837020247
+          }
+        },
+        "retrospective_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 18,
+              "hiflare": 31
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.010756722263785592,
+                0.0433811225209536
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 45,
+              "hiflare": 101
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.002485200633868236,
+                0.05205548220042524
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 63,
+              "hiflare": 132
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0006264814799484514,
+                0.04756780951581912
+              ]
+            }
+          }
+        },
+        "frozen_quiet_fpr_1pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": 0.915482759475708,
+              "tp": 111,
+              "fp": 515,
+              "precision": 0.17731629392971246,
+              "recall": 0.027994955863808322,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.009721199765936162,
+              "ap": 0.07054578299589638
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.915482759475708,
+              "tp": 39,
+              "fp": 335,
+              "precision": 0.10427807486631016,
+              "recall": 0.012592831772683243,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.007011742051614794,
+              "ap": 0.06080713152644739
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": 0.2539680004119873,
+              "tp": 180,
+              "fp": 528,
+              "precision": 0.2542372881355932,
+              "recall": 0.04539722572509458,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.00996658927459086,
+              "ap": 0.18006863231134987
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.2539680004119873,
+              "tp": 38,
+              "fp": 136,
+              "precision": 0.21839080459770116,
+              "recall": 0.012269938650306749,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.002846557967222722,
+              "ap": 0.1558429837020247
+            }
+          }
+        },
+        "confirmed_onsets_at_frozen_quiet_fpr": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 14,
+              "hiflare": 10
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.017711654781919727,
+                0.006655194096038635
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 25,
+              "hiflare": 28
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.008212014566941575,
+                0.010504707005511168
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 39,
+              "hiflare": 38
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.008451370105209017,
+                0.008565033345942757
+              ]
+            }
+          }
+        },
+        "retrospective_exact_false_alarms": 477,
+        "retrospective_exact_quiet": {
+          "flare_matched": {
+            "threshold_inclusive": 0.8578214049339294,
+            "tp": 63,
+            "fp": 477,
+            "precision": 0.11666666666666667,
+            "recall": 0.020342266709719083,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.06080713152644739
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.22520920634269714,
+            "tp": 132,
+            "fp": 477,
+            "precision": 0.21674876847290642,
+            "recall": 0.042621892153697126,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.1558429837020247
+          }
+        },
+        "retrospective_exact_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 18,
+              "hiflare": 31
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.010756722263785592,
+                0.0433811225209536
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 45,
+              "hiflare": 101
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.002485200633868236,
+                0.05205548220042524
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 63,
+              "hiflare": 132
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0006264814799484514,
+                0.04756780951581912
+              ]
+            }
+          }
+        }
+      }
+    },
+    "seed42_266682": {
+      "seed": 42,
+      "updates": 266682,
+      "presentations": 17065386,
+      "arms": {
+        "flare_matched": {
+          "activity_ap": {
+            "48": 0.11537574506741415
+          },
+          "checkpoint_scores_sha256": "46f1215f028ff9e6bb3aacb1a3ad9279b37954c8ee56ece6d6d89b254b33a8e1",
+          "best_completed_epoch": 6,
+          "best_completed_activity_ap48": 0.21975677590834758
+        },
+        "hiflare": {
+          "activity_ap": {
+            "48": 0.2524014613626181,
+            "480": 0.7130549723953576
+          },
+          "checkpoint_scores_sha256": "f698d4835e85d1a0e7fefc698a89e5f1f5639a0636635c8cd21df0f775d0459d",
+          "best_completed_epoch": 32,
+          "best_completed_activity_ap48": 0.25421116052894455
+        }
+      },
+      "activity_ap48_hiflare_minus_flare_ci95_by_star": [
+        0.12335842735189052,
+        0.14779249440168712
+      ],
+      "matched_coverage_onsets": {
+        "frozen_quiet_onset_fpr_1pct_precision_45pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.0,
+              "ap": 0.0690660781460384
+            },
+            "evaluation": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0,
+              "ap": 0.06352030580795519
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.0,
+              "ap": 0.17832851738092045
+            },
+            "evaluation": {
+              "threshold_inclusive": null,
+              "tp": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0,
+              "ap": 0.154411272799321
+            }
+          }
+        },
+        "quiet_eligible_ap48": {
+          "flare_matched": 0.06622622856242552,
+          "hiflare": 0.16829280836826996
+        },
+        "confirmed_onsets_at_quiet_cut": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "retrospective_quiet_fpr_1pct": {
+          "flare_matched": {
+            "threshold_inclusive": 0.9225407838821411,
+            "tp": 69,
+            "fp": 472,
+            "precision": 0.12754158964879853,
+            "recall": 0.022279625443978043,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.009879230592125919,
+            "ap": 0.06352030580795519
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.24825496971607208,
+            "tp": 137,
+            "fp": 475,
+            "precision": 0.2238562091503268,
+            "recall": 0.04423635776557959,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.009942022311991126,
+            "ap": 0.154411272799321
+          }
+        },
+        "retrospective_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 21,
+              "hiflare": 41
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.008548585485854859,
+                0.057844601542416434
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 48,
+              "hiflare": 96
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.004386266311738665,
+                0.04581340031197472
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 69,
+              "hiflare": 137
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0019184708666433793,
+                0.04828761769099816
+              ]
+            }
+          }
+        },
+        "frozen_quiet_fpr_1pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": 0.9380574822425842,
+              "tp": 98,
+              "fp": 508,
+              "precision": 0.1617161716171617,
+              "recall": 0.02471626733921816,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.00958906695358363,
+              "ap": 0.0690660781460384
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.9380574822425842,
+              "tp": 55,
+              "fp": 320,
+              "precision": 0.14666666666666667,
+              "recall": 0.017759121730707136,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.006697783452288758,
+              "ap": 0.06352030580795519
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": 0.2729005515575409,
+              "tp": 184,
+              "fp": 527,
+              "precision": 0.2587904360056259,
+              "recall": 0.04640605296343001,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.009947713158540499,
+              "ap": 0.17832851738092045
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.2729005515575409,
+              "tp": 48,
+              "fp": 159,
+              "precision": 0.2318840579710145,
+              "recall": 0.015498869874071682,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0033279611528559765,
+              "ap": 0.154411272799321
+            }
+          }
+        },
+        "confirmed_onsets_at_frozen_quiet_fpr": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 17,
+              "hiflare": 12
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.019767978769098606,
+                0.007270858054414152
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 38,
+              "hiflare": 36
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.011922770488246448,
+                0.010730431686522062
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 55,
+              "hiflare": 48
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.011756386461366905,
+                0.008069135825623264
+              ]
+            }
+          }
+        },
+        "retrospective_exact_false_alarms": 477,
+        "retrospective_exact_quiet": {
+          "flare_matched": {
+            "threshold_inclusive": 0.9219863414764404,
+            "tp": 69,
+            "fp": 477,
+            "precision": 0.12637362637362637,
+            "recall": 0.022279625443978043,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.06352030580795519
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.24821478128433228,
+            "tp": 137,
+            "fp": 477,
+            "precision": 0.22312703583061888,
+            "recall": 0.04423635776557959,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.154411272799321
+          }
+        },
+        "retrospective_exact_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 21,
+              "hiflare": 41
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.008548585485854859,
+                0.057844601542416434
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 48,
+              "hiflare": 96
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.004386266311738665,
+                0.04581340031197472
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 69,
+              "hiflare": 137
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.0019184708666433793,
+                0.04828761769099816
+              ]
+            }
+          }
+        }
+      }
+    },
+    "seed42_273520": {
+      "seed": 42,
+      "updates": 273520,
+      "presentations": 17502960,
+      "arms": {
+        "flare_matched": {
+          "activity_ap": {
+            "48": 0.10327013617306552
+          },
+          "checkpoint_scores_sha256": "8c633d96549bd949829456ff47d21ba7d0c154aaa59b663064c1eead69db93a7",
+          "best_completed_epoch": 6,
+          "best_completed_activity_ap48": 0.21975677590834758
+        },
+        "hiflare": {
+          "activity_ap": {
+            "48": 0.2533902998526673,
+            "480": 0.7134744589277372
+          },
+          "checkpoint_scores_sha256": "3c28a235acd46599ceb0afc8dc2653ff8316fc294bb9fbca2604cedae51f52aa",
+          "best_completed_epoch": 32,
+          "best_completed_activity_ap48": 0.25421116052894455
+        }
+      },
+      "activity_ap48_hiflare_minus_flare_ci95_by_star": [
+        0.13475133228280894,
+        0.16104805134515984
+      ],
+      "matched_coverage_onsets": {
+        "frozen_quiet_onset_fpr_1pct_precision_45pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": 0.9572405219078064,
+              "tp": 3,
+              "fp": 3,
+              "precision": 0.5,
+              "recall": 0.0007566204287515763,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 5.662834815108443e-05,
+              "ap": 0.0766201139760212
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.9572405219078064,
+              "tp": 0,
+              "fp": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 2.093057328840237e-05,
+              "ap": 0.07158835874838465
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": 0.3597699701786041,
+              "tp": 20,
+              "fp": 23,
+              "precision": 0.46511627906976744,
+              "recall": 0.005044136191677175,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.000434150669158314,
+              "ap": 0.1815601895610962
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.3597699701786041,
+              "tp": 0,
+              "fp": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 2.093057328840237e-05,
+              "ap": 0.1523425656763627
+            }
+          }
+        },
+        "quiet_eligible_ap48": {
+          "flare_matched": 0.07410782769398838,
+          "hiflare": 0.16949751049114112
+        },
+        "confirmed_onsets_at_quiet_cut": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 0,
+              "hiflare": 0
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "retrospective_quiet_fpr_1pct": {
+          "flare_matched": {
+            "threshold_inclusive": 0.9211469292640686,
+            "tp": 79,
+            "fp": 477,
+            "precision": 0.1420863309352518,
+            "recall": 0.025508556667742977,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.07158835874838465
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.2412375509738922,
+            "tp": 109,
+            "fp": 477,
+            "precision": 0.18600682593856654,
+            "recall": 0.03519535033903778,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.1523425656763627
+          }
+        },
+        "retrospective_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 22,
+              "hiflare": 33
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.016774550418981262,
+                0.04931956265464485
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 57,
+              "hiflare": 76
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.012222892458319541,
+                0.02971149452389699
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 79,
+              "hiflare": 109
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.010324547240796308,
+                0.03262864330060861
+              ]
+            }
+          }
+        },
+        "frozen_quiet_fpr_1pct": {
+          "flare_matched": {
+            "calibration": {
+              "threshold_inclusive": 0.9337277412414551,
+              "tp": 101,
+              "fp": 525,
+              "precision": 0.16134185303514376,
+              "recall": 0.025472887767969736,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.009909960926439776,
+              "ap": 0.0766201139760212
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.9337277412414551,
+              "tp": 57,
+              "fp": 397,
+              "precision": 0.12555066079295155,
+              "recall": 0.018404907975460124,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.00830943759549574,
+              "ap": 0.07158835874838465
+            }
+          },
+          "hiflare": {
+            "calibration": {
+              "threshold_inclusive": 0.2726888060569763,
+              "tp": 178,
+              "fp": 521,
+              "precision": 0.25464949928469244,
+              "recall": 0.04489281210592686,
+              "positives": 3965,
+              "negatives": 52977,
+              "fpr": 0.00983445646223833,
+              "ap": 0.1815601895610962
+            },
+            "evaluation": {
+              "threshold_inclusive": 0.2726888060569763,
+              "tp": 32,
+              "fp": 126,
+              "precision": 0.20253164556962025,
+              "recall": 0.010332579916047788,
+              "positives": 3097,
+              "negatives": 47777,
+              "fpr": 0.0026372522343386987,
+              "ap": 0.1523425656763627
+            }
+          }
+        },
+        "confirmed_onsets_at_frozen_quiet_fpr": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 17,
+              "hiflare": 11
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.02268594374519004,
+                0.007151889691084232
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 40,
+              "hiflare": 21
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.01628014262927525,
+                -0.001326598982090873
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 57,
+              "hiflare": 32
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.015828104275073973,
+                -0.0012720137110702704
+              ]
+            }
+          }
+        },
+        "retrospective_exact_false_alarms": 477,
+        "retrospective_exact_quiet": {
+          "flare_matched": {
+            "threshold_inclusive": 0.9211469292640686,
+            "tp": 79,
+            "fp": 477,
+            "precision": 0.1420863309352518,
+            "recall": 0.025508556667742977,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.07158835874838465
+          },
+          "hiflare": {
+            "threshold_inclusive": 0.2412375509738922,
+            "tp": 109,
+            "fp": 477,
+            "precision": 0.18600682593856654,
+            "recall": 0.03519535033903778,
+            "positives": 3097,
+            "negatives": 47777,
+            "fpr": 0.00998388345856793,
+            "ap": 0.1523425656763627
+          }
+        },
+        "retrospective_exact_onsets": {
+          "1-12": {
+            "event_count": 812,
+            "windows": 812,
+            "hits_by_event": {
+              "flare_matched": 22,
+              "hiflare": 33
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.016774550418981262,
+                0.04931956265464485
+              ]
+            }
+          },
+          "13-48": {
+            "event_count": 2285,
+            "windows": 2285,
+            "hits_by_event": {
+              "flare_matched": 57,
+              "hiflare": 76
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.012222892458319541,
+                0.02971149452389699
+              ]
+            }
+          },
+          "1-48": {
+            "event_count": 3097,
+            "windows": 3097,
+            "hits_by_event": {
+              "flare_matched": 79,
+              "hiflare": 109
+            },
+            "physics_minus_control_recall_ci95_by_star": {
+              "flare_matched": [
+                -0.010324547240796308,
+                0.03262864330060861
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
