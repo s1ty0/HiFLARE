@@ -1,5 +1,7 @@
 # HiFLARE development benchmark
 
+For the PASP manuscript, start with the [PASP score-replay protocol](evidence/pasp-20261202/README.md). It gives the checkpoint-selected comparisons, new-onset outcomes, and trained DLinear and PatchTST controls. The earlier fixed-duration study is documented below.
+
 This snapshot supports the MNRAS study of stellar flare activity, new onsets and decay tails. It contains derived Kepler development scores, catalogue-aligned endpoint labels, model and training specifications, evaluation source and tables. The frozen archive reproduces the reported development comparisons without running training or reading a separate evaluation partition.
 
 ## Replay the reported measurements

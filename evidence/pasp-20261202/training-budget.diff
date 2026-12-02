@@ -1,0 +1,18 @@
+--- PASP-HiFALRE/runs/mnras-baselines-20261127.1JhY8rkv/code/matched_baselines.py	2026-11-27 09:22:06.294112311 +0800
++++ PASP-HiFALRE/runs/pasp-review-20261202-mx5jbike/code/matched_baselines.py	2026-12-02 10:56:50.025589927 +0800
+@@ -106,7 +106,7 @@
+             "reference_epoch1_scores_sha256": sha(reference / "hiflare-25-s42/validation_6838.npz"),
+             "matched_inputs": "4 photometric channels plus the same 5 recent and 3 long-term features",
+             "history_fusion": "concatenation with projected flux features at both classification heads",
+-            "budget": "first completed epoch at 25 per cent, seed 42", "test_opened": False}
++            "budget": "34 epoch cap at 25 per cent, seed 42; selection specified in protocol.txt", "test_opened": False}
+     def prepare(project, corpus, rows, labels, probe):
+         return prepare_control(arg.architecture, project, corpus, rows, labels, probe)
+ 
+@@ -124,5 +124,5 @@
+         settings = prepare(root, corpus, rows, y, rows[:16])
+         print({"status": "PASS", "architecture": arg.architecture, "sizes": settings[1], **settings[5]()})
+     else:
+-        train(root, run, "hiflare", "25", 42, 1, False, prepare_hiflare=prepare, run_metadata=meta)
++        train(root, run, "hiflare", "25", 42, 34, False, prepare_hiflare=prepare, run_metadata=meta)
+ 
