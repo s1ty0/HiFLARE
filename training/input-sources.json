@@ -1,0 +1,57 @@
+{
+  "kepler_revision": "ee4cb4adc3e9dc7ea2b51e1c27e502c17808d0f1",
+  "publisher_merge_order": ["test", "train", "validation"],
+  "flare_repository": "https://github.com/CASIA-LMC-Lab/FLARE.git",
+  "flare_revision": "bc41607105799bf9d0cf4a0396d0badd9fbd4c79",
+  "bert_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+  "data": {
+    "test-00000-of-00001.parquet": {
+      "url": "https://huggingface.co/datasets/Maxwell-Jia/kepler_flare/resolve/ee4cb4adc3e9dc7ea2b51e1c27e502c17808d0f1/data/test-00000-of-00001.parquet?download=true",
+      "bytes": 81089334,
+      "sha256": "0b7be0b81e67139c1023975ba83b7c7659e646ae2ee7b4a71600cdb6e14c9d9c"
+    },
+    "train-00000-of-00001.parquet": {
+      "url": "https://huggingface.co/datasets/Maxwell-Jia/kepler_flare/resolve/ee4cb4adc3e9dc7ea2b51e1c27e502c17808d0f1/data/train-00000-of-00001.parquet?download=true",
+      "bytes": 434417430,
+      "range_bytes": 16777216,
+      "sha256": "f27888d6ee946f8ffa252d2b86fec97d5e1536dcd4c94dab068ba2e7fa9d2a98"
+    },
+    "validation-00000-of-00001.parquet": {
+      "url": "https://huggingface.co/datasets/Maxwell-Jia/kepler_flare/resolve/ee4cb4adc3e9dc7ea2b51e1c27e502c17808d0f1/data/validation-00000-of-00001.parquet?download=true",
+      "bytes": 27262319,
+      "sha256": "eaa1efe3a78d70e3e2a5d95af884f00df3af653eed7fb726619fe93d743e52d6"
+    },
+    "kepler_meta_feats3.npy": {
+      "url": "https://drive.usercontent.google.com/download?id=1RQAgLfV29XfSu7Y_BLXrH-e4U9w-a7pP&export=download&confirm=t",
+      "bytes": 33011840,
+      "sha256": "f383b0999eb6ef20adb023ccdd14732b26ffe35ae21c27555beeae5f997b3f1c"
+    },
+    "kids.npy": {
+      "url": "https://drive.usercontent.google.com/download?id=1GIZmpKgsj7cF2WEpDZAmX_SxdH96oq5n&export=download&confirm=t",
+      "bytes": 917120,
+      "sha256": "60d42935e890fc9a57288c990f63ab116f7446ed68fe86395ea41504b1c825a1"
+    }
+  },
+  "bert": {
+    "config.json": {
+      "bytes": 570,
+      "sha256": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20"
+    },
+    "vocab.txt": {
+      "bytes": 231508,
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    "tokenizer_config.json": {
+      "bytes": 48,
+      "sha256": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10"
+    },
+    "tokenizer.json": {
+      "bytes": 466062,
+      "sha256": "ce64fce797c24f68df90b40a3f74f579b336a493db14bd583fd520ea0d8c9a98"
+    },
+    "model.safetensors": {
+      "bytes": 440449768,
+      "sha256": "68d45e234eb4a928074dfd868cead0219ab85354cc53d20e772753c6bb9169d3"
+    }
+  }
+}

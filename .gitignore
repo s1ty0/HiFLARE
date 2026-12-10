@@ -1,6 +1,8 @@
 __pycache__/
 *.py[cod]
 .venv/
+/.venv-*/
+/work/
 /reference-scores.json
 /operating-diagnostics.json
 /matched-input-results.json

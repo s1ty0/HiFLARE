@@ -9,8 +9,11 @@ import numpy as np
 
 
 def sha(path):
+    checksum = hashlib.sha256()
     with path.open("rb") as stream:
-        return hashlib.file_digest(stream, "sha256").hexdigest()
+        for chunk in iter(lambda: stream.read(2**20), b""):
+            checksum.update(chunk)
+    return checksum.hexdigest()
 
 
 def read(path):

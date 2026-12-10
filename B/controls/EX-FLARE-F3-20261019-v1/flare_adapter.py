@@ -34,22 +34,27 @@ OFFICIAL_SOURCES = {
 }
 
 BERT_IDENTIFIERS = ("google-bert/bert-base-uncased", "bert-base-uncased")
+PUBLIC_CONFIG_SHA256 = "ccc566835850a168c495a1fa17762dbbaa059d1de4fb3c10916c060948612408"
 
 
-def verify_official(project):
+def verify_official(project, *, public_checkout=False):
     official = Path(project) / "FLARE-main"
     for relative, expected in OFFICIAL_SOURCES.items():
+        if public_checkout and relative == "Configs.py":
+            # The benchmark passes its own model arguments. The archival Configs.py
+            # differs in formatting and unused author-specific dataset paths.
+            expected = PUBLIC_CONFIG_SHA256
         path = official / relative
         if not path.is_file() or sha256_file(path) != expected:
             raise ValueError("Official FLARE source differs: " + relative)
     return official
 
 
-def model_arguments():
+def model_arguments(device="cuda"):
     return Namespace(
         dim_hid=128, gpt_layers=3, patch_size=16, stride=8, dropout=0.1,
         llm_model="BERT", tslm_model="BERT", timestamp_type="fixed",
-        ifLoRA=True, ifP_tuning=True, device=torch.device("cuda"), ifAdapter=False,
+        ifLoRA=True, ifP_tuning=True, device=torch.device(device), ifAdapter=False,
         if_addtoken_grad=False, if_only_metavec=False, flare_process_type="FE",
         id_process_type="same", out_proj="First", ifNorm=False,
     )
@@ -68,7 +73,7 @@ def _resolve_bert(bert):
         "No cached BERT-base-uncased config found. Pass --bert with a local directory.")
 
 
-def construct(project, bert=None):
+def construct(project, bert=None, *, device="cuda", public_checkout=False):
     """Build the original MYModel with all major modules active.
 
     Only the pretrained-file location is redirected to a local/cached copy; no
@@ -77,7 +82,7 @@ def construct(project, bert=None):
     from transformers import BertConfig, BertModel, BertTokenizer
     from stage_common import environment
 
-    official = verify_official(project)
+    official = verify_official(project, public_checkout=public_checkout)
     identifier = _resolve_bert(bert)
     sys.path.insert(0, str(official))
     before = {relative: sha256_file(official / relative) for relative in OFFICIAL_SOURCES}
@@ -106,7 +111,7 @@ def construct(project, bert=None):
         module = importlib.import_module("LC_model")
         if Path(module.__file__).resolve() != (official / "LC_model.py").resolve():
             raise ValueError("Imported another LC_model")
-        model = module.MYModel("gpt_allzi", model_arguments()).to("cuda")
+        model = module.MYModel("gpt_allzi", model_arguments(device)).to(device)
     for relative, expected in before.items():
         if sha256_file(official / relative) != expected:
             raise ValueError("Official architecture file changed during construction: " + relative)

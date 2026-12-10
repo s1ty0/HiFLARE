@@ -143,8 +143,10 @@ def run(out):
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("evidence", type=Path)
-    folder = cli.parse_args().evidence.resolve(strict=True)
+    cli.add_argument("--out", type=Path, help="write the replay to a new JSON outside the frozen input archive")
+    args = cli.parse_args()
+    folder = args.evidence.resolve(strict=True)
     folder.relative_to(ROOT / "B/incoming/PASP-scale-v1")
     with threadpool_limits(limits=2):
         result = run(folder)
-    write_json(folder / "recount.json", result)
+    write_json(args.out or folder / "recount.json", result)

@@ -1,8 +1,16 @@
 # HiFLARE development benchmark
 
-For the PASP manuscript, start with the [PASP score-replay protocol](evidence/pasp-20261202/README.md). It gives the checkpoint-selected comparisons, new-onset outcomes, and trained DLinear and PatchTST controls. The earlier fixed-duration study is documented below.
+HiFLARE forecasts stellar flare activity from Kepler long-cadence light curves and flare history. This repository provides the models, frozen evaluation protocol, and archived validation scores for the PASP development benchmark. It includes the matched FLARE baseline and its original stellar-property and within-window flare-history inputs.
 
-This snapshot supports the MNRAS study of stellar flare activity, new onsets and decay tails. It contains derived Kepler development scores, catalogue-aligned endpoint labels, model and training specifications, evaluation source and tables. The frozen archive reproduces the reported development comparisons without running training or reading a separate evaluation partition.
+## Start here
+
+- **Check the paper results on a CPU.** The [PASP score replay](evidence/pasp-20261202/README.md) recomputes the four checkpoint-selected comparisons, including AP48, AP480, and threshold-transfer event counts. It also covers the archived DLinear and PatchTST controls.
+- **Train both models from public data.** The [reproduction guide](docs/reproduction.md) gives copyable commands for downloads, checksum-verified preprocessing, environment setup, training, checkpoint selection, and evaluation. It includes a short CPU or GPU check and the expected main results.
+- **Find data and software terms.** See the [source and licence notices](LICENSE.md) and the [input manifest](training/input-sources.json). Cite the paper and the exact Git commit used for the benchmark.
+
+## Earlier fixed-duration study
+
+The material below documents the earlier epoch-40 development comparisons, history ablations, and decay-tail analysis. The PASP primary comparison selects each model from the first 34 completed epochs on earlier development quarters.
 
 ## Replay the reported measurements
 
@@ -22,7 +30,7 @@ The first command after installation checks the frozen score hashes and phase la
 - The main comparison fixes seed 42, four nested train sizes, batch size 64 and the epoch-40 endpoint. The main alert evaluation uses model-specific thresholds fixed on one development star group, then applied to another group. Both event and quiet control windows have complete future coverage at 48 cadences.
 - The history ablations compare full training size for three epochs under seeds 42, 43 and 44. The activity baselines are the positive prevalence, the catalogue-known active state at the forecast origin and the log event rate through that origin.
 - The DLinear and PatchTST controls use the same frozen 25% sample at epoch one, seed 42 and 6,838 updates. They share the four photometric channels, eight history values and two label horizons with HiFLARE. The full score files for this comparison are under `evidence/matched-input-epoch1/`.
-- The analysis archive contains predicted scores and measured evaluation targets. Retraining additionally requires the processed time series, compatible accelerator environments and model dependencies. The trainer and selected model source files are included as provenance for the recorded runs. Replaying the manuscript's scores requires CPU and the dependencies above.
+- The analysis archive contains predicted scores and measured evaluation targets. Use the [public training commands](docs/reproduction.md#3-train-hiflare-and-flare) for a new run. The earlier launchers and run records remain available for provenance.
 
 ## Data and source versions
 

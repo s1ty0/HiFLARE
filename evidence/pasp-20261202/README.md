@@ -2,6 +2,8 @@
 
 The two primary comparisons are activity ranking and 48-cadence new-onset threshold transfer on the Kepler development stars. The test-partition scores are outside this archive. The experimental choices and the epoch-40 sensitivity use separate protocols. The baseline controls use seed 42 and the frozen 25% training rows.
 
+For a new run starting from public photometry, follow the [data and training guide](../../docs/reproduction.md). The commands below work directly on the distributed score files.
+
 ## Reproduce the reported measurements
 
 Run these commands from the repository root with Node.js 18 or newer. The scripts use the standard library.

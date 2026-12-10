@@ -1,0 +1,12 @@
+numpy==1.26.4
+pyarrow==20.0.0
+scipy==1.15.2
+scikit-learn==1.7.2
+threadpoolctl==3.6.0
+transformers==4.44.2
+peft==0.14.0
+accelerate==0.34.2
+einops==0.8.2
+huggingface-hub==0.25.1
+tokenizers==0.19.1
+safetensors==0.8.0

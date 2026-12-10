@@ -1,0 +1,8 @@
+-r requirements-data.txt
+scipy==1.15.3
+scikit-learn==1.7.0
+threadpoolctl==3.6.0
+transformers==4.52.4
+huggingface-hub==0.33.0
+tokenizers==0.21.1
+safetensors==0.5.3

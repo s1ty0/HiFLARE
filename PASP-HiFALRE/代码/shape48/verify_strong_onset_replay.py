@@ -8,11 +8,16 @@ import numpy as np
 from sklearn.metrics import average_precision_score
 
 from verify_full_rise import equal_false_alarms, load_onset_geometry, operating_point
-from verify_kepler_precursors import rank_groups
 from verify_pair import digest, read
 
 
 SEEDS = (42, 43, 44)
+
+
+def rank_groups(scores):
+    order = np.argsort(-scores, kind="stable")
+    ends = np.flatnonzero(np.r_[scores[order[:-1]] != scores[order[1:]], True])
+    return order, ends
 
 
 def contrast_archive(evidence):
