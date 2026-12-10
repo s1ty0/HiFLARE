@@ -6,7 +6,7 @@ HiFLARE forecasts stellar flare activity from Kepler long-cadence light curves a
 
 - **Check the paper results on a CPU.** The [PASP score replay](evidence/pasp-20261202/README.md) recomputes the four checkpoint-selected comparisons, including AP48, AP480, and threshold-transfer event counts. It also covers the archived DLinear and PatchTST controls.
 - **Train both models from public data.** The [reproduction guide](docs/reproduction.md) gives copyable commands for downloads, checksum-verified preprocessing, environment setup, training, checkpoint selection, and evaluation. It includes a short CPU or GPU check and the expected main results.
-- **Find data and software terms.** See the [source and licence notices](LICENSE.md) and the [input manifest](training/input-sources.json). Cite the paper and the exact Git commit used for the benchmark.
+- **Find data and software terms.** See the [original Kepler and TESS data links](#data-and-source-versions), the [input manifest](training/input-sources.json), and the [source and licence notices](LICENSE.md). Cite the paper and the exact Git commit used for the benchmark.
 
 ## Earlier fixed-duration study
 
@@ -34,7 +34,9 @@ The first command after installation checks the frozen score hashes and phase la
 
 ## Data and source versions
 
-- The Kepler benchmark starts with the [pinned upstream data revision](https://huggingface.co/datasets/Maxwell-Jia/kepler_flare/tree/ee4cb4adc3e9dc7ea2b51e1c27e502c17808d0f1) and the [Yang and Liu flare catalogue](https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/241/29). Public mission photometry is distributed through [MAST Kepler](https://archive.stsci.edu/missions-and-data/kepler) and [MAST TESS](https://archive.stsci.edu/missions-and-data/tess).
+- Original optical light curves are available from the [MAST Kepler archive](https://archive.stsci.edu/missions-and-data/kepler) and the [MAST TESS archive](https://archive.stsci.edu/missions-and-data/tess). The upstream StellarFcast distribution also provides [packaged Kepler and TESS datasets](https://drive.google.com/drive/folders/1IRCrJeVgdFk8QV48NjXEIcRnBVeqtUgq?usp=sharing).
+- The [additional Google Drive folder supplied by the HiFLARE authors](https://drive.google.com/drive/folders/1rDFYRoEruB8_pVxlfOcS5OnsHleIhITz?usp=sharing) returned HTTP 404 during anonymous access checks.
+- The Kepler benchmark uses the [pinned upstream data revision](https://huggingface.co/datasets/Maxwell-Jia/kepler_flare/tree/ee4cb4adc3e9dc7ea2b51e1c27e502c17808d0f1) and the [Yang and Liu flare catalogue](https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/241/29).
 - The FLARE source is pinned to [commit bc41607105799bf9d0cf4a0396d0badd9fbd4c79](https://github.com/CASIA-LMC-Lab/FLARE/commit/bc41607105799bf9d0cf4a0396d0badd9fbd4c79). Its licence is in `training/upstream-FLARE-MIT.txt`. The DLinear and PatchTST components use the included classification adapters derived from [Time-Series-Library](https://github.com/thuml/Time-Series-Library), with the upstream notice in `StellarFcast-main/TS-LibProejct/LICENSE`.
 - The frozen row lists in `training/frozen-rows/` match the validation contracts. `evidence/` contains the digest-verified analysis summaries. `B/incoming/PASP-scale-v1/` and `PASP-HiFALRE/证据/` retain the original relative paths used in the archival records.
 
